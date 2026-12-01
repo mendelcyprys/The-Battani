@@ -14,4 +14,13 @@ Scans (public domain):
 
 ## Medieval Latin — Plato of Tivoli, *De motu stellarum* (Nuremberg 1537)
 
-- To be located (likely Bayerische Staatsbibliothek / MDZ digital collections).
+Printed with Alfraganus' *Rudimenta* (Petreius, 1537); Albategnius occupies the final 90 folios.
+
+- `Albategnius_De_motu_stellarum_Nuremberg_1537_BSB.pdf` — whole volume (258 pages), Bayerische Staatsbibliothek copy, from IIIF images (bsb10151849), downscaled to fit GitHub limits.
+  - Original: https://nbn-resolving.org/urn:nbn:de:bvb:12-bsb10151849-8
+- A TEI transcription of the same translation (Bologna 1645 edition) exists in the Würzburg Arabic and Latin Corpus: https://www.arabic-latin-corpus.philosophie.uni-wuerzburg.de/text/Albat_Stellarum_la.index.xhtml
+
+## Files in this folder
+
+- `Nallino_Pars1-3.pdf`, `Nallino_Pars1-3_ocr.txt` — archive.org item above
+- `Nallino_Pars3_Arabic_Toronto.pdf`, `..._ocr.txt` — Toronto scan of Pars III
