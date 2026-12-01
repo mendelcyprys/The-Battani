@@ -21,6 +21,24 @@ An English translation, with commentary, of al-Battānī's *Kitāb al-Zīj* (the
 | [8](text/ch08.md) | Latitude from the longest day | draft |
 | [9](text/ch09.md) | Day length from latitude | draft |
 | [10](text/ch10.md) | Altitude and shadow (cotangent/tangent) | draft |
-| 11–57 | — | to do |
+| [11](text/ch11.md) | Azimuth from altitude | draft |
+| [12](text/ch12.md) | Finding the meridian (Indian circle) | draft |
+| [13](text/ch13.md) | Oblique ascensions; day-arcs; seasonal hours | draft |
+| [14](text/ch14.md) | Latitude by observation | draft |
+| [15](text/ch15.md) | Noon altitude | draft |
+| [16](text/ch16.md) | Time and ascendant from the Sun's altitude | draft |
+| [17](text/ch17.md) | Altitude from time | draft |
+| [18](text/ch18.md) | Star declination and culmination | draft |
+| [19](text/ch19.md) | Day-arc of a star | draft |
+| [20](text/ch20.md) | Co-rising and co-setting degrees | draft |
+| [21](text/ch21.md) | Time at night from a star | draft |
+| [22](text/ch22.md) | Star altitude from time | draft |
+| [23](text/ch23.md) | Azimuth of a star | draft |
+| [24](text/ch24.md) | Declination from rising amplitude | draft |
+| [25](text/ch25.md) | Ecliptic coordinates from equatorial | draft |
+| [26](text/ch26.md) | Distances between stars (Ptolemy's theorem) | draft |
+| [27](text/ch27.md) | Length of the year (365;14,26 d) | draft |
+| [28](text/ch28.md) | Solar eccentricity and apogee (82;17) | draft — Arabic partial |
+| 29–57 | — | to do |
 
 All chapters are first drafts: the Arabic transcriptions should be checked against a second scan, and doubtful readings are marked [?].
