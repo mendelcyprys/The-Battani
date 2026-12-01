@@ -39,6 +39,24 @@ An English translation, with commentary, of al-Battānī's *Kitāb al-Zīj* (the
 | [26](text/ch26.md) | Distances between stars (Ptolemy's theorem) | draft |
 | [27](text/ch27.md) | Length of the year (365;14,26 d) | draft |
 | [28](text/ch28.md) | Solar eccentricity and apogee (82;17) | draft — Arabic partial |
-| 29–57 | — | to do |
+| [29](text/ch29.md) | Equation of time | draft |
+| [30](text/ch30.md) | Lunar model; eclipse causes; his solar eclipses of 891 and 901; apparent diameters; distances; phases | draft |
+| [31](text/ch31.md) | Planetary models; retrogradation; corrections to Ptolemy | draft |
+| [32](text/ch32.md) | Calendars: Hijra, Seleucid, Persian, Coptic | draft |
+| [33](text/ch33.md) | Mean and true Sun; apogee 82;15 at AD 880; precession 1°/66 yr | draft |
+| [34](text/ch34.md) | Corrected hours; longitude of al-Raqqa 73;15 | draft |
+| [35](text/ch35.md) | Ascendant and the twelve houses | draft |
+| [36](text/ch36.md) | True place of the Moon | draft |
+| [37](text/ch37.md) | Lunar nodes | draft |
+| [38](text/ch38.md) | Lunar latitude | draft |
+| [39](text/ch39.md) | Lunar parallax | draft (partly condensed) |
+| [40](text/ch40.md) | Lunar distance from parallax | draft |
+| [41](text/ch41.md) | **Crescent visibility (moon sighting)** | draft — Arabic pp. 129–130 |
+| [42](text/ch42.md) | True syzygies | draft (partly condensed) |
+| [43](text/ch43.md) | Lunar eclipses | draft (partly condensed) |
+| [44](text/ch44.md) | Solar eclipses | draft (partly condensed) |
+| 45–57 | — | to do |
+
+From chapter 29 on, the Arabic is transcribed for key passages only (ch. 30 opening, ch. 41 opening and criterion); the English follows the Arabic as rendered in Nallino's Latin.
 
 All chapters are first drafts: the Arabic transcriptions should be checked against a second scan, and doubtful readings are marked [?].
