@@ -55,7 +55,19 @@ An English translation, with commentary, of al-Battānī's *Kitāb al-Zīj* (the
 | [42](text/ch42.md) | True syzygies | draft (partly condensed) |
 | [43](text/ch43.md) | Lunar eclipses | draft (partly condensed) |
 | [44](text/ch44.md) | Solar eclipses | draft (partly condensed) |
-| 45–57 | — | to do |
+| [45](text/ch45.md) | True longitudes of the planets; apogees for AD 880 | draft |
+| [46](text/ch46.md) | Stations and retrogradation | draft |
+| [47](text/ch47.md) | Planetary latitudes | draft |
+| [48](text/ch48.md) | Planetary visibility (arcs of vision) | draft |
+| [49](text/ch49.md) | The nine stellar phases; star visibility | draft |
+| [50](text/ch50.md) | Planetary distances and sizes (nested spheres) | draft |
+| [51](text/ch51.md) | **Precession: 1° in 66 years**; the star catalogue | draft |
+| [52](text/ch52.md) | Rejection of trepidation; the varying year | draft |
+| [53](text/ch53.md) | Solar returns ("revolutions of the years") | draft |
+| [54](text/ch54.md) | Astrological aspects with latitude | draft |
+| [55](text/ch55.md) | Ascensions between the cardinal points (primary directions) | draft (condensed) |
+| [56](text/ch56.md) | Sundials; the direction of Mecca (*qibla*) | draft |
+| [57](text/ch57.md) | Epilogue on observational error; globe, mural quadrant, triquetrum | draft (condensed) |
 
 From chapter 29 on, the Arabic is transcribed for key passages only (ch. 30 opening, ch. 41 opening and criterion); the English follows the Arabic as rendered in Nallino's Latin.
 
