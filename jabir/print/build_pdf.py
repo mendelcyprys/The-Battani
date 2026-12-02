@@ -22,9 +22,9 @@ FIGS = {1: {
     'XX': ['105_0'], 'XXI': ['105_1', '105_2'], 'XXII': ['105_3'], 'XXIII': ['106_0', '106_1', '106_2'],
     'XXIV': ['107_0'], 'XXV': ['107_1'], 'XXVI': ['107_2'],
 }}
-BOOKNAMES = {1: 'Book I — Spherical trigonometry', 2: 'Book II — The order of the science; spherical astronomy', 3: 'Book III — The motion of the Sun'}
+BOOKNAMES = {1: 'Book I — Spherical trigonometry', 2: 'Book II — The order of the science; spherical astronomy', 3: 'Book III — The motion of the Sun', 4: 'Book IV — The motion of the Moon'}
 # figures placed after the first paragraph that starts with the anchor text
-ANCHORS = {3: [('**The two hypotheses.**', ['127_0', '127_1']), ("**Jābir's demonstration", ['128_0', '128_1', '129_0', '129_1']), ('**On the anomaly of the Sun.**', ['130_0'])], 2: [
+ANCHORS = {4: [('**The first anomaly', ['135_0']), ('**The latitude epoch', ['138_0', '139_0']), ('**The instrument', ['140_0']), ('[Figure: the ecliptic', ['142_0']), ('**The amount of the eccentricity', ['143_0']), ('[Figure: deferent about', ['144_0']), ('[Figure: eccentric', ['146_0']), ('**The true place', ['146_1']), ('[Figure: deferent *abg* about *d*, centre of the world *e*, epicycle *zh*', ['148_0'])], 3: [('**The two hypotheses.**', ['127_0', '127_1']), ("**Jābir's demonstration", ['128_0', '128_1', '129_0', '129_1']), ('**On the anomaly of the Sun.**', ['130_0'])], 2: [
     ('**The meridian line.**', ['115_0']), ('**The declination of each degree', ['116_0']),
     ('**Oblique ascensions;', ['117_0']), ('**Gnomon shadows.**', ['118_0']),
     ('**Risings in a given horizon.**', ['119_0', '119_1', '120_0']),
