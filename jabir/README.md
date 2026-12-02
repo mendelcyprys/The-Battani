@@ -1,0 +1,20 @@
+# Jābir ibn Aflaḥ, *Iṣlāḥ al-Majisṭī* ("Correction of the Almagest")
+
+English translation, with commentary, of Jābir ibn Aflaḥ of Seville (fl. first half of the 12th century), made from Gerard of Cremona's Latin, *Gebri filii Affla Hispalensis De astronomia libri IX*, printed by Petrus Apianus with his *Instrumentum primi mobilis* (Nuremberg: Petreius, 1534).
+
+- Source scan: `../sources/Jabir_ibn_Aflah_1534_Apian.pdf` (John Carter Brown Library copy, Internet Archive `instrumentumprim00apia`; PDF pp. 89 ff. — the copy has early reader's underlining). OCR: `../sources/Jabir_ibn_Aflah_1534_Apian_ocr.txt` (poor; translation is made from the page images).
+- The Arabic original survives only in manuscript (no edition available to us), so this is a translation of the Latin.
+- Maimonides knew the work (Guide II.9) and knew Jābir's son.
+
+## Plan (≈90,000 Latin words)
+
+| Book | Subject | Status |
+|---|---|---|
+| I | Spherical trigonometry | Prologue drafted ([text/1-00.md](text/1-00.md)) |
+| II | Arrangement of the spheres; spherical astronomy | — |
+| III | The Sun | — |
+| IV | The Moon | — |
+| V | Parallax; the parallactic instrument; eclipses; distances | — |
+| VI | Fixed stars | — |
+| VII–VIII | The planets | — |
+| IX | Planetary latitudes, appearances and disappearances | — |
