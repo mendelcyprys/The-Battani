@@ -22,7 +22,16 @@ FIGS = {1: {
     'XX': ['105_0'], 'XXI': ['105_1', '105_2'], 'XXII': ['105_3'], 'XXIII': ['106_0', '106_1', '106_2'],
     'XXIV': ['107_0'], 'XXV': ['107_1'], 'XXVI': ['107_2'],
 }}
-BOOKNAMES = {1: 'Book I — Spherical trigonometry'}
+BOOKNAMES = {1: 'Book I — Spherical trigonometry', 2: 'Book II — The order of the science; spherical astronomy'}
+# figures placed after the first paragraph that starts with the anchor text
+ANCHORS = {2: [
+    ('**The meridian line.**', ['115_0']), ('**The declination of each degree', ['116_0']),
+    ('**Oblique ascensions;', ['117_0']), ('**Gnomon shadows.**', ['118_0']),
+    ('**Risings in a given horizon.**', ['119_0', '119_1', '120_0']),
+    ('**The angles between the ecliptic and the meridian.**', ['121_0', '121_1', '122_0']),
+    ('**The angles between the ecliptic and the horizon.**', ['122_1', '123_0', '123_1', '123_2']),
+    ('**The arcs and angles between the ecliptic and the circle of altitude.**', ['123_3', '124_0', '125_0', '125_1', '125_2', '126_0']),
+]}
 
 CSS = BASE_CSS + r"""
 figure.w { float: right; width: 30%; margin: 1pt 0 2pt 4pt; }
@@ -46,6 +55,10 @@ def section(path, book):
                 out.append(md2html(p))
     en_key = next((k for k in sec if k.startswith('English translation')), None)
     for p in clean_english(sec.get(en_key, '')):
+        for anc, fl in ANCHORS.get(book, []):
+            if p.startswith(anc):
+                imgs = ''.join(f'<img src="figures/b{book}_{f}.png">' for f in fl)
+                out.append(f'<figure class="w">{imgs}</figure>')
         m = re.match(r'\*\*([IVXL]+)\.', p)
         if m and m.group(1) in FIGS.get(book, {}):
             imgs = ''.join(f'<img src="figures/b{book}_{f}.png">' for f in FIGS[book][m.group(1)])
