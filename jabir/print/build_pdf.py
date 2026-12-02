@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Build a compact printer-friendly PDF of one book of the Jabir translation,
+with the woodcut diagrams of the 1534 print beside their propositions.
+
+Usage: NODE_PATH=$(npm root -g) python3 jabir/print/build_pdf.py 1
+Output: jabir/print/jabir-book1.pdf
+"""
+import re, os, sys, glob, html, subprocess, datetime
+import markdown
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'print'))
+from build_pdf import CSS as BASE_CSS, md2html, inline_md, clean_english, split_sections  # reuse al-Battani styles
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TEXT = os.path.join(HERE, '..', 'text')
+
+# figure files (figures/b<book>_<page>_<k>.png) per proposition numeral
+FIGS = {1: {
+    'I': ['92_0'], 'II': ['92_1'], 'III': ['93_0'], 'IV': ['93_1'], 'V': ['94_0'], 'VI': ['94_1'],
+    'VII': ['95_0'], 'VIII': ['95_1', '95_2'], 'IX': ['96_0'], 'X': ['96_1'],
+    'XI': ['97_0', '98_0'], 'XII': ['99_0'], 'XIII': ['100_0', '100_1'], 'XIV': ['100_2'],
+    'XV': ['101_0'], 'XVI': ['101_1'], 'XVII': ['102_0'], 'XVIII': ['103_0'], 'XIX': ['104_0'],
+    'XX': ['105_0'], 'XXI': ['105_1', '105_2'], 'XXII': ['105_3'], 'XXIII': ['106_0', '106_1', '106_2'],
+    'XXIV': ['107_0'], 'XXV': ['107_1'], 'XXVI': ['107_2'],
+}}
+BOOKNAMES = {1: 'Book I — Spherical trigonometry'}
+
+CSS = BASE_CSS + r"""
+figure.w { float: right; width: 30%; margin: 1pt 0 2pt 4pt; }
+figure.w img { display: block; margin: 0 auto 1pt; max-height: 27mm; max-width: 100%; }
+figure.w figcaption { font-size: 6pt; }
+h1 .n { min-width: 0; }
+"""
+
+
+def section(path, book):
+    md = open(path, encoding='utf-8').read()
+    sec = split_sections(md)
+    title = re.search(r'^# (.+)$', sec['head'], re.M).group(1)
+    src = re.search(r'\| Latin \| (.+?) \|', sec['head'])
+    out = [f'<section class="ch"><h1>{inline_md(title)}</h1>']
+    if src:
+        out.append(f'<div class="src">{inline_md(src.group(1))}</div>')
+    for name in sec:
+        if name.startswith('Title'):
+            for p in clean_english(sec[name]):
+                out.append(md2html(p))
+    en_key = next((k for k in sec if k.startswith('English translation')), None)
+    for p in clean_english(sec.get(en_key, '')):
+        m = re.match(r'\*\*([IVXL]+)\.', p)
+        if m and m.group(1) in FIGS.get(book, {}):
+            imgs = ''.join(f'<img src="figures/b{book}_{f}.png">' for f in FIGS[book][m.group(1)])
+            out.append(f'<figure class="w">{imgs}<figcaption>Prop. {m.group(1)}</figcaption></figure>')
+        out.append(md2html(p))
+    if 'Commentary' in sec:
+        out.append('<div class="com"><h2>Commentary</h2>')
+        for p in clean_english(sec['Commentary']):
+            out.append(md2html(p))
+        out.append('</div>')
+    out.append('</section>')
+    return '\n'.join(out)
+
+
+def main():
+    book = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+    files = sorted(glob.glob(os.path.join(TEXT, f'{book}-*.md')))
+    front = f"""<div class="front"><h1>Jābir ibn Aflaḥ, <i>De astronomia</i> (<i>Iṣlāḥ al-Majisṭī</i>) — {BOOKNAMES.get(book, f'Book {book}')}</h1>
+<p>English translation with commentary, from Gerard of Cremona's Latin as printed by Apian (Nuremberg 1534). Working draft, {datetime.date.today().isoformat()}. Diagrams are the woodcuts of the 1534 print.</p></div>"""
+    body = front + ''.join(section(f, book) for f in files)
+    css = CSS.replace("url('fonts/", "url('../../print/fonts/")
+    doc = f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jabir Book {book}</title><style>{css}</style></head><body>{body}</body></html>'
+    hp = os.path.join(HERE, f'jabir-book{book}.html')
+    open(hp, 'w', encoding='utf-8').write(doc)
+    pdf = os.path.join(HERE, f'jabir-book{book}.pdf')
+    js = f"""const {{ chromium }} = require('playwright');
+(async () => {{ const b = await chromium.launch(); const p = await b.newPage();
+ await p.goto('file://{hp}', {{ waitUntil: 'networkidle' }}); await p.evaluate(() => document.fonts.ready);
+ await p.pdf({{ path: '{pdf}', format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
+  headerTemplate: '<span></span>', footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">Jābir ibn Aflaḥ, Book {book} — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
+  margin: {{ top: '8mm', bottom: '9mm', left: '8mm', right: '8mm' }} }}); await b.close(); }})();"""
+    jp = os.path.join(HERE, '.render.js'); open(jp, 'w').write(js)
+    subprocess.run(['node', jp], check=True); os.remove(jp)
+    print('wrote', pdf)
+
+
+if __name__ == '__main__':
+    main()

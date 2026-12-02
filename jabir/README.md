@@ -10,7 +10,7 @@ English translation, with commentary, of Jābir ibn Aflaḥ of Seville (fl. firs
 
 | Book | Subject | Status |
 |---|---|---|
-| I | Spherical trigonometry | Prologue drafted ([text/1-00.md](text/1-00.md)) |
+| I | Spherical trigonometry | Draft complete: [prologue](text/1-00.md), [defs. & I–X](text/1-01.md), [XI–XXVI](text/1-02.md) |
 | II | Arrangement of the spheres; spherical astronomy | — |
 | III | The Sun | — |
 | IV | The Moon | — |
