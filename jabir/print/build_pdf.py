@@ -74,21 +74,25 @@ def section(path, book):
 
 
 def main():
-    book = int(sys.argv[1]) if len(sys.argv) > 1 else 1
-    files = sorted(glob.glob(os.path.join(TEXT, f'{book}-*.md')))
-    front = f"""<div class="front"><h1>Jābir ibn Aflaḥ, <i>De astronomia</i> (<i>Iṣlāḥ al-Majisṭī</i>) — {BOOKNAMES.get(book, f'Book {book}')}</h1>
+    arg = sys.argv[1] if len(sys.argv) > 1 else '1'
+    lo, _, hi = arg.partition('-')
+    books = list(range(int(lo), int(hi or lo) + 1))
+    book = arg if len(books) > 1 else books[0]
+    label = f'Books {lo}–{hi}' if len(books) > 1 else BOOKNAMES.get(book, f'Book {book}')
+    pairs = [(f, b) for b in books for f in sorted(glob.glob(os.path.join(TEXT, f'{b}-*.md')))]
+    front = f"""<div class="front"><h1>Jābir ibn Aflaḥ, <i>De astronomia</i> (<i>Iṣlāḥ al-Majisṭī</i>) — {label}</h1>
 <p>English translation with commentary, from Gerard of Cremona's Latin as printed by Apian (Nuremberg 1534). Working draft, {datetime.date.today().isoformat()}. Diagrams are the woodcuts of the 1534 print.</p></div>"""
-    body = front + ''.join(section(f, book) for f in files)
+    body = front + ''.join(section(f, b) for f, b in pairs)
     css = CSS.replace("url('fonts/", "url('../../print/fonts/")
     doc = f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jabir Book {book}</title><style>{css}</style></head><body>{body}</body></html>'
-    hp = os.path.join(HERE, f'jabir-book{book}.html')
+    hp = os.path.join(HERE, f'jabir-book{"s" if len(books) > 1 else ""}{book}.html')
     open(hp, 'w', encoding='utf-8').write(doc)
-    pdf = os.path.join(HERE, f'jabir-book{book}.pdf')
+    pdf = os.path.join(HERE, f'jabir-book{"s" if len(books) > 1 else ""}{book}.pdf')
     js = f"""const {{ chromium }} = require('playwright');
 (async () => {{ const b = await chromium.launch(); const p = await b.newPage();
  await p.goto('file://{hp}', {{ waitUntil: 'networkidle' }}); await p.evaluate(() => document.fonts.ready);
  await p.pdf({{ path: '{pdf}', format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true,
-  headerTemplate: '<span></span>', footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">Jābir ibn Aflaḥ, Book {book} — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
+  headerTemplate: '<span></span>', footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">Jābir ibn Aflaḥ, {'Books ' + arg if len(books) > 1 else 'Book ' + str(book)} — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
   margin: {{ top: '8mm', bottom: '9mm', left: '8mm', right: '8mm' }} }}); await b.close(); }})();"""
     jp = os.path.join(HERE, '.render.js'); open(jp, 'w').write(js)
     subprocess.run(['node', jp], check=True); os.remove(jp)
