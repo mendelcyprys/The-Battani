@@ -17,5 +17,5 @@ English translation, with commentary, of Jābir ibn Aflaḥ of Seville (fl. firs
 | V | Parallax; the parallactic instrument; eclipses; distances | Draft complete: [text/5-01.md](text/5-01.md) |
 | VI | Fixed stars | Draft complete: [text/6-01.md](text/6-01.md) |
 | VII | The five planets: order, models, parameters | Draft complete: [text/7-01.md](text/7-01.md) |
-| VIII | Stations and retrogradations | — |
-| IX | Planetary latitudes, appearances and disappearances | — |
+| VIII | Stations and retrogradations | Draft complete: [text/8-01.md](text/8-01.md) |
+| IX | Planetary latitudes, appearances and disappearances | Draft complete: [text/9-01.md](text/9-01.md) |
