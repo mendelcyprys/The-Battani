@@ -40,7 +40,7 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
 - It can be saved only by appeal to the smaller fractions (thirds, fourths) that Ptolemy dropped without saying so.
 - Compare the al-Battānī chapter on chords and sines: [ch. 3](../../text/ch03.md). Jābir's own correction of Ptolemy's trigonometry is in [Book I](../../jabir/text/1-00.md).
 
-**A4. *Almagest* I.11 [Toomer I.12]: the obliquity measured at the meridian (pp. 11–≈12).**
+**A4. *Almagest* I.11 [Toomer I.12]: the obliquity measured at the meridian (pp. 11–15, continuous with A5).** Translated: [A-02](A-02.md).
 - Ptolemy found the arc between the solstices to be between 47⅔° and 47¾°. His tables actually use 47;42,40, half of which is 23;51,20.
 - His method assumes the Sun is at the solstitial point at the moment it crosses the meridian. That is true at most at one place, and on one day in the cycle.
 - He says nothing about this assumption, though he relied on it.
@@ -48,7 +48,7 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
   - This is a reference to the astronomers of al-Maʾmūn and to al-Battānī.
   - Compare the obliquity of 23;35 in [ch. 4](../../text/ch04.md), and the solar apogee in [ch. 28](../../text/ch28.md) and [ch. 33](../../text/ch33.md).
 
-**A5. *Almagest* III.1: the solstices and the length of the year (pp. ≈12–14).**
+**A5. *Almagest* III.1: the solstices and the length of the year (pp. 11–15, continuous with A4).** Translated: [A-02](A-02.md).
 - Ptolemy claims to have observed the Sun many times at the same meridian points at the solstices.
 - He also says the Sun returns to the solstitial point after whole days plus about ¼ day.
 - These two claims contradict each other: the Sun cannot return to the same point on the meridian in the following years.
@@ -56,7 +56,7 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
 - Ptolemy also admits that his equinox observations wandered a little. He blamed either the instruments or a small eccentricity of the ecliptic.
 - Compare the length of the year in [ch. 27](../../text/ch27.md) and the varying year in [ch. 52](../../text/ch52.md).
 
-**A6. *Almagest* V: the Moon's *prosneusis* (pp. ≈14–20).**
+**A6. *Almagest* V.5: the Moon's *prosneusis* (pp. 15–20).** Translated: [A-03](A-03.md).
 - Ptolemy makes the Moon's epicycle diameter always point toward a point on the far side of the Earth from the centre of the eccentric (the *nuqṭat al-muḥādhāh*).
 - A diameter is an **imagined line**. Only a real body moves, so some body must turn the epicycle to keep the diameter aimed.
 - That body would have to move first one way and then the other: two **contrary natural motions** in one heavenly body.
@@ -66,13 +66,13 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
 - The *Planetary Hypotheses* provides no body for this motion.
 - Compare the lunar model in [ch. 30](../../text/ch30.md) and [ch. 36](../../text/ch36.md), and Jābir [Book IV](../../jabir/text/4-01.md).
 
-**A7. *Almagest* VI.4 [Toomer VI.5]: the eclipse limits (pp. ≈20–23).**
+**A7. *Almagest* VI.4 [Toomer VI.5]: the eclipse limits (pp. 20–23).** Translated: [A-04](A-04.md).
 - Ptolemy fixes the limit in latitude by an arc perpendicular to the Moon's orbit, equal to the sum of the two radii, and takes the limit in longitude from it.
 - The arc perpendicular to the *ecliptic* gives a larger limit. In fact neither arc is the true limit of either kind, and mid-eclipse has no single fixed arc.
 - Ibn al-Haytham calls this a "manifest error".
 - Compare [ch. 43](../../text/ch43.md) and [ch. 44](../../text/ch44.md).
 
-**A8. *Almagest* IX.5–6: the equant (pp. ≈23–29).** This is the central doubt.
+**A8. *Almagest* IX.2, IX.5–6: the equant (pp. 23–29).** This is the central doubt. Translated: [A-05](A-05.md).
 - Ptolemy has the epicycle's centre move on the deferent, but uniformly about another point, the equant.
 - If the motion is uniform about the equant, it is non-uniform about the deferent's own centre.
 - So the deferent, the body that carries the epicycle, would have to move non-uniformly about its own centre. That contradicts the uniformity principle.
@@ -80,30 +80,29 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
 - Mercury's revolving deferent centre adds the same difficulty.
 - Compare the planetary models in [ch. 31](../../text/ch31.md) and [ch. 45](../../text/ch45.md), and Jābir [Book VII](../../jabir/text/7-01.md).
 
-**A9. *Almagest* IX.9 and X.3 [Toomer IX.8, X.2]: the eccentricities of Mercury and Venus (pp. ≈29–32).**
+**A9. *Almagest* IX.9 and X.3 [Toomer IX.8, X.2]: the eccentricities of Mercury and Venus (pp. 29–33).** Translated: [A-06](A-06.md).
 - Ptolemy finds each eccentricity from a pair of greatest elongations, one in the morning and one in the evening, which were unequal.
 - Unequal elongations mean the epicycle's centre was at different distances in the two observations.
 - His construction, however, puts the epicycle in one place and takes the two tangent angles as the sum of the two elongations. That is a "manifest impossibility".
 - So both eccentricities, and every parameter that depends on them, are unreliable. Ibn al-Haytham suggests this is why computed planetary positions often disagree with observation.
 
-**A10. Ptolemy's own admission (*Almagest* IX.2) (pp. ≈32–33).**
+**A10. Ptolemy's own admission (*Almagest* IX.2) (pp. 33–34).** Translated: [A-06](A-06.md).
 - Ptolemy concedes that he must sometimes "use things contrary to reason", such as demonstrations on bare circles.
 - Ibn al-Haytham's conclusion:
   - "The configuration Ptolemy established for the motions of the five planets is a **false configuration**."
   - "There is a true configuration for them, in existing bodies, which Ptolemy did not reach."
 
-**A11. *Almagest* XIII.1–2: the latitudes of Venus and Mercury (pp. ≈33–37).**
+**A11. *Almagest* XIII.1–2: the latitudes of Venus and Mercury (pp. 34–37).** Translated: [A-07](A-07.md).
 - Ptolemy makes the deferents of Venus and Mercury tilt north, return to the ecliptic, tilt south and return.
 - That is again **contrary motion in one heavenly body**, which is either natural or voluntary and impossible either way.
-- Ptolemy excuses it, saying that what is assumed without proof but agrees with the phenomena cannot have been found without method.
-- Ibn al-Haytham grants the method but rejects the excuse.
 - Compare planetary latitudes in [ch. 47](../../text/ch47.md), and Jābir [Book IX](../../jabir/text/9-01.md).
 
-**A12. Summing up the *Almagest* (pp. ≈37–42).**
+**A12. Summing up the *Almagest* (pp. 37–42).** Translated: [A-07](A-07.md).
 - Some of Ptolemy's errors are slips of the kind no human escapes, and these are excusable.
 - Others he committed **deliberately**: the planetary configurations. For these he has no excuse.
   - Saying that a model which is "imagination, not existence" does no harm to the predicted motions does not help.
   - Real motions cannot come from a configuration that cannot exist.
+  - Ptolemy also says (IX.2) that hypotheses agreeing with the phenomena cannot have been found without method. Ibn al-Haytham grants the method but rejects the excuse.
 - Ibn al-Haytham then lists all of Ptolemy's motions: **36 in all**.
   - Sun 1
   - Moon 5, including the *prosneusis*

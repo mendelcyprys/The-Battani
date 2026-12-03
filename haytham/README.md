@@ -28,7 +28,7 @@ The work has three parts, in Ibn al-Haytham's own order. Page numbers are those 
 |---|---|---|---|
 | — | [Synopsis of every doubt](text/00-synopsis.md) | 3–70 | draft |
 | 0 | Preface: on seeking truth in the books of the learned | 3–5 | draft: [A-01](text/A-01.md) |
-| A | Doubts on the *Almagest* | 5–42 | A1–A3 (pp. 5–10) draft: [A-01](text/A-01.md); A4 on — |
+| A | Doubts on the *Almagest* | 5–42 | complete, first draft: [A-01](text/A-01.md) (Preface, A1–A3), [A-02](text/A-02.md) (A4–A5), [A-03](text/A-03.md) (A6), [A-04](text/A-04.md) (A7), [A-05](text/A-05.md) (A8), [A-06](text/A-06.md) (A9–A10), [A-07](text/A-07.md) (A11–A12) |
 | B | Doubts on the *Planetary Hypotheses* (*Kitāb al-Iqtiṣāṣ*) | 42–64 | — |
 | C | Doubts on the *Optics* (*Kitāb al-Manāẓir*) | 64–70 | — |
 
