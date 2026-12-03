@@ -8,3 +8,11 @@ Rebuild after editing `text/`:
     NODE_PATH=$(npm root -g) python3 print/build_pdf.py
 
 (needs Node with Playwright/Chromium). Which Arabic passages and diagrams are included is set in the `EXTRA` and `FIGS` tables at the top of `build_pdf.py`. Fonts: Noto Serif and Amiri (SIL Open Font License), in `fonts/`.
+
+## Ibn al-Haytham, *Doubts concerning Ptolemy*, Part A
+
+`haytham-part-A.pdf` — the *Almagest* doubts (`haytham/text/A-01.md` … `A-07.md`) in the same two-column A4 layout: full Arabic text (Amiri, 11.5 pt, with edition-page and folio markers), selected apparatus, English translation and commentary. About 19 pages.
+
+Rebuild after editing `haytham/text/`:
+
+    NODE_PATH=$(npm root -g) python3 print/build_haytham_pdf.py
