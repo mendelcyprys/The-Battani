@@ -22,25 +22,25 @@ He will record only the places where Ptolemy **contradicts himself** or contradi
 
 ## A. Doubts on the *Almagest* (pp. 5–42)
 
-**A1. *Almagest* I.3: the Sun looks larger at the horizon (pp. 5–6).**
+**A1. *Almagest* I.3: the Sun looks larger at the horizon (pp. 5–6).** Translated: [A-01](A-01.md).
 - Ptolemy says the Sun looks larger at the horizon because of moist vapour between it and the eye.
-- In his *Optics* he says that a ray going from a rarer to a denser medium is bent so that the object should look *smaller*.
+- In his *Optics* (Book V) he says that a ray going from a rarer to a denser medium is bent so that the object should look *smaller*.
 - So the two explanations contradict each other.
 - Ibn al-Haytham later gave his own psychological account of the Moon illusion, in *Optics* VII.
 
-**A2. *Almagest* I.5: the Earth in the middle (pp. 6–8).**
+**A2. *Almagest* I.5: the Earth in the middle (pp. 6–9).** Translated: [A-01](A-01.md).
 - Ptolemy treats "the Earth displaced up or down" and "displaced east or west" as different cases.
 - Relative to the centre of the world, every displacement is the same kind.
 - Relative to the Earth's inhabitants, a displacement "up" for one people is east, west or down for others.
 - Ibn al-Haytham rejects an apologist's reading that Ptolemy meant "relative to some inhabitants".
 
-**A3. *Almagest* I.10 (table of chords): the chord of 1° (pp. 8–9).**
+**A3. *Almagest* I.9 [Toomer I.10] (table of chords): the chord of 1° (pp. 9–10).** Translated: [A-01](A-01.md).
 - Ptolemy shows the chord of 1° is less than, and also greater than, 1;2,50, and concludes that it *is* 1;2,50.
 - Taken literally, "something smaller than a given amount and larger than it is that amount" is a contradiction.
 - It can be saved only by appeal to the smaller fractions (thirds, fourths) that Ptolemy dropped without saying so.
 - Compare the al-Battānī chapter on chords and sines: [ch. 3](../../text/ch03.md). Jābir's own correction of Ptolemy's trigonometry is in [Book I](../../jabir/text/1-00.md).
 
-**A4. *Almagest* I.12: the obliquity measured at the meridian (pp. ≈9–12).**
+**A4. *Almagest* I.11 [Toomer I.12]: the obliquity measured at the meridian (pp. 11–≈12).**
 - Ptolemy found the arc between the solstices to be between 47⅔° and 47¾°. His tables actually use 47;42,40, half of which is 23;51,20.
 - His method assumes the Sun is at the solstitial point at the moment it crosses the meridian. That is true at most at one place, and on one day in the cycle.
 - He says nothing about this assumption, though he relied on it.
