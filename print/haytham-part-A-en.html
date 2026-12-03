@@ -1,0 +1,646 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ibn al-Haytham, Shukuk, Part A</title>
+<style>
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-400-normal.woff2'); font-weight: 400; font-style: normal; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-ext-400-normal.woff2'); font-weight: 400; font-style: normal; unicode-range: U+0100-02FF, U+1E00-1EFF, U+2020, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-400-italic.woff2'); font-weight: 400; font-style: italic; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-ext-400-italic.woff2'); font-weight: 400; font-style: italic; unicode-range: U+0100-02FF, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-700-normal.woff2'); font-weight: 700; font-style: normal; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-ext-700-normal.woff2'); font-weight: 700; font-style: normal; unicode-range: U+0100-02FF, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'NS'; src: url('fonts/noto-serif-latin-700-italic.woff2'); font-weight: 700; font-style: italic; }
+@font-face { font-family: 'Amiri'; src: url('fonts/amiri-arabic-400-normal.woff2'); font-weight: 400; }
+@font-face { font-family: 'Amiri'; src: url('fonts/amiri-arabic-700-normal.woff2'); font-weight: 700; }
+
+@page { size: A4; margin: 8mm 8mm 9mm 8mm; }
+html { -webkit-print-color-adjust: exact; }
+body { font-family: 'NS', 'Amiri', 'DejaVu Serif', serif; font-size: 8.4pt; line-height: 1.24; color: #000;
+       column-count: 2; column-gap: 5mm; column-rule: 0.3pt solid #bbb; margin: 0; hyphens: auto; }
+a { color: inherit; text-decoration: none; }
+p, li { margin: 0 0 2.6pt; text-align: justify; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 2.6pt; padding-left: 11pt; }
+li { margin-bottom: 0.8pt; }
+li > ul, li > ol { margin-top: 0.8pt; }
+h1 { column-span: all; font-size: 10.5pt; font-weight: 700; margin: 6pt 0 2pt; padding-top: 2.5pt;
+     border-top: 0.8pt solid #000; break-after: avoid; }
+h2 { font-size: 8.6pt; font-weight: 700; margin: 4pt 0 1.5pt; break-after: avoid; font-variant: small-caps;
+     letter-spacing: .3pt; border-bottom: 0.3pt solid #999; }
+h3 { font-size: 8.4pt; font-weight: 700; margin: 3pt 0 1pt; break-after: avoid; }
+blockquote { margin: 1pt 0 3pt 6pt; padding-left: 4pt; border-left: 0.8pt solid #888; }
+blockquote p { margin-bottom: 1.5pt; }
+table { border-collapse: collapse; font-size: 7pt; margin: 2pt 0 4pt; width: 100%; break-inside: avoid; }
+th, td { border: 0.3pt solid #888; padding: 0.6pt 2pt; text-align: left; vertical-align: top; }
+th { font-weight: 700; }
+table.meta { column-span: all; width: auto; }
+table.meta td:first-child { font-weight: 700; white-space: nowrap; }
+.com { font-size: 7.8pt; line-height: 1.22; }
+.app { font-size: 7.2pt; line-height: 1.25; }
+.app li { margin-bottom: 0.5pt; }
+.ar { direction: rtl; unicode-bidi: isolate; font-family: 'Amiri', serif; font-size: 11.5pt; line-height: 1.62;
+      text-align: justify; hyphens: none; margin: 0 0 3pt; }
+h3.ar { font-size: 11.5pt; text-align: right; margin-top: 3pt; }
+blockquote.ar { margin: 1pt 6pt 3pt 0; padding: 0 4pt 0 0; border-left: none; border-right: 0.8pt solid #888;
+                color: #222; }
+.mk { font-family: 'NS', serif; font-size: 6.3pt; color: #666; unicode-bidi: isolate; }
+.front { column-span: all; margin-bottom: 3pt; }
+.front h1 { border-top: none; font-size: 13pt; margin: 0 0 2pt; padding: 0; }
+.arT { direction: rtl; font-family: 'Amiri', serif; font-size: 16pt; text-align: center; margin: 2pt 0; }
+.front p { font-size: 7.8pt; }
+.toc { column-span: all; font-size: 7.6pt; margin: 0 0 4pt; }
+.toc td { border: none; border-bottom: 0.3pt solid #ccc; }
+</style></head><body><div class="front">
+<h1>Ibn al-Haytham, <i>Doubts concerning Ptolemy</i> (<i>al-Shukūk ʿalā Baṭlamyūs</i>), Part A: the <i>Almagest</i></h1>
+<div class="arT" dir="rtl" lang="ar">الشكوك على بطلميوس</div>
+<p>Working draft, 2026-12-03. English translation, made from the Arabic of the edition of A. I. Sabra and N. Shehaby (Cairo 1971), pp. 3–42, with commentary. References are to Toomer's <i>Almagest</i> (chapter numbers in the Arabic tradition sometimes run one behind Toomer's) and to al-Battānī and Jābir ibn Aflaḥ in this repository. The Arabic text and apparatus are in the companion edition, haytham-part-A.pdf. First draft throughout.</p>
+</div>
+<table class="toc"><tr><td><a href="#A-01">A-01</a></td><td>Preface; doubts on <em>Almagest</em> I.3, I.5 and I.9</td></tr><tr><td><a href="#A-02">A-02</a></td><td>Doubt on <em>Almagest</em> I.11 and III.1: the solstices, the obliquity and the year</td></tr><tr><td><a href="#A-03">A-03</a></td><td>Doubt on <em>Almagest</em> V.5: the <em>prosneusis</em> of the Moon's epicycle</td></tr><tr><td><a href="#A-04">A-04</a></td><td>Doubt on <em>Almagest</em> VI.4: the eclipse limits</td></tr><tr><td><a href="#A-05">A-05</a></td><td>Doubt on <em>Almagest</em> IX.2, IX.5–6: the equant</td></tr><tr><td><a href="#A-06">A-06</a></td><td>Doubts on <em>Almagest</em> IX.9 and X.3 (the eccentricities of Mercury and Venus) and on Ptolemy's admission in IX.2</td></tr><tr><td><a href="#A-07">A-07</a></td><td>Doubts on <em>Almagest</em> XIII.1 (the latitudes of Venus and Mercury), and the summing-up of the <em>Almagest</em> doubts</td></tr></table><h1 id="A-01">Preface; doubts on <em>Almagest</em> I.3, I.5 and I.9</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 3–10 (scan PDF pp. 28–35); MSS Bodleian, fol. 162v–165v (ب), and Alexandria, fol. 1v–3r (س)</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>I.3, I.5, I.10</td>
+</tr>
+</tbody>
+</table>
+<h2>English translation</h2><p><strong>In the name of God, the Merciful, the Compassionate. My trust is in God alone. A treatise by al-Ḥasan ibn al-Ḥasan ibn al-Haytham on the doubts concerning Ptolemy.</strong></p>
+<h3>Preface</h3>
+<p>Truth is sought for its own sake. Whoever seeks a thing for its own sake cares for nothing but finding it. But finding the truth is hard, and the road to it is rough. Truths are sunk in uncertainties, and it is in the nature of all men to think well of scholars. So when someone reads the books of scholars and gives himself up to his nature, making it his aim to understand what they said and the conclusions they reached, the truths in his mind become the ideas they intended and the ends they pointed to. Yet God has not kept scholars from error, nor guarded their knowledge from shortcomings and flaws. If He had, scholars would not disagree on anything in the sciences, nor would their opinions divide on any truth of things. In fact the opposite is the case.</p>
+<p>The seeker of truth, then, is not the one who reads the books of the ancients and, giving himself up to his nature, thinks well of them. The seeker of truth is the one who <strong>suspects his own opinion of them</strong> and holds back judgement on what he understands from them. He follows argument and demonstration, and not the word of a speaker who is a human being, by his very constitution subject to every kind of flaw and deficiency. When a man reads the books of the sciences, and his aim is to know the truth, it is his duty to <strong>make himself the adversary</strong> of everything he reads. He must turn his thought over its main text and all its margins and attack it from every side and quarter. He must also suspect himself while he attacks it, so that he is neither unfair to it nor too lenient with it. If he takes this road, the truths will be revealed to him, and whatever shortcomings and uncertainties there may be in the words of those before him will come to light.</p>
+<p>When we studied the books of the man famed for excellence, skilled in mathematical ideas and pointed to as the authority in the exact sciences — I mean Ptolemy the Claudian — we found in them many sciences and abundant ideas, of great use and great profit. But when we attacked them and sifted them, trying to be fair to him and to do justice to the truth against him, we found in them doubtful places, ugly expressions and contradictory ideas. These are few beside the many correct ideas in which he hit the mark. Still, we judged that to keep silent about them would wrong the truth and offend against it. It would also be unjust to those who will study his books after us if we hid this from them. We found that the most fitting course was to mention these places and bring them to light for whoever will strive afterwards to close their gaps and correct their ideas, in every way that can lead to their truths.</p>
+<p>We do not mention in this treatise all the doubts that are in his books. We mention only the contradictory places, and the errors that admit no interpretation. Unless correct explanations and consistent configurations are found for these, the ideas he established and the planetary motions he worked out will fall to pieces. The remaining doubts do not contradict the established principles. They can be resolved without any principle being overturned or changed. God is our helper in all this, as He wills.</p>
+<h3>A1. <em>Almagest</em> I.3: the Sun larger at the horizon</h3>
+<p>As for his book called the <em>Almagest</em>: we found that he said in the third chapter of its first book, on the heavens being spherical, that the Sun is seen larger at the horizon than when it is in mid-heaven. The reason, he says, is that a moist vapour, the one that surrounds the Earth, comes between the eye and the Sun, and so it is seen that way, "just as things thrown into water look larger, and the deeper they sink the more their size increases". He is pointing out that the moist vapour is at the horizon and not in mid-heaven, and that this is why we see the Sun larger at the horizon.</p>
+<p>But he says in the fifth book of his work on <em>Optics</em> that the body of the heavens is rarer than the body of air, meaning more transparent. At the end of that book he showed that when the eye is in a denser body and the visible object in a rarer one, the object is seen <strong>smaller</strong> than it would be seen along a straight line. And it is clear from what he says in that book about glass, water and air that the denser the body next to the eye, the more the ray is bent away from the perpendicular that lies in the rarer body. It follows that the ray bent toward an object in the rarer body is more converging and makes a narrower angle. It follows from this that the denser the air becomes, the <strong>smaller</strong> an object in the heavens looks.</p>
+<p>These two ideas contradict each other. If the moist vapour is at the horizon and not in mid-heaven, and the vapour is denser than the rest of the air, and the heavens are rarer than the air, then the Sun must be seen smaller at the horizon than in mid-heaven. For the vapour at the horizon is denser than the air in mid-heaven, while the heavens are one and the same everywhere. And what we observe is the opposite.</p>
+<h3>A2. <em>Almagest</em> I.5: the Earth's place</h3>
+<p>In the fifth chapter of the first book, on the Earth being in the middle of the heavens, he answers those who say its place is the first of the three, namely off the axis but equidistant from the poles. What he says is as follows: "if we imagine it", meaning the Earth, "displaced, with people [on it], upward or downward." So he made "up" and "down" two different positions in relation to the centre of the world. But every place around the centre that is equidistant from the poles is one and the same position in relation to the centre, and the same absurdity follows from all these places. So his distinguishing "up" from "down" in relation to the centre of the world is a <strong>conceptual error</strong>.</p>
+<p>Then he says next on the same matter:</p>
+<blockquote>
+<p>And if we imagine the Earth displaced, with people [on it], toward the east or the west …</p>
+</blockquote>
+<p>So he made east and west directions other than up and down. This too is an error like the first, because east, west, up and down are all one position in relation to the centre of the world.</p>
+<p>Someone might interpret Ptolemy like this: "By 'up' and 'down' Ptolemy meant in relation to some inhabitants of the Earth, not in relation to the centre of the world. Likewise by 'toward the east or the west' he means in relation to some inhabitants of the Earth." The answer to this interpretation is as follows. The Earth's inhabitants either have their feet toward the centre of the world or toward the centre of the Earth.</p>
+<ul>
+<li>If their feet are toward the <strong>centre of the world</strong>, then when the Earth is displaced from the centre of the world it carries all the people of the Earth <strong>upward only</strong>, and all the other positions fall away. [The text then repeats this case, with "centre of the Earth"; see the note.]</li>
+<li>If their feet are toward the <strong>centre of the Earth</strong>, then when the Earth is displaced upward for some people, it carries some inhabitants toward their east and the rest toward their west. That is because the middle of each people's sky — their meridian — is the east of those to the west of that people, and the west of those to the east of them. Likewise, when it is displaced downward for some people, it carries some inhabitants toward their east and the rest toward their west. For the middle of each people's sky that lies toward their feet — their meridian of day and night [i.e. the lower meridian] — is the east of those to the east of that people, and the west of those to the west of them.</li>
+</ul>
+<p>So making east and west two further positions, besides up and down, is a conceptual error: up and down for one people are east and west for the rest of the Earth's inhabitants. Therefore, when the Earth is displaced from the centre of the world, it is displaced upward in every case in relation to the centre of the world, and for some of its inhabitants it is displaced up and down. The four positions he distinguished are then only two. And if the Earth is displaced upward for the inhabitants of one end of the inhabited world, with the inhabited part in one half of the Earth, it is displaced downward for those at the other end, and toward east or west for all the rest of the inhabited world. Then this one position is all four of the positions he distinguished.</p>
+<p>So dividing the positions into four is an error in every case. If the relation is to the centre of the world, the four positions he mentioned are one position. If the relation is to the inhabitants of the Earth, the four positions are either one position or only two. If his relation was to the centre of the world, he should have said: "if we imagine it displaced, with people, from the centre, while its distances from the two poles are equal" — and every position around the centre would come under that. If his relation was to the Earth's inhabitants, he should have said, after finishing with the absurdities that follow from "up" and "down": "and when it is displaced upward or downward for some people, it is displaced toward the east and the west for others", and then stated the absurdity that follows from east and west.</p>
+<h3>A3. <em>Almagest</em> I.9 [Toomer I.10]: the chord of one degree</h3>
+<p>In the ninth chapter of the first book, on finding the chord of one degree, he says: "the chord of a degree is less than 1 part 2 minutes 50 seconds, and more than 1 part 2 minutes 50 seconds; so it is 1 part 2 minutes 50 seconds." So he made a single line, the chord of one degree, smaller than one and the same amount and greater than that same amount, and therefore that amount itself. This is a contradictory statement, and besides that an ugly one, which the ear spits out and no one can bear to hear. No reasonable person disputes that what is smaller than a given thing is neither greater than that thing nor equal to it.</p>
+<p>If an interpreter explains him and draws out a sense in which his statement is correct, it will be this:</p>
+<ul>
+<li>The amount he pointed to, 1;2,50, than which the chord of a degree is smaller, has small parts with it, namely thirds, fourths and so on.</li>
+<li>The amount 1;2,50 than which the chord of a degree is greater has small parts with it too, fewer than those with the first.</li>
+<li>So the chord of a degree is 1;2,50 together with small parts fewer than those with the first amount and more than those with the second.</li>
+</ul>
+<p>But this sense is not valid, and is no acceptable statement, until those small parts have been shown by calculation and stated, and the small parts that go with the chord of the degree have been shown. Once that is shown, the chord of one degree is not 1;2,50, but more than that amount. Then, if he wanted to drop the small parts by way of approximation, he would drop them after the sense had been made correct. But as long as he does not mention the small parts, his statement that the chord of a degree is smaller than one and the same amount and greater than that same amount is a contradictory and ugly statement, whose like must not appear in mathematical books.</p>
+<h2>Commentary</h2><div class="com"><p><strong>The preface.</strong> These two paragraphs are among the most quoted passages in Arabic science, and with reason. They state a method: the reader of an authority must make himself its "adversary" (<em>khaṣm</em>), and must also suspect himself while doing so. The pairing is what matters. Ibn al-Haytham is not recommending scepticism for its own sake. He wants a disciplined double suspicion, of the book and of one's own goodwill toward it.</p>
+<p>He also limits his scope from the start. He will record only contradictions, and errors that "admit no interpretation" (<em>lā taʾawwul fīhā</em>). The word <em>taʾawwul</em> matters here. In A2 and A3 he imagines an interpreter (<em>mutaʾawwil</em>) who rescues Ptolemy. He says what the rescue would need, and shows that Ptolemy did not supply it.</p>
+<p><strong>A1. The horizon illusion.</strong></p>
+<ul>
+<li>In <em>Almagest</em> I.3 Ptolemy explains the larger appearance of heavenly bodies near the horizon, and the shorter apparent distances between stars there, by the moist atmosphere: "just as objects in water appear larger, and the more so the deeper they sink" (<em>Almagest</em> I.3).</li>
+<li>Ibn al-Haytham sets this against Ptolemy's own <em>Optics</em> V. There, refraction from a rarer medium into a denser one where the eye is bends the rays toward the normal. So an object in the rarer medium subtends a <em>smaller</em> angle.</li>
+<li>If the heavens are rarer than air, and the horizon vapour denser still, the refraction account predicts a <em>smaller</em> Sun at the horizon.</li>
+<li>The objection is sound as an argument from Ptolemy's own premises. The water analogy works the other way round: there the object is in the denser medium.</li>
+</ul>
+<p>Two things are worth noting:</p>
+<ol>
+<li>Ptolemy's <em>Optics</em> survives only in Eugenius of Sicily's Latin, made from the Arabic. This passage confirms that the Arabic Ibn al-Haytham read contained Book V on refraction with the "rarer heavens".</li>
+<li>In his own <em>Optics</em> (Book VII), Ibn al-Haytham argues, as here, that refraction cannot make horizon objects look larger. He explains the illusion instead by the way the mind judges size and distance against a vault of sky that looks flattened.</li>
+</ol>
+<p><strong>A2. "Up", "down", "east", "west".</strong></p>
+<ul>
+<li>In <em>Almagest</em> I.5 Ptolemy considers three ways the Earth could be off-centre. The first is off the axis but equidistant from both poles. Against this he argues: if it were displaced "upward or downward" for some people, those people would never see equal day and night; if displaced "toward east or west", the horizon would cut the ecliptic unequally.</li>
+<li>Ibn al-Haytham objects to the classification itself. Relative to the centre of the world, all four are the same displacement. Relative to inhabitants, they are not four distinct cases either, since one people's "up" is other peoples' "east" and "west".</li>
+<li>The apparatus shows that the Arabic <em>Almagest</em> (ج) read "rising <strong>with people above them</strong>, or sinking with them below them". That is, relative to the inhabitants. So the apologist's reading, which Ibn al-Haytham sets aside, is probably what the <em>Almagest</em> meant. (Check against Toomer's translation and the Greek.) Ibn al-Haytham's real point is the second one: as a classification relative to inhabitants, "up/down" and "east/west" are not exclusive cases. Ptolemy should have taken one displacement and drawn both consequences from it.</li>
+<li><strong>The doubled sentence on p. 7.</strong> As printed, the case "feet toward the centre of the Earth" first repeats the conclusion of the case "feet toward the centre of the world" ("upward only"). Then it is stated again, with the correct conclusion (east and west for others). The apparatus shows the copyists' trouble here (an interlinear correction in ب, an omission in س, a marginal addition in ب). It is best taken as dittography, and the translation gives the argument without the repetition.</li>
+</ul>
+<p><strong>A3. The chord of one degree.</strong></p>
+<ul>
+<li>In <em>Almagest</em> I.10 Ptolemy brackets the chord of 1° between bounds derived from the chords of ¾° and 1½°. The bounds agree to the seconds place, so he concludes that crd 1° = 1;2,50.</li>
+<li>The Arabic <em>Almagest</em> quoted by the editors (ج) gives fuller values: less than 1;2,50,40 and more than 1;2,50, so that "the less and the more divide the forty thirds". In Ibn al-Haytham's text (or in his reading of it) the thirds have dropped out, leaving the formula "less than 1;2,50 and more than 1;2,50, therefore 1;2,50".</li>
+<li>His complaint is logical rather than numerical. The procedure is fine once the smaller orders are stated. Without them the sentence says <em>x</em> &lt; <em>a</em>, <em>x</em> &gt; <em>a</em>, therefore <em>x</em> = <em>a</em>.</li>
+<li>This is a quarrel with wording. It is the least important of the doubts and, as the editors note, partly a quarrel with his own copy of the <em>Almagest</em>.</li>
+<li>Compare al-Battānī's treatment of chords and sines in <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch03.md">ch. 3</a>, which drops chords for half-chords (sines) altogether. Jābir rebuilds the trigonometry in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/1-00.md">Book I</a>.</li>
+</ul></div><h1 id="A-02">Doubt on <em>Almagest</em> I.11 and III.1: the solstices, the obliquity and the year</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 11–15 (scan PDF pp. 36–40); ب fol. 165v–167v, س fol. 3v–4v</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>I.12, III.1</td>
+</tr>
+</tbody>
+</table>
+<p>The synopsis lists this as two doubts, A4 and A5. In the text it is one continuous argument: the meridian method of I.11 cannot fix the solstitial point, so the year of III.1 is not established either.</p>
+<h2>English translation</h2><p>In the eleventh chapter of the first book, on the arc between the solstices, he says that he made an instrument and set it up in the plane of the meridian. He observed the Sun at the times of noon, and so learned its place each day and its distance from the zenith. Then he says:</p>
+<blockquote>
+<p>We found that the arc from the greatest distance in the north — meaning on the meridian — to the greatest distance in the south, which is the arc between the solstices, is always 47 parts and more than ⅔ of a part, and less than ½ + ¼ of a part.</p>
+</blockquote>
+<p>Here he has used two ideas that spoil the amount of the arc between the solstices and the amount of the obliquity. On top of that, what he has used makes him contradict himself.</p>
+<p><strong>The first idea.</strong> He assumes that the Sun is at the solstitial point at the moment it is on the meridian, and that is not necessarily so. Even if it happened so at one place in the inhabited world, at the other places of the inhabited world it would be somewhere other than the solstitial point. This did not escape him; he allowed himself the liberty by way of approximation. But he did not say that he was allowing himself this. He should have exposed the point and shown how it could be made exact.</p>
+<p>He also says that he observed it many times at the very same parts of the meridian at the summer and winter solstices. But if the Sun reaches the solstitial point at noon at some place, it does not return to that solstice at noon on any day at that place. For he himself says, on the length of the solar year, that the Sun returns from the solstitial point to that same point in whole days plus nearly a quarter of a day.</p>
+<p>Suppose, then, that the Sun is observed until it reaches the limit of its northern declination, and the point it reached on the meridian is fixed. If it was at the solstitial point at that moment, then in the second year it does not return to that point of the meridian in any way. When it has gone round its whole days and comes to the meridian, it is not at the solstitial point, so it does not pass the point of the meridian it passed when it was at the solstice. And when it has completed its circuit and reaches the solstitial point, that moment is later than its time on the meridian by less than a quarter of a day, as he said. So at the time of the solstice it is not on the meridian. Likewise, if at the first time it was on the meridian but not at the solstitial point, at some other point, then in the second year it does not return to that point of the meridian either, since the same follows for this point as for the first.</p>
+<p>So it is clear from what we have said that if the Sun passes a point of the meridian of some place, it does not return to that point in the second year. It follows that it does not return to that point in the third year or the fourth either. Moreover, whether its return to that point of the meridian at some time is possible or impossible is one of the difficult questions that have not been settled to this day.</p>
+<p>So his statement that he observed the Sun over many revolutions at the very same parts of the meridian at the solstices, and his statement on the solar year that the Sun returns from the solstitial point to that same point in whole days plus nearly a quarter of a day, are two <strong>contradictory statements</strong>.</p>
+<p>Ptolemy took the place of the solstitial point on the meridian only approximately, and by an approximation that is not close but far from the truth. He said that the arc between the solstices is 47 parts and more than ⅔ and less than ½ + ¼. Then he made it 47 parts 42⅔ minutes, since he made half of it, in the table of declination, 23 degrees 51 minutes 20 seconds. And if this arc is only approximate and not exact, then the length of the solar year cannot be known, when the Sun's place is observed on the meridian. There is no way to establish the solar year except by first establishing the solstitial point and the moment at which the Sun reaches it, and the solstitial point is not established by observing the Sun on the meridian. The slight approximation in the arc between the solstices makes a large difference in the length of the solar year. If the arc between the solstices is not determined, the solstitial point is not fixed. If the solstitial point is not fixed, the Sun's return from that point to that point is not determined.</p>
+<p>Ptolemy did not show how the solstitial point is established, nor how the moment the Sun reaches it is known. So <strong>the Sun's obliquity, the solar year, and the solstitial and equinoctial points are not known from what Ptolemy says.</strong> Yet he built all the motions of the planets and their configurations, and all astronomical work, on the length of the solar year, the obliquity, and the solstitial and equinoctial points, and on these being known exactly. He did not establish them, nor show how they are established.</p>
+<p>What shows that the obliquity he gave was not exact is this: <strong>when later astronomers observed it, they found it different from what he gave; they also found the apogee in a place other than the one he gave, though he thinks it does not move.</strong></p>
+<p><strong>The second idea</strong> that spoils the amount of the obliquity is this. In this chapter he assumed that the circle of the Sun's course, which he calls the ecliptic, is a great circle. He did not show that it is great. He took it that it inclines to the north and the south equally, and because of this equal inclination he believed it to be great. He did not show that this is so; he simply took it, without argument or proof. And yet he says, when he discusses the solar year, that he observed the equinoxes and found them falling a little early and a little late. That variation, he says, may be due to error in the instruments, or it may be due to the position of the ecliptic, that is, its centre lying a little away from the centre of the world.</p>
+<h2>Commentary</h2><div class="com"><p><strong>The meridian method.</strong> In <em>Almagest</em> I.12 Ptolemy measures the noon altitudes of the Sun at the two solstices with a meridian ring and a plinth (the "brick"). He takes their difference as twice the obliquity: between 47;40° and 47;45°. He then adopts 47;42,40, so that ε = 23;51,20. That is the value in his declination table, which Ibn al-Haytham cites.</p>
+<p>Ibn al-Haytham's point is exact.</p>
+<ul>
+<li>A noon observation gives the Sun's declination at <em>noon</em>. The solstice falls at some moment of the day, and in general not at noon. Near the solstice the declination changes very slowly, so the error is small. That is why the method works in practice.</li>
+<li>Since the year is not a whole number of days, the noon positions near the solstice differ from year to year.</li>
+<li>So the claim to have observed the Sun "many times at the very same parts of the meridian" cannot be literally true.</li>
+</ul>
+<p>He then adds a systematic complaint, which is the real force of the doubt:</p>
+<ul>
+<li>Ptolemy never says how the instant of the solstice is found.</li>
+<li>The year length, the equinoxes and solstices, and therefore every mean motion depend on such instants.</li>
+</ul>
+<p>Ptolemy's actual solstice timings (III.1) are among the weakest data in the <em>Almagest</em>, as modern analysis confirms.</p>
+<p><strong>"The later astronomers".</strong> This is the passage that bears most directly on al-Battānī.</p>
+<ul>
+<li><strong>The obliquity.</strong> The astronomers of al-Maʾmūn (c. 830) found ε ≈ 23;33 or 23;35, and al-Battānī found <strong>23;35</strong> (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch04.md">ch. 4</a>). That is a quarter of a degree below Ptolemy's 23;51,20. Ibn al-Haytham treats the discrepancy as a sign that Ptolemy's value was never properly established. He does not treat it as a real secular change, though the obliquity does in fact decrease, by about 0.47′ a year.</li>
+<li><strong>The solar apogee.</strong> Ptolemy kept the apogee fixed at Gemini 5;30 (65;30°). al-Battānī found it at <strong>82;17</strong> (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch28.md">ch. 28</a>) and argued that it moves with the precession (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch33.md">ch. 33</a>). Ibn al-Haytham cites this too as a later correction.</li>
+</ul>
+<p><strong>Is the ecliptic a great circle?</strong> Ptolemy assumes the Sun's circle is a great circle, centred on the Earth, because the extreme declinations north and south are equal. Ibn al-Haytham objects that equal inclination does not <em>prove</em> this. Ptolemy himself admitted, when discussing the equinoxes in <em>Almagest</em> III.1, that the scatter of his equinox timings could be due to instrumental error <em>or</em> to a slight displacement of the ecliptic's centre. The objection is a fair one in method. It also bears on the "varying year" that al-Battānī discusses and rejects in <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch52.md">ch. 52</a>, and on the length of the year in <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch27.md">ch. 27</a>.</p></div><h1 id="A-03">Doubt on <em>Almagest</em> V.5: the <em>prosneusis</em> of the Moon's epicycle</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 15–20 (scan PDF pp. 40–45); ب fol. 167v–169v, س fol. 4v–5v</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>V.5; III.3</td>
+</tr>
+</tbody>
+</table>
+<h2>English translation</h2><p>In the fifth chapter of the fifth book, on the facing (<em>muḥādhāh</em>) of the Moon's epicycle diameter, he says this. The diameter of the Moon's epicycle that ends at the epicycle's apogee always faces a point beneath the centre of the world, whose distance from the centre of the world equals the distance of the centre of the world from the centre of the eccentric.</p>
+<p>Now the eccentric moves the epicycle. So when the epicycle is at the apogee of the eccentric, the epicycle's diameter ending at its apogee always faces the centre of the eccentric. When the carrying eccentric moves and moves the epicycle with it, the diameter of the eccentric that passed through the epicycle's apogee moves with the epicycle, or a line that stands in its place in imagination does. The epicycle diameter through the apogee moves with it. So this diameter never faces any point other than the centre of the eccentric, unless the diameter moves and changes its position, so that by the change of its position it faces another point.</p>
+<p>The epicycle's diameter is an <strong>imagined line</strong>. An imagined line does not move of itself with a perceptible motion that produces something existing in the world. Likewise the plane of the epicycle is an imagined plane, and an imagined plane does not move perceptibly. <strong>Nothing moves perceptibly, producing something existing in the world, except a body existing in the world.</strong> It follows that it must be the body of the epicycle that moves, and its motion results in the change of position of the epicycle diameter, so that it faces a point other than the one it faced.</p>
+<p>In the <em>Planetary Hypotheses</em> (<em>Kitāb al-Iqtiṣāṣ</em>) Ptolemy assigned to the Moon's epicycle a sphere or a sawn segment (<em>manshūr</em>). This moves the planet round the epicycle — the circle — in a circular motion about the circle's centre. The diameter ending at the apogee can be imagined as moving with this motion, or as fixed while the body moves. If the body is imagined as moving and the diameter as moving with it, then the diameter moves circularly about the centre of the epicycle circle. Its end at the perigee then moves on the circumference of the epicycle, and with this motion it never faces one and the same point.</p>
+<p>But by his assumption this diameter always faces one and the same point, while the body of the epicycle moves with a uniform, continuous circular motion. So the diameter needs <strong>another mover</strong> to keep it always aimed at the assumed point. No motion exists in the world perceptibly except belonging to a body. So this motion needs another body, either a sphere or a sawn segment, which moves the epicycle with a motion that carries its diameter along and brings it to face the assumed point. <strong>Ptolemy did not assign, in the <em>Planetary Hypotheses</em>, any body from which this motion could come.</strong></p>
+<p><strong>Second: such a body would move with contrary motions.</strong> Suppose a body is assigned to this motion to move the epicycle. That body would have to move with two contrary motions.</p>
+<ul>
+<li>When the epicycle leaves the apogee of the eccentric, the diameter ending at the epicycle's apogee moves so that it comes to face the point of facing beneath the centre of the world. This happens by the epicycle's apogee moving toward the side of the eccentric's apogee, until its perigee faces the point of facing.</li>
+<li>When the diameter has reached the point of facing, it makes an angle at the epicycle's centre with the line drawn from the centre of the carrying eccentric to the epicycle's centre. So the body moving the diameter with this motion moves toward the side of the eccentric's apogee.</li>
+<li>As the epicycle is carried on by the motion of its carrying sphere, the body moving the diameter keeps moving in the same direction, because the angle at the epicycle's centre between the two diameters widens. That much is clear from what Ptolemy says about the Sun's eccentric.</li>
+<li>The body goes on moving, and the angle widening, until the line ending at the apogee stands at right angles to the diameter of the world through all the centres. <strong>There the body's motion ends</strong>, for at that place the angle at the epicycle's centre is at its greatest.</li>
+<li>When the epicycle moves on from there, the body moving the diameter moves <strong>in the opposite direction</strong> to the one it was moving in, toward the side of the carrying sphere's perigee, because the angle at the epicycle's centre now shrinks. This shows that the apogee of the epicycle diameter is approaching the apogee of the diameter facing the centre of the carrying sphere, the sphere that moves the epicycle.</li>
+<li>The body goes on moving toward the perigee side of the carrier, until the epicycle's centre is at the perigee. Then the two diameters coincide with the diameter of the world, and the three diameters become one straight line.</li>
+<li>When the epicycle moves on from there, the body moving the diameter keeps moving in the direction it was moving. The end of the carrier's diameter that moves the epicycle is now nearer the carrier's perigee than the end of the epicycle diameter at the apogee, and the apogee of this diameter keeps moving away from it, because the angle at the epicycle's centre widens here. So this motion of the epicycle diameter is in the direction it was moving when it reached the carrier's perigee.</li>
+<li>The body goes on moving in this direction until the diameter stands at right angles to the diameter of the world on the other side of the carrier, since the angle at the epicycle's centre grows until it reaches this place.</li>
+<li>When the epicycle moves on from there with the carrier's motion, the body moving the diameter moves <strong>opposite</strong> to the direction it was moving before the diameter became perpendicular, that is, back in the direction it moved at first. For in this state the angle at the epicycle's centre shrinks.</li>
+</ul>
+<p>So the epicycle diameter cannot move and always face the point of facing unless the epicycle has a body that moves it, with a motion other than two others: the motion with which the carrier moves (the motion in longitude) and the motion with which the planet moves about the epicycle's centre (the motion in anomaly). And that body would have <strong>two contrary, natural, perpetual motions</strong>. This is a gross absurdity: that one body should have two contrary natural perpetual motions.</p>
+<ul>
+<li>If it is said that they are <strong>voluntary</strong>, it follows that a part of the heavens chooses two contrary choices. Its substance would then be composed of two contrary substances, or of contrary substances, and that is impossible according to all the philosophers.</li>
+<li>If it is said that these two motions belong to <strong>two bodies</strong>, not one, it follows that each of the two bodies moves for a time, then rests for a time, then moves again. So each of the two bodies would be composed of two contrary substances, and that is impossible.</li>
+</ul>
+<p>Every arrangement one assumes for the motion of this diameter leads to a gross absurdity. And since it is impossible to assume a body of this description, it is impossible for the epicycle diameter to move so as to face the assumed point.</p>
+<p><strong>Third: Ptolemy's own principle.</strong> If he allows a body in the heavens that moves with two contrary perpetual motions, or moves for a time and rests for a time, then the principle he laid down in the third chapter of the third book is overthrown. That chapter is on the principles assumed for uniform motion. He says in it:</p>
+<blockquote>
+<p>First, one must know in general that the displacements of the planets by their own motions, against the motion of the heavens, and likewise the forward motion of them all, are all uniform in their nature.</p>
+</blockquote>
+<p>Then he says:</p>
+<blockquote>
+<p>In them there is no disorder at all, of the kind that appears in them, from which anything really inconsistent would follow, because they are eternal; and two contrary motions in one body are the extreme of the irregularity that leads to destruction.</p>
+</blockquote>
+<p>These two ideas contradict each other.</p>
+<h2>Commentary</h2><div class="com"><p><strong>What the <em>prosneusis</em> is.</strong> In Ptolemy's final lunar model (<em>Almagest</em> V.2–5) the Moon's epicycle is carried on an eccentric deferent whose centre revolves about the Earth. The mean apogee of the epicycle, from which the anomaly is counted, is not aligned with the deferent's centre. Nor is it aligned with the Earth. It points toward a point <em>N</em> on the far side of the Earth, as far from the Earth as the deferent's centre is on the near side. Ptolemy introduced this "inclination" (<em>prosneusis</em>, Arabic <em>muḥādhāh</em>, "facing") in V.5 to fit Hipparchus's observations at the octants. It is one of his most ad hoc devices.</p>
+<p><strong>Ibn al-Haytham's argument.</strong> It runs in three stages.</p>
+<ol>
+<li><strong>Lines do not move; bodies do.</strong> A diameter is a geometrical fiction. If it changes its direction, some real body must turn it. This is the governing principle of the whole <em>Doubts</em>. In the <em>Almagest</em> Ptolemy works with circles and lines. In the <em>Planetary Hypotheses</em> he committed himself to the physical bodies that produce the motions. Ibn al-Haytham holds him to the second commitment.</li>
+<li><strong>No such body is supplied.</strong> The <em>Hypotheses</em> gives the lunar epicycle a sphere or ring that carries the Moon round. That turns the diameter uniformly with the Moon. It does not keep it aimed at <em>N</em>.</li>
+<li><strong>Any such body would oscillate.</strong> Ibn al-Haytham follows the angle at the epicycle's centre between the line to the deferent's centre and the line to <em>N</em> through a full revolution. The angle is zero at apogee. It grows to a maximum at quadrature (where the line to <em>N</em> is perpendicular to the apsidal line), shrinks to zero at perigee, and grows and shrinks again on the other side. So the body that turns the epicycle must swing one way and then the other. A heavenly body with <strong>contrary motions</strong> is impossible:
+   - as natural motion, because a simple body has one natural motion
+   - as voluntary motion, because contrary choices mean a composite and corruptible substance
+   - as two bodies taking turns, because each would have to move and then rest.</li>
+</ol>
+<p>This contradicts <em>Almagest</em> III.3, where Ptolemy says that heavenly motions are uniform and that two contrary motions in one body are "the extreme of irregularity, leading to destruction". Ibn al-Haytham's quotation of III.3 is a useful witness to the Arabic <em>Almagest</em>.</p>
+<p><strong>Later history.</strong> The objection did not lead Ibn al-Haytham to propose a model of his own, as far as the <em>Doubts</em> shows. It did set the agenda for the Marāgha astronomers (al-Ṭūsī, al-ʿUrḍī, Quṭb al-Dīn al-Shīrāzī) and for Ibn al-Shāṭir. Their lunar models replace the <em>prosneusis</em> and the equant with combinations of uniformly rotating spheres; the best known is the "Ṭūsī couple", which turns two circular motions into a straight-line oscillation.</p>
+<p>al-Battānī takes over the Ptolemaic lunar model and its tables without raising this objection (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch30.md">ch. 30</a>, <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch36.md">ch. 36</a>). Jābir discusses the Moon in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/4-01.md">Book IV</a>.</p></div><h1 id="A-04">Doubt on <em>Almagest</em> VI.4: the eclipse limits</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 20–23 (scan PDF pp. 45–48); ب fol. 169v–171r, س fol. 5v–6v</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>VI.5</td>
+</tr>
+</tbody>
+</table>
+<h2>English translation</h2><p>In the fourth chapter of the sixth book he speaks of the eclipse limits. He makes the limit in latitude for the beginning of an eclipse the arc equal to the sum of the radii of the eclipsing and eclipsed bodies. That is correct. But then he set up the arc equal to the sum of the two radii <strong>perpendicular to the Moon's circle</strong>, for both solar and lunar eclipses, since he took it on a circle through the poles of the Moon's inclined circle. And he made the arc that this arc cuts off from the Moon's circle, on the side of the node, the limit for the beginning of an eclipse in longitude. This is a <strong>manifest error</strong>.</p>
+<p><strong>First argument.</strong></p>
+<ul>
+<li>Draw an arc perpendicular to <strong>the Sun's circle</strong> [the ecliptic], equal to the perpendicular arc on the Moon's circle that equals the sum of the radii of Sun and Moon, or of shadow and Moon.</li>
+<li>This arc will cross the arc perpendicular to the Moon's circle. Its end on the Moon's circle will lie beyond the end of the arc perpendicular to the Moon's circle.</li>
+<li>Suppose that at some moment the centre of the Sun, or of the shadow, is at the end of this arc next to the right angle, and the centre of the Moon is at its other end. The eclipsing and eclipsed bodies are then in contact.</li>
+<li>If the Moon moves toward the node, the arc between the centre of the Sun or shadow and the centre of the Moon becomes shorter. The perpendicular dropped at that moment from the centre of the Sun or shadow to the Moon's circle is shorter than the arc perpendicular to the Sun's circle that equals the sum of the radii, and that other perpendicular lies nearer the node than the end of the arc perpendicular to the Sun's circle.</li>
+<li>So when the Moon moves toward the node after the contact on the arc perpendicular to the Sun's circle, the arc between it and the Sun or shadow becomes shorter, and there is an eclipse.</li>
+</ul>
+<p>It is clear from this that the end of the arc perpendicular to the Sun's circle — the end on the Moon's circle — is the limit for the beginning of an eclipse. It follows that the arc between this end and the node is the limit for the beginning of an eclipse in longitude. This arc is greater than the arc cut off by the arc perpendicular to the Moon's circle. So his statement that the arc of the Moon's circle cut off by the arc perpendicular to it is the limit in longitude is a manifest error.</p>
+<p><strong>Second argument.</strong> If the eclipsing and eclipsed bodies are in contact along the arc perpendicular to the Moon's circle, and the Moon then moves toward the node, it moves <em>away</em> from the Sun or the shadow, so at that moment there is no eclipse. So the end of the arc he made the limit in longitude is not where an eclipse begins, and the arc he drew perpendicular to the Moon's circle is not a limit of eclipse either.</p>
+<p>It is clear from this section that neither of the two arcs Ptolemy assumed for the eclipse limit is a limit for the beginning of an eclipse. The arc perpendicular to the Moon's circle is not the limit in latitude, and the arc cut off from the Moon's circle is not the limit in longitude.</p>
+<p><strong>An objection answered.</strong> If it is said that the arc perpendicular to the Moon's circle is the one by which <strong>mid-eclipse</strong> is measured, and so is the limit of mid-eclipse, the answer is that mid-eclipse has no limit.</p>
+<ul>
+<li>A limit belongs only to a beginning or an end. Mid-eclipse has no beginning of its own, since the beginning of mid-eclipse is the beginning of the eclipse.</li>
+<li>The end of mid-eclipse has no particular amount, either in longitude or in latitude. The magnitude of the eclipse at mid-eclipse varies in latitude, and its place in longitude varies too.</li>
+<li>The arc perpendicular to the Moon's circle at which mid-eclipse occurs, and by which the magnitude at mid-eclipse is measured, is not one and the same arc. But a limit must be one fixed thing.</li>
+<li>The extreme of mid-eclipse in longitude and latitude is the node.</li>
+</ul>
+<p>So mid-eclipse has no limit in latitude, and the perpendicular arc by which its magnitude is measured is not its limit. Moreover, the arc perpendicular to the Moon's circle that Ptolemy named and made the limit is the one that passes through the centres of the eclipsing and eclipsed bodies when they are in contact. Contact is not mid-eclipse. So the arc he named is the limit neither of mid-eclipse nor of the beginning of an eclipse, and the same holds for the arc it cuts off. <strong>His taking these two arcs as the limits of eclipse in longitude and latitude is a manifest error, beyond doubt.</strong></p>
+<h2>Commentary</h2><div class="com"><p><strong>Ptolemy's procedure.</strong> In <em>Almagest</em> VI.5 Ptolemy finds the <em>ecliptic limits</em>: how far from a node the Moon can be at syzygy and still produce an eclipse.</p>
+<ul>
+<li>He takes the sum of the apparent radii (Moon + Sun, or Moon + shadow).</li>
+<li>He sets this off along a great circle through the poles of the <strong>Moon's</strong> inclined orbit.</li>
+<li>He then finds the corresponding arc of the Moon's orbit from the node (about 12¼° for the Moon, and a larger range for the Sun once parallax is included).</li>
+<li>This geometry treats the Sun (or the shadow's centre) as lying on the ecliptic, with the Moon's centre on its inclined orbit at the moment of syzygy.</li>
+</ul>
+<p><strong>Ibn al-Haytham's objection.</strong></p>
+<ul>
+<li>The minimum separation of the two centres at a given moment is the perpendicular from the Sun's (or shadow's) centre to the <em>Moon's</em> orbit.</li>
+<li>Ptolemy's construction instead puts the Moon's centre at the foot of a perpendicular <em>from the Moon's orbit</em>, which is the arc perpendicular to the Moon's circle through the Moon's position.</li>
+<li>The true first contact, along the Moon's path, occurs where the separation first equals the sum of the radii. That point lies <strong>farther</strong> from the node than Ptolemy's point.</li>
+<li>So Ptolemy's limit in longitude is too small, and his perpendicular arc is not the place of first contact.</li>
+</ul>
+<p>The second paragraph presses the point with a reductio. At Ptolemy's limiting configuration, moving the Moon toward the node makes the centres separate, not approach.</p>
+<p><strong>How much it matters.</strong> The inclination of the lunar orbit is only about 5°. The difference between an arc perpendicular to the ecliptic and one perpendicular to the lunar orbit is therefore small, a factor of cos 5° ≈ 0.996. Ptolemy's own numbers already include generous margins, for parallax, for the motion of the Sun and the shadow during the eclipse, and for the variation in distance. Like the doubt on the chord of 1° (<a href="#A-01">A-01</a>), this is a doubt about <strong>rigour of definition</strong> rather than a large numerical error. Ibn al-Haytham also simplifies: he treats the Sun or shadow as fixed while the Moon moves along its orbit.</p>
+<p>His closing remark is more interesting for method. A "limit" (<em>ḥadd</em>) must be a single determinate thing. Mid-eclipse has no limit, because its magnitude and place vary from eclipse to eclipse.</p>
+<p>Compare al-Battānī's treatment of the eclipse limits and eclipse computation in <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch43.md">ch. 43</a> (lunar) and <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch44.md">ch. 44</a> (solar), and Jābir's in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/5-01.md">Book V</a>.</p></div><h1 id="A-05">Doubt on <em>Almagest</em> IX.2, IX.5–6: the equant</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 23–29 (scan PDF pp. 48–54); ب fol. 171r–174r, س fol. 6v–8r</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>IX.2, IX.5–6</td>
+</tr>
+</tbody>
+</table>
+<h2>English translation</h2><p>In the second chapter of the ninth book, on what must be laid down beforehand for the principles on which the planets are treated, he says:</p>
+<blockquote>
+<p>Since it is our purpose to show for the five planets, as we did for the Sun and the Moon, that all the anomalies seen in them come about through uniform circular motions — for these motions are akin to the nature of the divine bodies, and foreign to disorder and irregularity …</p>
+</blockquote>
+<p>In the fifth chapter of the ninth book, on the principles to be set out beforehand for the five planets, he gives each of the five planets an eccentric and an epicycle, and makes the eccentric move the epicycle. Then, at the end of this chapter, he says:</p>
+<blockquote>
+<p>We also found that the centres of the epicycles move on circles equal to the eccentrics that produce the anomaly, but that these circles are not about the same centres. For all the five planets except Mercury, they are about centres that bisect the straight lines between the centres of the eccentrics [of uniform motion] and the centre of the ecliptic. For Mercury, it is about a centre whose distance from the centre that revolves it equals the distance of that centre from the centre about which the motion in anomaly takes place, toward the apogee; and that centre's distance from the centre where the eye is placed is the same.</p>
+</blockquote>
+<p>Then in the sixth chapter he constructs the model:</p>
+<ul>
+<li>He takes a circle, draws a diameter in it and marks its centre. He puts the centre of the ecliptic below the circle's centre.</li>
+<li>He bisects the distance between the two centres at a point, takes that point as centre, and draws another circle equal to the first.</li>
+<li>He takes a point on the circumference of the second circle and draws an epicycle about it.</li>
+<li>From the first centre he draws a line to the epicycle's centre and extends it to the epicycle's circumference.</li>
+</ul>
+<p>Then he says that this whole plane revolves uniformly, in the order of the signs, about its own centre. He goes on:</p>
+<ul>
+<li>The epicycle's diameter — the one continuing the line from the first centre, which is the centre farther from the centre of the world — is turned by that first centre uniformly, also in the order of the signs, by the amount required for the planet's return in longitude.</li>
+<li>As it revolves, it always carries round the two points that are the apogee and perigee of the epicycle.</li>
+<li>Point <em>T</em>, the epicycle's centre, always moves on the circle whose centre is nearer the centre of the ecliptic.</li>
+<li>The planet itself always moves on the epicycle uniformly, reckoned from the diameter that always faces point <em>Z</em>, the first centre, the one farther from the centre of the ecliptic.</li>
+</ul>
+<p>Then for Mercury he added a further centre beyond these two, added to them and to the motions about them. It does not contradict the motions of the other planets, but works on two centres like the two of the other planets.</p>
+<p>This, then, is what Ptolemy really established for the motions of the five planets, and it is an idea from which <strong>a contradiction follows</strong>.</p>
+<p><strong>First argument: the carrier cannot move uniformly.</strong></p>
+<ul>
+<li>Suppose the epicycle's diameter moves uniformly about the farther centre. Then every point on that diameter moves uniformly about the farther centre. For the line drawn from the farther centre, which moves the diameter with uniform motion, carries the points on it through similar arcs in a single time; so every point of the diameter traverses similar arcs in equal times, and moves uniformly about the farther centre.</li>
+<li>So the epicycle's centre moves uniformly about the farther centre: in equal times it makes equal angles there.</li>
+<li>But if it makes equal angles in equal times at the farther centre, it makes <strong>unequal</strong> angles in equal times at the nearer centre. That is clear from what Ptolemy says about the Sun's eccentric: when the Sun's centre traverses equal arcs of its eccentric, it makes unequal angles at the centre of the world. Conversely, if it makes equal angles at the centre of the world, it makes unequal angles at the eccentric's centre.</li>
+<li>So for the five planets: if the epicycle's centre makes equal angles in equal times at the farther eccentric centre, it makes unequal angles in equal times at the nearer one.</li>
+<li>And if the angles at the nearer centre in equal times are unequal, the arcs that the epicycle's centre traverses in equal times on the circumference of the eccentric whose centre is nearer the centre of the world — the <strong>carrying sphere</strong> (<em>al-falak al-ḥāmil</em>) — are unequal.</li>
+<li>So the motion of the epicycle on the circumference of the inclined carrying sphere is non-uniform. Therefore <strong>the carrying sphere moves non-uniformly about its own centre</strong>, since it is what moves the epicycle.</li>
+</ul>
+<p>This contradicts what he established about their motions, since he established that all their motions are uniform.</p>
+<p>If instead the epicycle's centre is taken to move uniformly about the carrier's centre, then its motion about the farther centre will be non-uniform. The same cause that makes its motion about the nearer centre non-uniform when it is uniform about the farther centre makes its motion about the farther centre non-uniform when it is uniform about the nearer centre. So, of the two circles he assumed for the five planets, <strong>one must move non-uniformly</strong>. This is an impossibility, contradicting the correct principles.</p>
+<p><strong>Second argument: no body can produce the motion.</strong></p>
+<ul>
+<li>If the epicycle's diameter always moves uniformly about the farther centre, there must be a body that moves it so, for an imagined circumference does not by itself move perceptibly.</li>
+<li>If the diameter moved by itself, its ends would not always be the apogee and the perigee, because the apogee is a point of the epicycle's body. The apogee goes round with the diameter only if the body of the epicycle moves with the diameter, along with the circle on whose circumference the planet's centre moves.</li>
+<li>So the diameter can always move about the farther centre only if some body moves the epicycle about the farther centre, with a motion other than the epicycle's own motion about its centre.</li>
+</ul>
+<p>But the epicycle is carried on the carrying sphere, and the carrier moves it about its own centre, the one nearer the centre of the world. So there cannot be another body, centred on the farther centre, that moves the epicycle's body about the farther centre.</p>
+<ul>
+<li>If there were such a body, the distances of the epicycle's centre from the farther centre would be equal. That is impossible: its distances from the nearer centre are equal, so its distances from the farther centre vary.</li>
+<li>If there were a body that moved the whole carrier, together with the epicycle, about the farther centre, the carrier's centre would move. But he says that this centre is fixed, for the four planets other than Mercury.</li>
+<li>Suppose a body is assigned to the epicycle to move it and aim its diameter at the farther centre, as we supposed for the Moon's epicycle at the point of facing. Then that body must move with <strong>two contrary motions</strong>, as followed there.</li>
+<li>It also follows that its motion of the diameter about the farther centre is non-uniform, if the epicycle's motion about the carrier's centre is uniform, as was shown above. A body of this description is impossible.</li>
+</ul>
+<p>It also follows that each of these two contrary motions is itself non-uniform, if the angles produced at the farther centre are equal. If equal angles are made at the epicycle's centre by the diameter turning about it to aim at the farther centre, unequal angles are made at the farther eccentric centre. This is clear from the epicycle's equations: equal arcs of the epicycle subtend unequal angles at the centre of the world. So if the angles made at the farther centre are equal, the arcs of the epicycle that subtend them are unequal, and the angles made at the epicycle's centre by the diameter facing the farther centre are unequal. So <strong>the body that moves the epicycle with this motion moves non-uniformly in itself</strong>.</p>
+<h2>Commentary</h2><div class="com"><p><strong>The model.</strong> For Venus and the superior planets (<em>Almagest</em> IX.5–6), Ptolemy places:</p>
+<ul>
+<li>the centre of the deferent (here "the nearer centre", <em>al-markaz al-aqrab</em>) midway between the Earth and</li>
+<li>a further point, the <strong>equant</strong> ("the farther centre", <em>al-markaz al-abʿad</em>). The epicycle's centre moves with uniform <em>angular</em> speed about the equant, not about the deferent's centre.</li>
+</ul>
+<p>The epicycle's own apogee, from which the planet's anomaly is counted, is defined by the line from the equant. Mercury has the same arrangement, with the addition of a deferent centre that itself revolves on a small circle (the "revolving centre", <em>al-markaz al-mudīr</em>).</p>
+<p><strong>The objection.</strong> This is the most famous of the <em>Doubts</em>, and it is stated here with full rigour.</p>
+<ol>
+<li>Uniform angular motion about the equant implies non-uniform angular motion about the deferent's centre. That follows from Ptolemy's own discussion of the solar eccentric in <em>Almagest</em> III.</li>
+<li>The deferent is a <strong>body</strong>, a sphere that carries the epicycle. If the epicycle moves non-uniformly along it, then the sphere rotates non-uniformly about its own axis. That violates the principle Ptolemy states at the opening of IX.2, which Ibn al-Haytham quotes first: heavenly motions are uniform and circular, "akin to the nature of the divine bodies".</li>
+<li>Nor can a separate body centred on the equant do the job. The epicycle's distance from the equant varies, while a sphere centred on the equant would keep it constant. And turning the whole deferent about the equant would move the deferent's centre, which Ptolemy holds fixed.</li>
+<li>If the epicycle were given its own body to keep its diameter aimed at the equant, that body would have to swing back and forth, as in the lunar <em>prosneusis</em> (<a href="#A-03">A-03</a>). It would move non-uniformly besides.</li>
+</ol>
+<p><strong>Why it matters.</strong> Ptolemy's equant is an excellent kinematic device. It reproduces the planetary longitudes to within a few minutes of arc for the superior planets. Ibn al-Haytham does not dispute its predictive success. His objection is that it cannot describe <strong>real bodies</strong> moving as physics requires. The task this set — models built only from uniform rotations of spheres about their own centres that reproduce the equant's effect — was taken up by:</p>
+<ul>
+<li>in a different direction, by the Andalusian Aristotelians (Ibn Rushd, al-Biṭrūjī), who rejected eccentrics and epicycles altogether</li>
+<li>above all the Marāgha school in the 13th century (al-ʿUrḍī's lemma, the Ṭūsī couple) and Ibn al-Shāṭir in Damascus (14th century).</li>
+</ul>
+<p>Copernicus's models reproduce the equant by devices equivalent to theirs.</p>
+<p>al-Battānī uses the equant without comment in his planetary chapters (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch31.md">ch. 31</a>, <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch45.md">ch. 45</a>). Jābir objects to Ptolemy's planetary models on other grounds in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/7-01.md">Book VII</a>.</p></div><h1 id="A-06">Doubts on <em>Almagest</em> IX.9 and X.3 (the eccentricities of Mercury and Venus) and on Ptolemy's admission in IX.2</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 29–34 (scan PDF pp. 54–59); ب fol. 174r–176v, س fol. 8r–8v</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>IX.8 (Mercury), X.2 (Venus), IX.2</td>
+</tr>
+</tbody>
+</table>
+<p>ب has a marginal heading at the start: شك في مركز الخارج المركز للسفليين, "A doubt on the centre of the eccentric of the two lower [planets]". From the end of p. 29 to p. 33, line 1, the text is wanting in س, and the edition rests on ب alone.</p>
+<h2>English translation</h2><h3>A9. The eccentricities of Mercury and Venus</h3>
+<p>Further, the method he followed in finding the centre of the eccentric of Mercury, in the ninth section of the ninth book, and of Venus, in the third section of the tenth book, is <strong>an unsound method</strong>. He found each of these two centres from two observations of the planet, one in the morning and one in the evening. In each, the planet was at its greatest distance from the mean Sun, the place of the epicycle's centre on his account.</p>
+<p>For Mercury, he said that its greatest evening distance from the mean Sun was 26 parts, its greatest morning distance 20¼ parts, and that in both observations the mean Sun — the place of the epicycle's centre — was a quarter-circle from the planet's apogee. He assumed the apogee to be at one and the same place of the ecliptic in both observations.</p>
+<p>On his assumptions and his account, the greatest evening distance is seen along the line tangent to the epicycle, and so is the greatest morning distance. The greatest distance of the tangent line from the epicycle's centre subtends at the eye the angle between the tangent and the line from the eye to the epicycle's centre.</p>
+<ul>
+<li>Since the morning distance differs from the evening distance, the two angles these distances subtend at the eye are different.</li>
+<li>If these angles are different, then the epicycle's centre was, at the times of the two observations, at two places at different distances from the eye, and the two tangents from the eye to the epicycle differ in length.</li>
+<li>For if the epicycle's centre had been at one point in both observations, the line from the eye to the epicycle's centre would be one line, and the two tangents from the eye to the epicycle would be equal. The two lines from the epicycle's centre to the points of contact are equal, so the two angles at the eye, each contained by a tangent from the eye and the line from the eye to the epicycle's centre, would be equal.</li>
+<li>So if the epicycle's centre had been at one point in both observations, the morning and evening distances would have been equal.</li>
+</ul>
+<p>Since the morning distance was found to be smaller than the evening distance, the epicycle's centre at the morning observation was <strong>farther from the eye</strong> than at the evening observation. The line from the eye to the epicycle's centre at the morning observation is not the line from the eye to the epicycle's centre at the evening observation, and the two angles the two distances subtend are separate.</p>
+<p>Yet he assumed that in both observations the epicycle's centre lay on the line drawn from the eccentric's centre perpendicular to the eccentric's diameter through apogee and perigee. He also assumed the apogee at one place in both observations. So the perpendicular to the apsidal line is one and the same line in both observations, and the two lines from the eye to the two positions of the epicycle's centre are distinct and of different lengths.</p>
+<p>Then, having established these morning and evening distances, he drew a figure:</p>
+<ul>
+<li>He drew the diameter through the apogee and perigee of the eccentric, passing through the eccentric's centre and the centre of the ecliptic, which is the eye.</li>
+<li>On this line he marked the centre of the ecliptic and the eccentric's centre, whose distance from the centre of the ecliptic he wanted to find.</li>
+<li>From this centre, the eccentric's, he drew a perpendicular to the diameter, and took the epicycle's centre as a point on this line.</li>
+<li>Then from the centre of the ecliptic he drew two lines tangent to the epicycle, and a line from the centre of the ecliptic to the epicycle's centre.</li>
+</ul>
+<p>The three lines made <strong>two equal angles</strong>, and he claimed that these two angles together are the sum of the two angles subtended by the morning and evening distances. <strong>This is a plain impossibility.</strong></p>
+<ul>
+<li>The epicycle's centre he assumed can only be its place at one of the two observations.</li>
+<li>If the place he assumed is the place at one observation, then one of the two equal angles at the centre of the ecliptic is the one subtended by one of the two distances. The remaining angle is not the angle subtended by the other distance.</li>
+<li>So the two tangents he drew from the centre of the ecliptic to the epicycle, at one place on the line perpendicular to the apsidal line, do not contain the sum of the very angles subtended by the evening and morning distances.</li>
+</ul>
+<p>The angle between the tangents, which the epicycle subtends, is not the sum of the two angles subtended by the morning and evening distances found by observation. That being so, the method he used to find the eccentric's centre is unsound, and the amount he found by it for the distance of the eccentric's centre from the centre of the ecliptic is incorrect.</p>
+<p>He found the eccentricity of Venus in exactly the same way, and the amount he found for it is incorrect too. It follows that <strong>every quantity he derived using the eccentricity is unsound and not to be trusted</strong>. Because of this, and the like of it among the contradictory principles he used, the planetary motions as computed do not, at many times, agree with the places found by observation and sight. That being so, the configuration Ptolemy assumed for the five planets is <strong>a false configuration</strong>, because it is contrary to reason and to the correct principles.</p>
+<h3>A10. Ptolemy's admission in IX.2</h3>
+<p>Ptolemy himself admitted that this configuration is contrary to reason. In the second chapter of the ninth book, near its end, he says:</p>
+<blockquote>
+<p>I think it had become clear to him himself — meaning Hipparchus — let alone to others, that this is a difficult matter. I have not said this by way of boasting. I said it so that, if this same matter compels us at some point to use <strong>things contrary to reason</strong> — for example, to set out our demonstrations on the bare circles described by the motion of these planets in their spheres …</p>
+</blockquote>
+<p>and what follows in his text. So he admitted that his placing the motions on <strong>bare circles</strong> is contrary to reason. In that case, bare lines are all the more contrary to reason when their motion is about an assumed point. And if the motion of the epicycle's diameter about the farther centre is contrary to reason, and assuming a body to move this diameter about this centre is contrary to reason because it contradicts the principles, then the arrangement Ptolemy made for the motions of the five planets is contrary to reason.</p>
+<p>But the motion of the planets, which is perpetual and continuous and in one unchanging, unbroken order, cannot be contrary to reason. A regular perpetual motion in one unchanging order can only rest on correct principles, necessary by consistent reasoning, admitting no doubt.</p>
+<p>It is clear, then, from all we have said, that <strong>the configuration Ptolemy established for the motions of the five planets is a false configuration</strong>. There is a correct configuration for the motions of these planets, in bodies moving with uniform, perpetual, continuous motion, from which no impossibility follows and into which no doubt enters, <strong>other than the configuration Ptolemy established</strong>.</p>
+<h2>Commentary</h2><div class="com"><p><strong>A9: the method.</strong> In <em>Almagest</em> IX.8 (Mercury) and X.2 (Venus) Ptolemy finds the eccentricity from a pair of greatest elongations, morning and evening, observed when the mean Sun was 90° from the apogee. For Mercury he quotes 26° (evening) and 20¼° (morning). In his construction he places the epicycle's centre on the perpendicular to the apsidal line at the eccentric's centre. He then treats the sum of the two elongations as the angle the epicycle subtends at the Earth from that one position. Half the sum gives the epicycle radius; half the difference gives the direction from the Earth to the epicycle's centre, and from that the eccentricity.</p>
+<p>Ibn al-Haytham objects:</p>
+<ul>
+<li>Unequal elongations mean the epicycle was at <strong>different distances</strong> from the Earth in the two observations. Otherwise the two tangent angles would be equal.</li>
+<li>But Ptolemy's figure uses a <strong>single</strong> epicycle position on the perpendicular. In that position the two tangent angles <em>are</em> equal.</li>
+<li>So the figure cannot contain the two observed angles. The method is internally inconsistent, and the eccentricities derived from it are unreliable.</li>
+</ul>
+<p><strong>Is he right?</strong> Ptolemy's two observations are taken at symmetric positions of the mean Sun, one on each side of the apsidal line, and he combines them in a single figure. Ibn al-Haytham's objection is that the figure as drawn cannot hold both observed angles at once. Whether Ptolemy's reduction is nonetheless exact, given how his model defines the epicycle's position, needs checking against the full derivation in IX.8 and X.2 and Toomer's notes there. It is left open here.</p>
+<p>The wider claim matters more. Ibn al-Haytham says that the computed positions of the planets "at many times" disagree with observation. He blames this on errors of this kind in Ptolemy's foundations. That is the same complaint al-Battānī makes from the observational side, and answers by re-measuring the parameters (<a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch45.md">ch. 45</a>). Jābir also attacks Ptolemy's Mercury and Venus in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/7-01.md">Book VII</a>.</p>
+<p><strong>A10: "contrary to reason".</strong> In <em>Almagest</em> IX.2 Ptolemy apologises in advance for using devices "contrary to reason". His examples are demonstrations on bare circles without their spheres, and other simplifications.</p>
+<ul>
+<li>Ibn al-Haytham reads this as a confession. If bare circles are already "contrary to reason", then bare lines turning about an assumed point, the equant, are more so.</li>
+<li>What is perpetual and regular, he argues, cannot be "contrary to reason". So there must be a <strong>true configuration</strong> of real bodies in uniform motion that produces the observed motions, and it is <strong>not</strong> Ptolemy's.</li>
+</ul>
+<p>This is the programmatic sentence of the <em>Doubts</em>. It does not propose a model, but it asserts that one exists to be found. A reader of ب disagreed, writing in the margin "this is a long and broad claim".</p></div><h1 id="A-07">Doubts on <em>Almagest</em> XIII.1 (the latitudes of Venus and Mercury), and the summing-up of the <em>Almagest</em> doubts</h1>
+<table class="meta">
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Arabic</td>
+<td>Sabra–Shehaby ed. (Cairo 1971), pp. 34–42 (scan PDF pp. 59–67); ب fol. 176v–180r, س fol. 8v–10v</td>
+</tr>
+<tr>
+<td><em>Almagest</em> (Toomer)</td>
+<td>XIII.1–2 (latitudes of Venus and Mercury); IX.2 (Ptolemy's apology for his methods)</td>
+</tr>
+</tbody>
+</table>
+<h2>English translation</h2><h3>A11. The latitudes of Venus and Mercury</h3>
+<p>He says in the first section of the thirteenth book, which concerns the principles on which he works out the motions of the five wandering planets in latitude:</p>
+<blockquote>
+<p>We have also observed in Venus and Mercury that, when their course in longitude is in the region of the apogee or the perigee of the eccentric, their motion at the perigee of their epicycles does not differ at all in latitude from their motion at the apogee; they are in one and the same condition, either more northward of the ecliptic or more southward. For Venus it is always more northward; for Mercury the opposite, that is, always more southward.</p>
+</blockquote>
+<p>Then later in the same section he says:</p>
+<blockquote>
+<p>So that it follows from these things too that the inclinations of their two eccentrics move, and return in their motion with the return of their epicycles. Thus when these — meaning the epicycles — are at the nodes, they — meaning the eccentrics — come to be with them in one and the same plane, that of the ecliptic; but at the apogee and the perigee, for Venus the epicycle comes to be at its greatest distance to the north, and for Mercury the epicycle comes to be at its greatest distance to the south.</p>
+</blockquote>
+<p>So he has assumed that the eccentrics of Venus and Mercury <strong>move</strong>: they come to lie in the plane of the ecliptic, and they tilt to the other side.</p>
+<p>Take Venus:</p>
+<ul>
+<li>When the epicycle is at a node, the eccentric lies in the plane of the ecliptic. Then it tilts north.</li>
+<li>When the epicycle is at the eccentric's apogee, the eccentric is at its greatest distance north.</li>
+<li>When the epicycle reaches the other node, the eccentric comes back and lies again in the plane of the ecliptic.</li>
+<li>When the epicycle is at the eccentric's perigee, the eccentric's apogee has tilted south, to its greatest southern tilt. So the eccentric's perigee is at its greatest tilt north.</li>
+<li>Hence, at both the apogee and the perigee of the eccentric, the epicycle is always to the north.</li>
+</ul>
+<p>He assumed exactly the same for Mercury, except that he made its epicycle always tilt to the south.</p>
+<p>So he has assumed that each of the eccentrics of Venus and Mercury moves with <strong>two contrary motions</strong>: each tilts north and then comes back and tilts south. This is a gross impossibility. It contradicts what he said earlier, that the heavenly motions are uniform, continuous and perpetual. Such a motion can belong only to a body moving with that motion, since perceptible motions belong only to existing bodies.</p>
+<p>These two contrary motions must be either <strong>natural</strong> or <strong>voluntary</strong>, since every body that moves of itself moves either naturally or by choice.</p>
+<ul>
+<li><strong>Natural.</strong> In the world of generation and corruption there is no body that moves with two contrary natural motions; that is an outright impossibility. In the heavenly bodies it is still more impossible, since they are further removed from contrariety.</li>
+<li><strong>Voluntary.</strong> Then the body moved by them would have to be made of two contrary substances, or of several. That is impossible in the heavenly bodies. Whoever says that their motions are voluntary also says that they choose only one thing, because they are of one substance with no contrariety in it. That is why their motions are always perpetual and uniform, never varying or changing: they always choose one and the same thing.</li>
+</ul>
+<p>So to assume that each of these two spheres moves with two contrary motions is one of the gross impossibilities for which there is no excuse. The careful philosophers hold that there are not even two contrary motions in the heavens; that both should belong to a single heavenly body is the grossest of impossibilities.</p>
+<h3>A12. Summing up: what is excusable and what is not</h3>
+<p>These, then, are the contradictory places we have found in the <em>Almagest</em>. For some of them he is excused, and for some he has no excuse.</p>
+<ul>
+<li>Some are like the <strong>slips</strong> from which no human being is free. For these he is excused.</li>
+<li>Others he committed <strong>deliberately</strong>: the configurations he established for the five planets. For these he has no excuse.</li>
+</ul>
+<p>The proof that he committed them deliberately is what he says in the second section of the ninth book:</p>
+<blockquote>
+<p>… so that if this same consideration should compel us somewhere to use things contrary to reason — for example, to carry out demonstrations on the bare circles described by the motion of these planets in their spheres …</p>
+</blockquote>
+<p>and what follows in the same sense. By these words he has admitted that he used, in the configurations of the planetary motions, <strong>things contrary to reason</strong>. It is from these things that the contradictions followed for him. The contradictions in his configurations arose because he assumed the motions on imagined circles and lines, not in existing bodies. When the motions were assumed in existing bodies, the contradictions followed. So his own admission shows that he committed these things on purpose.</p>
+<p>That he has no excuse for them is because, at the end of the same passage, he excuses himself by saying:</p>
+<blockquote>
+<p>… knowing that the use of something of this kind, so long as no appreciable difference follows from it at all, does no harm to the matter in hand.</p>
+</blockquote>
+<p>He means that the configuration he assumed makes no appreciable difference to the planetary motions. But this is <strong>no excuse</strong> for assuming false configurations that cannot exist.</p>
+<ul>
+<li>If he assumes a configuration that cannot exist, and in his imagination it reproduces the planetary motions as they are, that does not stop him from being in error about the configuration he assumed.</li>
+<li>The existing motions of the planets cannot come from a configuration that cannot exist.</li>
+<li>So his saying that what he assumed "contrary to reason" — an assumption in imagination, not in existence — does no harm to the planetary motions is no excuse for committing impossibilities that cannot exist in the configurations of the heavenly bodies.</li>
+</ul>
+<p>Then he says:</p>
+<blockquote>
+<p>And what is laid down as an assumption without proof, once it is found to agree with the phenomena, cannot have been found without following some path of knowledge, even if the way by which it was reached is hard to describe.</p>
+</blockquote>
+<p>This is true: he did follow one of the paths of knowledge in assuming the configurations he assumed. But that path led him to assume what he himself admitted is contrary to reason. And if he knew that it was contrary to reason, he has no excuse for committing it on the grounds that it makes no appreciable difference to the planetary motions — <strong>unless he admits that the true configuration is other than what he assumed</strong>, but that he was unable to reach the essence of its truth. Then he would be excused for what he committed, and it would be known that the configurations he assumed are not the true configurations.</p>
+<h3>The thirty-six motions</h3>
+<p>The configurations Ptolemy established for the seven planets are those we now list.</p>
+<p><strong>The Sun.</strong> He assumed an eccentric for it, that is, an imagined circle whose centre lies outside the centre of the world. It moves the Sun uniformly about its own centre, and so the Sun's motion, relative to the great circle centred on the centre of the world that he calls the ecliptic, is non-uniform. <em>(1 motion.)</em></p>
+<p><strong>The Moon.</strong> He assumed five motions for it, which cannot exist except through five bodies moving those motions.</p>
+<ol>
+<li>He assumed an inclined circle for it, inclined to the ecliptic and centred on the centre of the world, and made the Moon's centre always move in its plane. He assumed that the whole plane of this circle moves about the centre of the world against the order of the signs: the motion called the <strong>motion of the nodes</strong> (<em>ḥarakat al-jawzahar</em>).</li>
+<li>He assumed an eccentric in the plane of the inclined circle, which carries the epicycle about its own centre in the order of the signs: the motion he calls the <strong>motion in latitude</strong> (<em>ḥarakat al-ʿarḍ</em>).</li>
+<li>He assumed a motion for this eccentric which moves it against the order of the signs by the amount by which twice the motion in elongation — the Moon's distance from the Sun — exceeds the motion in latitude: the motion called the <strong>motion of the apogee</strong> (<em>ḥarakat al-awj</em>).</li>
+<li>For the epicycle he assumed two motions. One moves the planet about the epicycle's centre: the <strong>motion in anomaly</strong> (<em>ḥarakat al-ikhtilāf</em>).</li>
+<li>The other moves the epicycle's diameter, whose ends are the apogee and perigee, so that it faces the point of alignment: the <strong>motion of alignment</strong> (<em>ḥarakat al-muḥādhāh</em>, the <em>prosneusis</em>).</li>
+</ol>
+<p><strong>The three superior planets.</strong> For each he assumed an inclined sphere whose inclination to the ecliptic is fixed and unchanging; an eccentric in the plane of the inclined sphere; and an epicycle inclined to the plane of the eccentric, whose inclination moves about the eccentric. He assumed five motions for each:</p>
+<ol>
+<li>The motion of the whole plane of the planet's inclined sphere, centred on the ecliptic's centre, in the order of the signs about the centre of the ecliptic: a slow motion, the <strong>motion of the apogee</strong>.</li>
+<li>The motion of the epicycle's diameter, whose ends are the apogee and perigee, about the <strong>farther centre</strong> (the equant): the <strong>motion in longitude</strong>.</li>
+<li>The motion of the epicycle's centre about the centre of the carrying sphere: the <strong>motion of the epicycle</strong>.</li>
+<li>The motion of the planet itself about the epicycle's centre: the <strong>motion in anomaly</strong>.</li>
+<li>The motion of the epicycle's diameter round the small circle perpendicular to the plane of the eccentric: the <strong>inclination of the epicycle</strong> (<em>mayl falak al-tadwīr</em>).</li>
+</ol>
+<p><strong>Venus.</strong> He assumed seven motions: five like the five of the superior planets, and he added two more:</p>
+<ol start="6">
+<li>The motion of the plane of the inclined sphere in latitude, so that it comes to lie on the ecliptic and passes beyond it to the other side, then returns, lies on it again, and passes beyond it to the first side.</li>
+<li>The motion of the epicycle's diameter that is perpendicular to the first diameter, round the small circle perpendicular to the plane of the ecliptic: the <strong>slant of the epicycle</strong> (<em>inḥirāf falak al-tadwīr</em>).</li>
+</ol>
+<p><strong>Mercury.</strong> He assumed eight motions: seven like those of Venus, and for this planet he added:</p>
+<ol start="8">
+<li>The motion of the sphere that <strong>revolves the centre of the carrying sphere</strong>.</li>
+</ol>
+<p>These are all the motions and configurations that Ptolemy established for the seven planets. They come to <strong>thirty-six motions</strong>.</p>
+<h3>How Ptolemy came to his configurations</h3>
+<p>It remains to explain the method Ptolemy followed in the configurations he established for the planets.</p>
+<ol>
+<li>He gathered all that had been established, by his predecessors and by himself, of the motions of each planet.</li>
+<li>Then he sought a configuration that could exist <strong>in existing bodies</strong> moving with those motions, and he <strong>could not</strong> find one.</li>
+<li>So he assumed an <strong>imagined</strong> configuration, on imagined circles and lines moving with those motions. Some of those motions can exist in bodies moving with them.</li>
+</ol>
+<p>He committed this method <strong>out of necessity, because he could not do otherwise</strong>.</p>
+<p>But when a man imagines a line and moves it in his imagination, it does not follow that a corresponding line in the heavens moves with that motion. Nor, when a man imagines a circle in the heavens and imagines the planet moving on it, does the planet move on that imagined circle.</p>
+<p>That being so, the configurations Ptolemy assumed for the five planets are a <strong>false configuration</strong>. He established them knowing that they were false, because he could not do otherwise. <strong>There is a true configuration for the motions of the planets, in existing bodies, which Ptolemy did not grasp and did not reach.</strong> For there cannot be a perpetual perceptible motion that keeps to an order and arrangement unless it has a true configuration in existing bodies.</p>
+<p>This is all that we have to say concerning the <em>Almagest</em>.</p>
+<h2>Commentary</h2><div class="com"><p><strong>A11: what Ptolemy says.</strong> <em>Almagest</em> XIII.1 sets out the latitude phenomena of the five planets. XIII.2 describes the mechanisms. For Venus and Mercury, the latitude seen when the epicycle is at the eccentric's apogee or perigee does not depend on where the planet is on the epicycle. It is always north for Venus and always south for Mercury. Ptolemy therefore makes the plane of the eccentric itself <strong>oscillate</strong>:</p>
+<ul>
+<li>It lies in the ecliptic when the epicycle is at a node.</li>
+<li>It reaches its greatest tilt when the epicycle is at an apsis.</li>
+<li>The tilt is to one fixed side (north for Venus, south for Mercury) as seen from the epicycle's position.</li>
+</ul>
+<p>Ibn al-Haytham quotes both passages as in "the first section of the thirteenth book", in the Arabic numbering. The second quotation may fall in Toomer's XIII.2. That has not been checked here.</p>
+<p><strong>The objection.</strong> It is the same argument as against the lunar <em>prosneusis</em> in A6 (<a href="#A-03">A-03</a>). An oscillation is a pair of <strong>contrary motions</strong>, north then south. Every perceptible motion belongs to some body, and a body that moves of itself does so naturally or voluntarily.</p>
+<ul>
+<li>Contrary natural motions in one body are impossible even below the Moon, and more so in the heavens.</li>
+<li>Contrary voluntary motions would require contrary substances.</li>
+</ul>
+<p>Ibn al-Haytham gives the alternation in full detail, apogee north, then the perigee north as well. This shows that the eccentric is not simply tilted once but <strong>swings through the ecliptic</strong>, so that whichever apsis the epicycle occupies is on the north side.</p>
+<p><strong>A12: "contrary to reason".</strong> The summing-up comes back to the passage of <em>Almagest</em> IX.2 already quoted in A10 (<a href="#A-06">A-06</a>), and reads more of it. There are two further Ptolemaic sentences:</p>
+<ul>
+<li><strong>"No harm":</strong> devices "contrary to reason" do no damage so long as they cause no appreciable difference in the results.</li>
+<li><strong>"A path of knowledge":</strong> hypotheses adopted without proof, if they agree with the phenomena, cannot have been found without method, even if the method is hard to describe.</li>
+</ul>
+<p>Ibn al-Haytham accepts the second and rejects the first.</p>
+<ul>
+<li>Ptolemy <strong>did</strong> use a method.</li>
+<li>But agreement with the phenomena does not make an impossible configuration true. Real motions cannot come from a configuration that cannot exist.</li>
+<li>Ptolemy would be excused only if he openly granted that the true configuration is something else, which he could not reach.</li>
+</ul>
+<p>This is the clearest statement in the <em>Doubts</em> of the line between a <strong>computing model</strong> (circles in the imagination) and a <strong>physical model</strong> (bodies in existence). Ibn al-Haytham does not deny that Ptolemy's circles compute correctly. He denies that they can be what is in the sky.</p>
+<p><strong>The thirty-six motions.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Body</th>
+<th>Motions</th>
+<th>Which</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sun</td>
+<td>1</td>
+<td>eccentric</td>
+</tr>
+<tr>
+<td>Moon</td>
+<td>5</td>
+<td>nodes, latitude, apogee, anomaly, <em>prosneusis</em></td>
+</tr>
+<tr>
+<td>Saturn, Jupiter, Mars</td>
+<td>3 × 5 = 15</td>
+<td>apogee (precession), longitude about the equant, epicycle about the deferent centre, anomaly, inclination of the epicycle</td>
+</tr>
+<tr>
+<td>Venus</td>
+<td>7</td>
+<td>the five above + oscillation of the deferent + slant of the epicycle</td>
+</tr>
+<tr>
+<td>Mercury</td>
+<td>8</td>
+<td>Venus's seven + the circle revolving the deferent centre</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>36</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Some features of the list:</p>
+<ul>
+<li>The <strong>fixed stars</strong> are not counted.</li>
+<li>For the superior planets the "motion in longitude" is defined as the turning of the epicycle's apsidal diameter <strong>about the equant</strong>. The motion of the epicycle's centre about the deferent's centre is counted separately. This doubling is exactly what A8 (<a href="#A-05">A-05</a>) attacked: one physical motion that cannot be uniform about both points.</li>
+<li>Every item that Ibn al-Haytham has objected to (the <em>prosneusis</em>, the equant, the oscillating deferents, the inclination and slant of the epicycles) appears on the list.</li>
+</ul>
+<p>Part B will measure the <em>Planetary Hypotheses</em> against the same list. Ten of these motions are missing from its physical spheres.</p>
+<p><strong>Bearing on al-Battānī.</strong> Al-Battānī works throughout with Ptolemy's computational models, and does not discuss what moves them. For the planets see <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch31.md">ch. 31</a> and <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch45.md">ch. 45</a>. For the latitudes, including the latitudes of Venus and Mercury that A11 is about, see <a href="https://github.com/mendelcyprys/the-battani/blob/main/text/ch47.md">ch. 47</a>. Jābir treats the same topic in <a href="https://github.com/mendelcyprys/the-battani/blob/main/jabir/text/9-01.md">Book IX</a>. Neither raises Ibn al-Haytham's physical objection. That objection is what the <em>Doubts</em> added, and what later Islamic astronomers tried to answer with new models.</p></div></body></html>

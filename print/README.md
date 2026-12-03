@@ -16,3 +16,5 @@ Rebuild after editing `text/`:
 Rebuild after editing `haytham/text/`:
 
     NODE_PATH=$(npm root -g) python3 print/build_haytham_pdf.py
+
+`haytham-part-A-en.pdf` — the same without the Arabic text and apparatus: English translation and commentary only (about 10 pages). Build with `--no-arabic`.

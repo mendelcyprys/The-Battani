@@ -2,10 +2,10 @@
 """Build a compact two-column A4 PDF of Ibn al-Haytham, al-Shukūk ʿalā Baṭlamyūs, Part A
 (haytham/text/A-01.md … A-07.md): Arabic text, apparatus, English translation, commentary.
 
-Usage:  python3 print/build_haytham_pdf.py   (needs: pip install markdown; node + playwright)
-Output: print/haytham-part-A.pdf
+Usage:  python3 print/build_haytham_pdf.py [--no-arabic]   (needs: pip install markdown; node + playwright)
+Output: print/haytham-part-A.pdf, or print/haytham-part-A-en.pdf (English and commentary only)
 """
-import datetime, glob, html, os, re, subprocess
+import datetime, glob, html, os, re, subprocess, sys
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,6 +62,16 @@ blockquote.ar { margin: 1pt 6pt 3pt 0; padding: 0 4pt 0 0; border-left: none; bo
 .toc td { border: none; border-bottom: 0.3pt solid #ccc; }
 """
 
+INTRO_AR = ("Arabic text transcribed by hand from the edition of A. I. Sabra and N. Shehaby (Cairo 1971), pp. 3–42, "
+  "with [p. N] edition pages and folio markers of the manuscripts ب (Bodleian) and س (Alexandria); selected variants; "
+  "English translation from the Arabic; commentary with references to Toomer's <i>Almagest</i> (chapter numbers in the "
+  "Arabic tradition sometimes run one behind Toomer's) and to al-Battānī and Jābir ibn Aflaḥ in this repository. "
+  "First draft throughout: readings marked [?] are doubtful.")
+INTRO_EN = ("English translation, made from the Arabic of the edition of A. I. Sabra and N. Shehaby (Cairo 1971), pp. 3–42, "
+  "with commentary. References are to Toomer's <i>Almagest</i> (chapter numbers in the Arabic tradition sometimes run "
+  "one behind Toomer's) and to al-Battānī and Jābir ibn Aflaḥ in this repository. The Arabic text and apparatus are in "
+  "the companion edition, haytham-part-A.pdf. First draft throughout.")
+
 AR = re.compile(r'[؀-ۿ]')
 LAT = re.compile(r'[A-Za-z]')
 
@@ -93,7 +103,7 @@ def fix_links(h):
     return re.sub(r'href="\.\./\.\./([^"]+)"', lambda m: f'href="{REPO}{m.group(1)}"', h)
 
 
-def build(path):
+def build(path, arabic=True):
     fid = os.path.basename(path)[:-3]
     md = open(path, encoding='utf-8').read()
     title, rest = md.split('\n', 1)
@@ -108,6 +118,8 @@ def build(path):
         name, body = sec.split('\n', 1)
         h = md2html(body)
         if name.startswith('Arabic'):
+            if not arabic:
+                continue
             # apparatus list styled small
             h = re.sub(r'(<p><strong>Selected apparatus:</strong></p>\s*<ul>)', r'<div class="app">\1', h)
             if '<div class="app">' in h:
@@ -132,20 +144,23 @@ def build(path):
 
 
 def main():
+    arabic = '--no-arabic' not in sys.argv
+    stem = 'haytham-part-A' if arabic else 'haytham-part-A-en'
     files = sorted(glob.glob(os.path.join(TEXT, 'A-0*.md')))
     today = datetime.date.today().isoformat()
-    built = [build(f) for f in files]
+    built = [build(f, arabic) for f in files]
     toc = ''.join(f'<tr><td><a href="#{fid}">{fid}</a></td><td>{md2html(t)[3:-4]}</td></tr>' for _, fid, t in built)
+    intro = INTRO_AR if arabic else INTRO_EN
     front = f"""<div class="front">
 <h1>Ibn al-Haytham, <i>Doubts concerning Ptolemy</i> (<i>al-Shukūk ʿalā Baṭlamyūs</i>), Part A: the <i>Almagest</i></h1>
 <div class="arT" dir="rtl" lang="ar">الشكوك على بطلميوس</div>
-<p>Working draft, {today}. Arabic text transcribed by hand from the edition of A. I. Sabra and N. Shehaby (Cairo 1971), pp. 3–42, with [p. N] edition pages and folio markers of the manuscripts ب (Bodleian) and س (Alexandria); selected variants; English translation from the Arabic; commentary with references to Toomer's <i>Almagest</i> (chapter numbers in the Arabic tradition sometimes run one behind Toomer's) and to al-Battānī and Jābir ibn Aflaḥ in this repository. First draft throughout: readings marked [?] are doubtful.</p>
+<p>Working draft, {today}. {intro}</p>
 </div>
 <table class="toc">{toc}</table>"""
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ibn al-Haytham, Shukuk, Part A</title>
 <style>{CSS}</style></head><body>{front}{''.join(b for b, _, _ in built)}</body></html>"""
-    hp = os.path.join(OUT_DIR, 'haytham-part-A.html')
-    pdf = os.path.join(OUT_DIR, 'haytham-part-A.pdf')
+    hp = os.path.join(OUT_DIR, stem + '.html')
+    pdf = os.path.join(OUT_DIR, stem + '.pdf')
     open(hp, 'w', encoding='utf-8').write(doc)
     js = f"""
 const {{ chromium }} = require('playwright');
@@ -157,7 +172,7 @@ const {{ chromium }} = require('playwright');
   await p.pdf({{ path: '{pdf}', format: 'A4', printBackground: true,
     preferCSSPageSize: true, displayHeaderFooter: true,
     headerTemplate: '<span></span>',
-    footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">Ibn al-Haytham, <i>Shukūk</i>, Part A — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
+    footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">Ibn al-Haytham, <i>Shukūk</i>, Part A{' (English)' if not arabic else ''} — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
     margin: {{ top: '8mm', bottom: '9mm', left: '8mm', right: '8mm' }} }});
   await b.close();
 }})();
