@@ -41,3 +41,15 @@ Ibn al-Haytham's critique of Ptolemy's *Almagest*, *Planetary Hypotheses* and *O
 Files:
 - `Ibn_al-Haytham_Shukuk_1971_Sabra_Shehaby.pdf` — the archive.org scan above
 - `Ibn_al-Haytham_Shukuk_1971_Sabra_Shehaby_ocr.txt` — archive.org's OCR of it (noisy, like the Nallino OCR; check readings against the page images)
+
+## Ibn Yūnus, *al-Zīj al-kabīr al-Ḥākimī* ("The Great Ḥākimī Tables", Cairo, c. 1000)
+
+Ibn Yūnus re-observed the parameters of al-Maʾmūn's astronomers and of al-Battānī, and lists al-Battānī's errors in his introduction.
+
+- Arabic text with French translation: C. Caussin, *Le livre de la grande table Hakémite* (Paris: Imprimerie de la République, an XII [1804]), from *Notices et extraits des manuscrits de la Bibliothèque nationale* 7. Leiden manuscript. Public domain.
+  - Scan: https://archive.org/details/in.ernet.dli.2015.323092 (Digital Library of India copy, 240 PDF pages; edition page *n* = PDF page *n* + 9)
+  - The same text in the *Notices et extraits* volume: https://archive.org/details/NoticesEtExtraitsDesManuscrits71803
+- English translation: none found (checked 3 December 2026). Caussin's French is the only complete translation of these chapters.
+
+Files:
+- `Ibn_Yunus_Hakimi_Zij_1804_Caussin.pdf` — the archive.org scan above. Its OCR text is not kept: it is unusable (the French pages were read as Arabic).

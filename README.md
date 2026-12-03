@@ -8,6 +8,7 @@ An English translation, with commentary, of al-Battānī's *Kitāb al-Zīj* (the
 - `sources/` — scans and transcriptions; see `sources/SOURCES.md`.
 - `jabir/` — companion translation of Jābir ibn Aflaḥ's *Iṣlāḥ al-Majisṭī*; see `jabir/README.md`.
 - `haytham/` — companion translation of Ibn al-Haytham's *Doubts concerning Ptolemy* (*al-Shukūk ʿalā Baṭlamyūs*); see `haytham/README.md`.
+- `ibnyunus/` — companion translation of Ibn Yūnus's *Ḥākimī Zīj* (introduction and observation chapters, from Caussin's 1804 edition); see `ibnyunus/README.md`.
 
 ## Progress
 
