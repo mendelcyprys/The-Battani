@@ -15,6 +15,6 @@ English translation, with commentary, of Jābir ibn Aflaḥ of Seville (fl. firs
 | III | The Sun | Draft complete: [text/3-01.md](text/3-01.md) |
 | IV | The Moon | Draft complete: [text/4-01.md](text/4-01.md) |
 | V | Parallax; the parallactic instrument; eclipses; distances | Draft complete: [text/5-01.md](text/5-01.md) |
-| VI | Fixed stars | — |
+| VI | Fixed stars | Draft complete: [text/6-01.md](text/6-01.md) |
 | VII–VIII | The planets | — |
 | IX | Planetary latitudes, appearances and disappearances | — |
