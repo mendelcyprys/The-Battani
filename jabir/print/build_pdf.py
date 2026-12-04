@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Build a compact printer-friendly PDF of one book of the Jabir translation,
-with the woodcut diagrams of the 1534 print beside their propositions.
+"""Build a compact printer-friendly PDF of one book (or a range of books) of the
+Jabir translation, with the woodcut diagrams of the 1534 print (re-extracted at
+350 dpi by extract_figures.py) set in the column at the propositions.
 
-Usage: NODE_PATH=$(npm root -g) python3 jabir/print/build_pdf.py 1
-Output: jabir/print/jabir-book1.pdf
+Usage: NODE_PATH=$(npm root -g) python3 jabir/print/build_pdf.py 1      (or 1-9)
+Output: jabir/print/jabir-book1.pdf (jabir-books1-9.pdf)
 """
 import re, os, sys, glob, html, subprocess, datetime
 import markdown
+from PIL import Image
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..', 'print'))
 from build_pdf import CSS as BASE_CSS, md2html, inline_md, clean_english, split_sections  # reuse al-Battani styles
 
@@ -33,12 +35,37 @@ ANCHORS = {8: [('**The theorem of the station', ['214_0']), ('**Lemma.', ['214_1
     ('**The arcs and angles between the ecliptic and the circle of altitude.**', ['123_3', '124_0', '125_0', '125_1', '125_2', '126_0']),
 ]}
 
+# Diagrams are printed at FIG_SCALE of their size in the 1534 print (figures/ are 350 dpi),
+# so the lettering is about as large as the text; none is wider than a column or taller than FIG_MAX_H.
+FIG_SCALE, FIG_DPI, COL_W, FIG_MAX_H = 0.9, 350, 92.0, 78.0  # mm
+
 CSS = BASE_CSS + r"""
-figure.w { float: right; width: 30%; margin: 1pt 0 2pt 4pt; }
-figure.w img { display: block; margin: 0 auto 1pt; max-height: 27mm; max-width: 100%; }
-figure.w figcaption { font-size: 6pt; }
+body { font-size: 8.8pt; line-height: 1.25; }
+h1 { font-size: 11pt; }
+h2 { font-size: 8.8pt; }
+.src { font-size: 7.4pt; }
+.com { font-size: 8.2pt; }
+table { font-size: 7.4pt; }
+code { font-size: 7.9pt; }
+.front p { font-size: 8pt; }
+figure.w { margin: 4pt 0 5pt; break-inside: avoid; }
+figure.w .imgs { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 2mm 4mm; }
+figure.w img { display: block; max-width: 100%; height: auto; max-height: none; }
+figure.w figcaption { font-size: 7pt; margin-top: 1.5pt; }
 h1 .n { min-width: 0; }
 """
+
+
+def fig_html(book, files, caption=''):
+    imgs = []
+    for f in files:
+        src = f'figures/b{book}_{f}.png'
+        with Image.open(os.path.join(HERE, src)) as im:
+            w, h = (v / FIG_DPI * 25.4 * FIG_SCALE for v in im.size)
+        k = min(1, COL_W / w, FIG_MAX_H / h)
+        imgs.append(f'<img src="{src}" style="width:{w * k:.1f}mm">')
+    cap = f'<figcaption>{caption}</figcaption>' if caption else ''
+    return f'<figure class="w"><div class="imgs">{"".join(imgs)}</div>{cap}</figure>'
 
 
 def section(path, book):
@@ -57,12 +84,10 @@ def section(path, book):
     for p in clean_english(sec.get(en_key, '')):
         for anc, fl in ANCHORS.get(book, []):
             if p.startswith(anc):
-                imgs = ''.join(f'<img src="figures/b{book}_{f}.png">' for f in fl)
-                out.append(f'<figure class="w">{imgs}</figure>')
+                out.append(fig_html(book, fl))
         m = re.match(r'\*\*([IVXL]+)\.', p)
         if m and m.group(1) in FIGS.get(book, {}):
-            imgs = ''.join(f'<img src="figures/b{book}_{f}.png">' for f in FIGS[book][m.group(1)])
-            out.append(f'<figure class="w">{imgs}<figcaption>Prop. {m.group(1)}</figcaption></figure>')
+            out.append(fig_html(book, FIGS[book][m.group(1)], f'Prop. {m.group(1)}'))
         out.append(md2html(p))
     if 'Commentary' in sec:
         out.append('<div class="com"><h2>Commentary</h2>')
@@ -81,7 +106,7 @@ def main():
     label = f'Books {lo}–{hi}' if len(books) > 1 else BOOKNAMES.get(book, f'Book {book}')
     pairs = [(f, b) for b in books for f in sorted(glob.glob(os.path.join(TEXT, f'{b}-*.md')))]
     front = f"""<div class="front"><h1>Jābir ibn Aflaḥ, <i>De astronomia</i> (<i>Iṣlāḥ al-Majisṭī</i>) — {label}</h1>
-<p>English translation with commentary, from Gerard of Cremona's Latin as printed by Apian (Nuremberg 1534). Working draft, {datetime.date.today().isoformat()}. Diagrams are the woodcuts of the 1534 print.</p></div>"""
+<p>English translation with commentary, from Gerard of Cremona's Latin as printed by Apian (Nuremberg 1534). Working draft, {datetime.date.today().isoformat()}. Diagrams are the woodcuts of the 1534 print, re-extracted from the scan with the surrounding text removed.</p></div>"""
     body = front + ''.join(section(f, b) for f, b in pairs)
     css = CSS.replace("url('fonts/", "url('../../print/fonts/")
     doc = f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Jabir Book {book}</title><style>{css}</style></head><body>{body}</body></html>'
