@@ -5,7 +5,7 @@
 Status: first draft, complete.
 - All 489 rows of the codex are transcribed from Nallino's Arabic and checked against the scan, together with the headings and Nallino's footnotes.
 - Every description is translated from the Arabic. Every number is converted and compared with Nallino's corrected value in Pars II. Each difference is either explained in one of his notes or listed in the apparatus (*Readings of this edition*).
-- The stars of the leaf that is lost from the codex (Argo, Hydra and Crater 1–4) are given from the Spanish version, after Nallino's Latin.
+- The stars of the leaf that is lost from the codex (Argo, Hydra and the first three stars of Crater) are given from the Spanish version, after Nallino's Latin.
 - Nallino's notes on the stars, his general remarks and his supplement are translated in full.
 
 Al-Battānī describes this catalogue in ch. 51 ([`ch51.md`](ch51.md)). He observed the fixed stars in 1191 of Dhū l-Qarnayn and found that they had moved 11;50° since Ptolemy, one degree in 66 years. For the catalogue he added 11;10° to the longitudes "entered in Ptolemy's book" and kept Ptolemy's latitudes (Commentary below). He lists 533 of Ptolemy's 1025 stars (Commentary). Nallino restores the magnitudes of the bright-star tables for 1211 ([`tables-bright-stars.md`](tables-bright-stars.md)) from this catalogue.
@@ -1356,6 +1356,123 @@ Al-Battānī describes this catalogue in ch. 51 ([`ch51.md`](ch51.md)). He obser
 | 1 | The one in the Fore-dog, which is in its neck | β CMi | 96;10 | 54;0 [14;0] | S | 4 |
 | 2 | The bright following one behind it, which is «al-Shiʿrā al-Shāmiya» (the Northern Shiʿrā) | α CMi | 100;20 | 56;10 [16;10] | S | 1 |
 
+### [The lost leaf: Argo, Hydra and the first stars of Crater]
+
+A leaf is missing from the codex after f. 235v (Nallino's footnote to p. 270). It held the stars of Argo and Hydra and the first stars of Crater. Nallino found them in the Spanish version (ff. 90v–91r) after the catalogue was printed, and gives them in Pars II pp. 273–277: "The gap in the Escorial codex is now to be filled as follows, on the evidence of the Spanish version" (p. 273). With them al-Battānī's catalogue has 533 stars (Commentary).
+
+There is no Arabic for these stars. The descriptions below are translated from Nallino's Latin rendering of the Spanish; Spanish words he quotes are in italics. His square brackets supply what the Spanish leaves out. Words he prints in italics as false in the Spanish are in italics here too. The numbers are Nallino's corrected values; the Spanish readings he rejected are in his notes below.
+- † marks a number Nallino printed in italics as uncertain; 105;30† means that only the minutes are in italics.
+- "[large]", "[small]": Nallino added the subdivision of the magnitude, which the Spanish version never gives (Commentary), from the Almagest.
+- Direction: all these stars are south (*a[ustralis]* in Pars II).
+- The Spanish version renders the Arabic ‹على› "on" by *sobre*, which Nallino translates "in" (his note to Argo 16).
+
+**Argo** (*Navis*)
+
+| # | Description | Star | Long. | Lat. | Dir. | Mag. |
+|---|---|---|---|---|---|---|
+| 1 | The preceding one of the two stars that are at the end (*cabo*) of the ship | e Navis | 111;30 | 42;30 | S | 5 |
+| 2 | The following star of them | ι | 115;30 | 43;20 | S | 3 |
+| 3 | The northern star of the two [close together] in the ship's stern | ξ | 110;0 | 45;0 | S | 4 |
+| 4 | The bright star in the middle of the stern | κ | 107;30 | 47;15 | S | 4 |
+| 5 | The star that is at the end (*cabo*) of the stern | χ | 115;10 | 49;50 | S | 4 |
+| 6 | The northern one of those that are on the deck (*lecho*) of the stern | f (Lac. 664) | 117;10 † | 55;30 | S | 5 |
+| 7 | The bright one of the stars that are on the deck of the stern | δ (Lac. 729) | 122;20 | 58;20 | S | 2 |
+| 8 | The southern one of the two stars that are in the front part (*en la delantrera*) of the stern | λ (Lac. 627) | 105;30† | 58;40 | S | 3 |
+| 9 | The preceding star of the two faint ones that are under the bright one | ω¹ (Lac. 704) | 119;20 | 60;0 | S | 5 |
+| 10 | The following star of them | ω² (Lac. 746) | 122;10 | 59;20 | S | 5 |
+| 11 | The northern one of three stars [that are on the little shields, about where the ship's mast leans] | p¹ (Lac. 781) | 136;50 | 51;30 | S | 4 |
+| 12 | The middle star of them | p² (Lac. 792) | 137;20 | 55;40 | S | 4 [large] |
+| 13 | The southern star of them | p² (Lac. 776) [so printed again] | 135;10 | 57;10 | S | 4 [large] |
+| 14 | The northern one of the two that are in the middle [of the mast] | o² | 130;30 | 49;0 | S | 3 |
+| 15 | The one that is under the third star of the following circle | ε (Lac. 830) | 115;20 † | 54;30 | S | 2 |
+| 16 | The star that is in (on) the deck (*sobrel lecho*) | Lac. 864 | 148;40 | 51;15 | S | 2 [small] |
+| 17 | The star that is in the breast of the rudder | i (Lac. 655) | 112;20 | 63;0 | S | 4 |
+| 18 | The bright star that is under the deck, following the one mentioned before | ζ (Lac. 737) | 131;10 | 63;50 | S | 2 |
+| 19 | The bright one that is in the breast of the ship, to the south of the [star] mentioned before | η (Lac. 721) | 139;40 | 69;40 | S | 3 † |
+| 20 | The *following* star of the three *preceding* ones | q (Lac. 786) | 146;40 | 65;40 | S | 3 |
+| 21 | The middle star of them | ϑ (Lac. 796) | 152;30 | 65;50 | S | 3 |
+| 22 | The *preceding* star of these three mentioned | ν (Lac. 849) | 157;10 | 67;20 | S | 3 † |
+| 23 | The preceding one of the two stars that follow it | b (Lac. 851) | 162;10 | 62;50 | S | 3 |
+| 24 | The following one of them | c (Lac. 868) | 169;10 | 62;15 | S | 3 |
+| 25 | The preceding one of the two that are in the preceding rudder | Lac. 471 | 75;10 | 65;50 | S | 4 [large] |
+| 26 | The following star of them | g (Lac. 557) | 91;20 | 65;40 | S | 3 [large] |
+| 27 | The preceding one of the two stars that are at the end (*cabo*) of the rudder, and it is called *Suhayl* (*çuhen*) | α (Lac. 519), Canopus | 88;20 | 75;0 | S | 1 |
+| 28 | The following star of them | h (Lac. 579) | 100;10 | 71;45 | S | 3 |
+
+**Hydra** (*la culuebra*)
+
+| # | Description | Star | Long. | Lat. | Dir. | Mag. |
+|---|---|---|---|---|---|---|
+| 1 | The southern one of the five that are in its head | σ | 115;10 | 15;0 | S | 4 |
+| 2 | The last of the five that are in its head | ζ | 119;0 | 12;0 | S | 4 |
+| 3 | The middle one of the three that are in the bend of its neck | τ² | 130;0 | 15;20 | S | 4 |
+| 4 | The faint star that is to the south of the two close together | A (Fl. 28) | 130;20 | 19;45 | S | 6 |
+| 5 | The bright one of the two close together | α | 131;10 | 20;30 | S | 2 |
+| 6 | The preceding star that is after it, in the line in which there are three | μ | 149;10 | 24;40 | S | 3 |
+| 7 | The northern star of the two that are close together | — | 140;2 † | 60;0 † | S | 4 † |
+| 8 | The northern one of the two that are in the base of the *seat* | β Crateris | 162;40 | 25;45 | S | 4 [large] |
+| 9 | The following one of the three stars that are in the triangle | β Hydrae | 177;20 | 31;20 | S | 3 |
+| 10 | The star that is after the Raven, near the tail of Hydra | γ | 191;10 | 13;40 | S | 4 [large] |
+| 11 | The star that is in (on) the tip of Hydra's tail | π | 204;40 | 17;40 | S | 4 [large] |
+| | **Of the stars that are outside the figure:** | | | | | |
+| 12 | The star that is to the south of Hydra's head | Fl. 1 Crateris | 113;40 | 23;15 | S | 3 |
+| 13 | The one that follows the star placed in its neck, at a distance from it | — | 142;10 | 16;0 | S | 3 |
+
+**Crater** (*el uaso*), the first three stars
+
+| # | Description | Star | Long. | Lat. | Dir. | Mag. |
+|---|---|---|---|---|---|---|
+| 1 | The star that is in the base of the Cup, joined to Hydra | α | 157;30 | 23;0 | S | 4 |
+| 2 | The southern one of the two that are in the middle of the Cup | β | 163;40 | 19;30 | S | 4 |
+| 3 | The southern one that is on the rim of the Cup's mouth | ζ (Fl. 27) | 168;10 | 18;30 | S | 4 [large] |
+
+The three stars of Crater that survive in the codex follow (Nallino's Crater 1–3 in Pars II p. 172, printed before he had the Spanish version; they are Crater's fourth to sixth stars).
+
+**Nallino's notes on the lost leaf** (Pars II pp. 274–277)
+
+*Argo*
+- **1.** Longitude: H. 114;10 (wrongly reads ιγ for ι γ′). — Latitude: L. 42;40. — Magnitude: Vh. 4 ‹د› for 5 ‹ه›, which all the others have (Arg. 5, large).
+- **4.** Magnitude: Pts., Hg., H., B. 3; L. 4; S. 4, large; Arg. 4, small.
+- **5.** Longitude: Vh. 114;50 ‹قيد ن› for 115;10 ‹قيه ى›; I have corrected it as all the others have it.
+- **6.** The longitude is false; S. 110;40; L., B., H., Hg. 111;20. — Latitude as all of them, except B., who has 56;30, apparently by mere conjecture.
+- **7.** Magnitude: Vh. 3 ‹ج› for 2 ‹ب›, which all the others have.
+- **8.** Longitude as S.; but the others 105;10. — The Greek name ὁ νοτιώτερος αὐτῶν [that is, τῶν ἐν τῇ τρόπει τῆς πρύμνης], "the more southern of those that are in the keel of the stern", as also L. and S.; but the Arabic translator whom al-Battānī followed gave the word τρόπις the sense of "beginning", which it has only metaphorically.
+- **11.** Magnitude: Hg. 4, large; the others 4.
+- **12.** Latitude: Vh. 20′ for 40′, which all the others have. — Magnitude on the authority of Hg. and L.; Pts. and S. 4.
+- **13.** Magnitude on the authority of Hg. and L.; Pts. and S. 4.
+- **14.** Magnitude as Pts., B., H., Hg.; but L. and S. 4.
+- **15.** The longitude is false; L. 116;20 (by an error of one sign); S. and B. 146;20; H. and Hg. 145;20. — Degrees of latitude: Vh. 44 ‹مد› for 54 ‹ند› of all the others.
+- **16.** Longitude: Vh. 178;10 ‹قعح ى› for 148;40 ‹قمح م› of B., H., Hg., S.; by an error of the zodiacal sign L. 118;40. — Minutes of latitude: Vh. 55′ ‹نه› for 15′ ‹يه› of the others. — I have restored the magnitude on the authority of Pts., Hg., L.; S. 3; Vh. 4 ‹د› for 2 ‹ب›. — The Greek name ὁ ἐπὶ τῆς ἀποτομῆς τοῦ καταστρώματος, "the one that is on the section of the deck", = L. and S.
+  - *Nallino's footnote to "in":* For my "in", here, as in no. 19 of Argo and no. 11 of Hydra, Vh. has *sobre* "on, above"; for so it usually renders the Arabic ‹على› (compare p. 272, ll. 14–16 [Commentary]). The particle ‹فوق› "above" it renders *dessuso*.
+- **17.** Longitude: L. wrongly 122;50; Vh. degrees 152 ‹قنب› for 112 ‹قيب›. — Magnitude: Vh. 3 ‹ج› for 4 ‹د› of the others (S. 4, large). — The Greek name ὁ μεταξὺ τῶν πηδαλίων ἐν τῇ τρόπει, "the one that is between the rudders, in the keel", = L. and S.
+- **18.** Degrees of latitude: Vh. 43 ‹مج› for 63 ‹صج› (in the Maghribi script).
+- **19.** Magnitude: Pts., L., B., Hg. 2; S. 4. — The Greek name ὁ τούτου πρὸς νότον ἐπὶ τῆς κάτω τρόπεως λαμπρός, "the bright one to the south of this, on the lower keel", = L. and S.
+- **20.** Longitude: B., H., Hg., L. 146;20; S. 145;40. — Minutes of latitude: Vh. 20′ for 40′ of the others. — The name in Vh., *la estrella çaguera de las tres delantreras* ("the hindmost star of the three foremost ones"), is false; the Greek τῶν ἑπομένων τούτῳ τριῶν ὁ προηγούμενος, "the preceding one of the three that follow this", = L. and S.
+- **21.** Minutes of longitude: Vh. 20′ for 30′ of B., H., Hg., S.; L. wrongly 35′. — Latitude as B., H., Hg. and L.; S. 30′.
+- **22.** Latitude: L. wrongly 65;50. — Magnitude as S.; but B., H., Hg., L., Pts. 2. — The name in Vh. is false: *la estrella delantrera destas tres sobredichas* ("the foremost star of these three aforesaid"); the Greek ὁ ἑπόμενος τῶν τριῶν, "the following one of the three", = L. and S.
+- **23.** Degrees of longitude: Vh. 166 ‹قصو› for 162 ‹قصب› of all the others. — Minutes of latitude: Vh. 7′ ‹ز› for 50′ ‹ن› of the others.
+- **24.** Latitude as H., Hg. and S.; B. and L. 65;15. — Magnitude as B., H., Hg. and L.; Pts. 2; S. 4, large.
+- **25.** Longitude: L. 73;10. — Magnitude restored as Hg., L., Pts.
+- **26.** Degrees of longitude: Vh. 41 ‹ما› for 91 ‹ضا› of the others. — Minutes of latitude: Vh. 5′ ‹ه› for 40′ ‹م› of the others. — Magnitude: Vh. 4 ‹د› for 3 ‹ج›; Hg. and L. 3, large; Pts. 3; S. 3, small.
+- **27.** Degrees of longitude: Vh. 18 ‹يح› for 88 ‹فح› of the others (S. minutes 10′). — Latitude: L. 69;0. — The Greek name κάνωβος (Canopus).
+- **28.** Longitude: Vh. 105 ‹قه› for 100 ‹ق› of the others. — Latitude: L. 61;50. — Magnitude: Vh. 4, false; Pts. and L. 3; Hg. 3, large; S. 3, small.
+
+*Hydra*
+- **1.** Degrees of latitude: Vh. 45 ‹مه› for 15 ‹يه› of the others.
+- **2.** Degrees of longitude: Vh. 115 ‹قيه› for 119 ‹قيط› of B., H. and S.; L. and Hg. 118;40. — Latitude as L. and S.; B., H. and Hg. 12;15.
+- **3.** Longitude: L. 129;30.
+- **5.** Baily p. 69: "The actual position of this star would indicate that the longitude ought to be 23° 0′ (κγ instead of κγ′)" [therefore 133;50 for al-Battānī], "but none of the copies have this reading".
+- **6.** Longitude: Vh. 140;9, false. — Minutes of latitude: Vh. 20′ for 40′ of the others. — Magnitude: Vh. 4 for 3 of the others (Pts. and S. 3, small).
+- **7.** The name and the numbers teem with errors; I do not know what star it is.
+- **8.** Minutes of latitude: Vh. 15′ ‹يه› for 45′ ‹مه› of the others. — Magnitude as Hg., L., Pts. — In describing the star, the Arabic text that the Spanish translator had before his eyes seems to have offered ‹الكرسي› "of the seat" for ‹الكاس› "of the cup". The Greek τῶν μετὰ τὴν βάσιν τοῦ κρατῆρος δύο ὁ βόρειος, "the northern of the two after the base of the Cup", = L. and S.
+- **9.** Degrees of longitude: Vh. 174 ‹قعد› for 177 ‹قعز›. — Latitude: L. 31;40. — Magnitude: Vh. 4.
+- **10.** Magnitude on the authority of Hg. and Pts.; L. 4.
+- **11.** Degrees of longitude: Vh. 244 for 204 of the others. — Magnitude on the authority of Hg. and Pts.; L. 4. — Baily p. 69: "The description of this star would indicate it to be 49 *Hydrae* π, but the position does not accord either in longitude or latitude." — [On "in": see the footnote to Argo 16.]
+- **12.** Degrees of longitude: Vh. 153 ‹قنج› for 113 ‹قيج›.
+- **13.** Degrees of longitude: Vh. 1052 (!). — Degrees of latitude: Vh. 56 ‹نو› for 16 ‹يو› (B., H., S. 16;0; L. 26;0; Hg., on the authority of one codex, 16;20). — Baily p. 69: "This star cannot now be identified, as there is no star of any considerable magnitude that will accord with the description. The only one that approaches thereto is 2 *Sextantis*, and if we supposed the latitude to be 10° 10′ instead of 16° 0′ (ιϛ mistaken for ιϛ′) this ordinate would nearly correspond: but the longitude would still be discordant nearly 13°." Schjellerup: Fl. 15 Sextantis.
+
+*Crater*
+- **3.** Longitude: L. 191;10. Magnitude as Hg. and Pts.; L. 4. — There follow the stars of Crater that survive in the Escorial codex as well.
 
 ### Crater — Aqrāṭīris (κρατήρ), or al-Kaʾs, "the Cup"
 
@@ -1559,7 +1676,7 @@ Al-Battānī describes this catalogue in ch. 51 ([`ch51.md`](ch51.md)). He obser
 | # | Description | Star | Long. | Lat. | Dir. | Mag. |
 |---|---|---|---|---|---|---|
 | | **Names of the stars of the figure of the Southern Fish** | | | | | |
-| 1 | The star in the mouth of the Southern Fish, at the end of the water ‡ | α PsA, Fomalhaut | — | — | — | — |
+| 1 | The star in the mouth of the Southern Fish, at the end of the water ‡ | α PsA | — | — | — | — |
 | 2 | [The preceding one of the three in the southern curve of the head] ‡ | β PsA | 311;50 | 20;20 | S | 4 |
 | 3 | The one following this star | γ PsA | 315;20 | 22;15 | S | 4 |
 | 4 | The third, following one of these three preceding ones | δ PsA | 316;30 | 22;10 [22;30] | (S) | 4 |
