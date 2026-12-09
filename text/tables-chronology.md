@@ -2,7 +2,7 @@
 
 *Codex Escorial ff. 154v–157r. Nallino Pars III pp. 228–234 (Arabic); Pars II pp. 1–6 (Latin) and pp. 191–198 (notes).*
 
-Status: first draft, complete. The Arabic of pp. 228–234 is transcribed from Nallino's edition and checked against the scan. Every entry is translated, and every number is converted and checked against the running totals and Nallino's Latin.
+Status: first draft, complete. The Arabic of pp. 228–234 is transcribed from Nallino's edition and checked against the scan. Every entry is translated, and every number is converted and checked against the running totals and Nallino's Latin. Nallino's notes on these tables (Pars II pp. 191–198) are summarised in the Commentary, not translated in full.
 
 **Conventions.**
 - Each table is printed with the Arabic and the English side by side: the Arabic entry and its abjad numerals as printed, then the English entry and the values.

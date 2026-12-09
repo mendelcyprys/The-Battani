@@ -2,7 +2,7 @@
 
 *Codex Escorial ff. 237v–239r. Nallino Pars III pp. 275–279 (Arabic); Pars II pp. 178–186 (Latin, with Schiaparelli's emendations and notes) and pp. 289–294 (introduction and Schiaparelli's general remarks).*
 
-Status: first draft, complete. All 75 rows are transcribed from Nallino's Arabic and checked against the scan. Every name is translated. Every number is converted and compared with Schiaparelli's corrected values in Pars II. Each difference either matches one of his notes or is discussed in the apparatus.
+Status: first draft, complete. All 75 rows are transcribed from Nallino's Arabic and checked against the scan. Every name is translated. Every number is converted and compared with Schiaparelli's corrected values in Pars II. Each difference either matches one of his notes or is discussed in the apparatus. Schiaparelli's notes on the individual stars (Pars II pp. 178–186) and Nallino's remarks on the table with Schiaparelli's general findings (pp. 289–294) are translated in full.
 
 Al-Battānī describes these tables at the end of ch. 51 (§7–§8 of the translation): stars "of the first and second magnitude and some of the third", for the latitude of al-Raqqa (36°) and the year 1211 of Dhū l-Qarnayn.
 
@@ -413,7 +413,7 @@ Nallino's introductory note (p. 178 n. 1): "All the notes to this table rest on 
 
 **§1. The year.**
 - Every page of the codex heads the table "for the year ‹ارنا› 1251". Nallino reads ‹اريا› 1211.
-- The same slip occurs in the codex at ch. 51, where the text describes these tables. At that place Plato of Tivoli, or his editor, wrongly repeats 1191. The Spanish version (ff. 92r–93v) has the right year: "Los logares de las estrellas fixas enell anno de mill .CC. et XI. de los annos de alexandre al logar do son las horas de so dia mayor .XIIII. horas et .XXVIII. menudos" ("the places of the fixed stars in the year 1211 of the years of Alexander, at the place where the hours of its longest day are 14 hours and 28 minutes").
+- The same slip occurs in the codex at ch. 51, where the text describes these tables. At that place Plato of Tivoli, or his editor, wrongly repeats 1191. The Spanish version (ff. 92r–93v) has the right year: "Los logares de las estrellas fixas enell anno de mill. et .CC. et .XI. de los annos de alexandre al logar do son las horas de so dia mayor .XIIII. horas et .XXVIII. menudos" ("the places of the fixed stars in the year 1211 of the years of Alexander, at the place where the hours of its longest day are 14 hours and 28 minutes").
 - Like the other tables, this one is dated from the beginning of the year it names, so the epoch is 1 Ādhār 1211 of Dhū l-Qarnayn = 1 March AD 900 (Pars II p. 289; on the epochs of the tables, Pars II p. 227).
 - The codex's 1251 cannot be right. Its 1 Ādhār is 1 March 930, but al-Battānī died in 317 H (13 February 929 – 1 February 930).
 - Ibn al-Qifṭī says that the observations reported in the work were made partly in 267 H and partly in 287 H. Nallino thinks his source had the epochs of the two star tables in mind:
@@ -477,7 +477,7 @@ Nallino's introductory note (p. 178 n. 1): "All the notes to this table rest on 
   - For nos. 1, 10, 13 and 45 the results agree with the table to within 1–2′: for no. 1, 180;32 and 239;8 against 180;31 and 239;7. This confirms the readings of the columns and the method.
   - The same computation settles the four doubtful cells listed in the apparatus (nos. 30, 41, 55, 63).
 
-**§6. Schiaparelli's general findings** (Pars II pp. 292–294, abridged).
+**§6. Schiaparelli's general findings** (Pars II pp. 292–294; summarised here, translated in full in the next section).
 - *Zeros.* Too many minutes end in 0. In the last three columns of stars 15–75 the codex's minutes end in 0 sixty-five times and in the other nine digits a hundred times. In the culminating degrees of the Bears (17–24) they end in 0 six times out of eight. Numbers derived by trigonometry have no reason to end so often in 0, so he puts it down to careless copyists.
 - *Comparison with the catalogue.*
   - If the table were free of error, the longitudes derived from it would all differ from those of the 1191 catalogue by the same amount, the precession of twenty years. They do not. From declination and culminating degree, thirty stars give differences as large as 97′ (no. 7), 143.8′ (no. 47) and 222.5′ (no. 11).
@@ -519,3 +519,247 @@ Nallino's introductory note (p. 178 n. 1): "All the notes to this table rest on 
   - several agree with the codex: no. 16 "el pie de cantoryz", no. 43 "la cabeça del podiente", no. 44 "Alhadip";
   - some are wrong in their own way: no. 32 "el buytre cayente" (the name of α Lyrae), no. 33 "la que es en la cabeça de cantoriz" ("the one in the head of the Centaur"), no. 52 "la que es en la boca del ballestrero" ("the one in the mouth of the Archer");
   - no. 37 has "el oio de la sierpe", "the eye of the serpent". The translator read ʿayn "eye" for ʿunuq "neck", a confusion easier in Maghribi than in Eastern script.
+
+---
+
+## Nallino's remarks on the table, with Schiaparelli's general findings (Pars II pp. 289–294)
+
+*Translated in full from the Latin.*
+- The Commentary above (§1–§7) arranges the same matter by topic and adds my own checks. This section gives Nallino's text as he printed it.
+- Nallino's footnotes are given as notes.
+- The long passage in square brackets is Schiaparelli's. Nallino prints it that way, in brackets and signed with Schiaparelli's name.
+- My additions are in square brackets marked "Tr.".
+- "Vol. I", "vol. II" and "vol. III" are Nallino's Pars I–III.
+
+**To pp. 178–186. — The positions of the chief fixed stars in the year 1211 of Dhū l-Qarnayn.**
+
+Mentioned in vol. I, p. 126, ch. 51; the Arabic text is in vol. III, pp. 275–79. [Tr.: [`ch51.md`](ch51.md), §7–§8.]
+
+In the headings of the individual pages the codex always has the year 1251, ‹ارنا›, in place of 1211, ‹اريا›. The same error had already occurred in the codex in ch. 51.[^bs1] The Spanish version (ff. 92r–93v) has it right: «Los logares de las estrellas fixas enell anno de mill. et .CC. et .XI. de los annos de alexandre al logar do son las horas de so dia mayor .XIIII. horas et .XXVIII. menudos» [The places of the fixed stars in the year one thousand two hundred and eleven of the years of Alexander, at the place where the hours of its longest day are fourteen hours and twenty-eight minutes].[^bs2] The addition in the Spanish version ("at the place whose longest day comprises 14h 28m") is apt. The last five columns hold for one terrestrial latitude only, as the author had warned in vol. I, p. 126.
+
+The epoch of this table is to be taken as 1 Ādhār 1211 of Dhū l-Qarnayn, that is 1 March AD 900. The epochs of the tables are referred to the beginning of the fictitious year, on which see vol. II, p. 227. The codex's year 1251 (whose 1 Ādhār is 1 March AD 930) appears improbable for this reason alone: we know that al-Battānī died in 317 H = 13 February 929 – 1 February 930.
+
+Nor should we neglect what Ibn al-Qifṭī relates (see vol. I, p. viii): that part of the observations mentioned in the astronomical work belong to the year 267 H and part to the year 287. Beyond doubt Ibn al-Qifṭī, or rather his source, had in mind the epochs of the two catalogues of fixed stars:
+- The year 267 H begins on 11 Āb 1191, or 11 August AD 880. That is five months and some days after the epoch of the earlier catalogue.
+- The year 287 H = 6 Kānūn II 1211 – 24 Kānūn I 1212 (6 January 900 – 24 December 900). It seems to indicate the epoch of the other catalogue, the one we are now dealing with.
+
+An inspection of the tables confirms these conjectures, and establishes the epoch 1 Ādhār 1211 of Dhū l-Qarnayn with complete certainty.
+
+For convenience I have added the numbering of the stars in the left margin; the codex and the Spanish version lack it. The magnitudes, given in the right margin, are lacking in the Spanish version. In the Escorial codex they are noted in the margin of the table only for the first 44 stars.
+
+The following is to be added to what I noted on p. 183, n. 1. As the Arabic text (vol. III, pp. 275–79) shows, this catalogue occupies four pages in the codex, and each page is headed by a title:
+- f. 237v, which contains the first 24 stars: "The positions of the fixed stars of the first magnitude in the year ……", although nos. 16–24 are of the second magnitude;
+- f. 238r, which contains stars 25–44, belonging partly to the second and partly to the third order of magnitude: "The positions …… of the fixed stars of the second magnitude ……";
+- ff. 238v and 239r: "The positions …… of the fixed stars of the third magnitude ……". These pages contain stars mostly of the second magnitude, once one of the first, rarely one of the third and very rarely one of the fourth.
+
+So there is no system of magnitudes in the listing of the stars. The headings do not answer to the truth at all and are almost certainly interpolated, so I decided to omit them in the version.
+
+I have restored the magnitudes from the catalogue for 1191 of Dhū l-Qarnayn. From that it follows that this table lists:
+- sixteen stars of the first magnitude;[^bs3]
+- forty of the second;[^bs4]
+- eight of the third;[^bs5]
+- four of the fourth;[^bs6]
+- four nebulous;[^bs7]
+- two dim;[^bs8]
+- one of uncertain magnitude (no. 73).
+
+Ptolemy's starry heaven counts 15 of the first magnitude, 45 of the second, 208 of the third, 474 of the fourth, 5 nebulous and 9 dim.
+
+The names *Head of Apollo* and *Head of Hercules*, by which stars nos. 38 and 39 are designated,[^bs9] occur neither in the other catalogue nor in the *Almagest*, nor in the Arabic astronomers edited so far. Yet they were not unknown to the Arabs: Ptolemy uses them in the *Tetrabiblos* I, 9 (= I, 7 of the Frankfurt version):
+
+> τῶν δὲ ἐν ταῖς κεφαλαῖς δύο λαμπρῶν ὁ μὲν ἐν τῇ προηγουμένῃ τῷ τοῦ Ἑρμοῦ, καλεῖται δὲ καὶ Ἀπόλλωνος· ὁ δὲ ἐν τῇ ἑπομένῃ τῷ τοῦ Ἄρεως, καλεῖται δὲ καὶ Ἡρακλέους
+
+"Of the two bright stars in the heads, the one in the leading head [has an effect like] Mercury's, and is also called Apollo's [head]; the one in the following head [an effect like] Mars's, and is also called Hercules' [head]."
+
+The Arabic version of the *Tetrabiblos*, ff. 203r–202v:
+
+> واما الكوكبان النيران اللذان في الراسين فان قوة احدهما وهو المتقدم مثل قوة كوكب عطارد ويقال لهذا الكوكب افالن واما الكوكب المتاخر منهما فمزاجه شبيه بمزاج المريخ ويقال لهذا الكوكب تلاوس (leg. ايرقلاوس)
+
+[Tr.: "As for the two bright stars that are in the two heads, the power of one of them, the leading one, is like the power of the planet Mercury, and this star is called Afālun. As for the following one of them, its temperament is like the temperament of Mars, and this star is called Talāwus" (read Īraqlāwus).]
+
+The Latin version made from the Spanish (ed. 1519, f. 12v) renders this as follows:
+
+> «et duarum stellarum magnarum quae sunt in duobus capitibus, virtus anterioris, scilicet earum, est talis ut illa mercurii, et haec stellae vocantur [leg.: haec stella vocatur] in graeco affalon [afālon]: haec est pes gemini.[^bs10] Et alia stella[^bs11] harum duarum habet complexionem similem illi martis et dicitur in graeco hercides [leg. hercules]: hoc est manus gemini»[^bs12]
+
+[Tr.: "and of the two great stars that are in the two heads, the power of the leading one of them is such as that of Mercury, and these stars are called [read: this star is called] in Greek affalon [afālon]: this is the foot of the Twin. And the other star of these two has a temperament like that of Mars and is called in Greek hercides [read hercules]: this is the hand of the Twin."]
+
+Plato [of Tivoli], translating this passage of the *Tetrabiblos*, writes *auellar* (or rather *anellar*, reading ‹انالر› for ‹افالن›) and *abracaleus* (‹ابرقلاوس› for ‹ايرقلاوس›, *Īraqlāwus*).
+
+The Arabs also knew these names from the writings of Teucer translated into Arabic. In the Greek fragments of Teucer, however, they are interchanged, so that Apollo designates the following Twin and Hercules the leading one (Fr. Boll, *Sphaera, neue griechische Texte und Untersuchungen zur Geschichte der Sternbilder*, Leipzig 1903, pp. 17, 43–44, 128). They belong to the astrological tradition, not to astronomy proper. They are found as early as Varro (cf. Boll, pp. 122–26, 128).
+
+The six columns of numbers give these quantities:
+- I. The declination δ of the star.
+- II. The meridian altitude *h* of the star.
+- III. The semidiurnal arc *P* of the star, for the northern latitude 36° of the city of al-Raqqa.
+- IV. The longitude *A* of the point of the ecliptic culminating at the same time as the star, for lat. 36°.
+- V. The longitude *B* of the point of the ecliptic rising at the same time as the star, for lat. 36°.
+- VI. The longitude *C* of the point of the ecliptic setting at the same time as the star, for lat. 36°.
+
+Al-Battānī taught how these quantities are computed, each in its place, in vol. I. Formulas better suited to *logarithmic* computation are set out for the first four quantities in every book on spherical astronomy. Let:
+- λ be the longitude of the star;
+- β its latitude;
+- α its right ascension;
+- *m* the ascensional difference;
+- φ the latitude of the given city;
+- ε the obliquity of the ecliptic.
+
+Take an auxiliary quantity N such that tan N = tan β / sin λ. Then we shall have:
+
+```text
+            tan α = tan λ · cos (N + ε) / cos N
+(col. I)    tan δ = sin α · tan (N + ε)
+(col. II)   h     = complement of φ ± δ = 54° ± δ
+            sin m = tan δ · tan φ
+(col. III)  P     = 90° ± m
+(col. IV)   tan A = tan α / cos ε
+```
+
+Schiaparelli proposed to me the following formulas for computing the other two columns. Let:
+- MZN be the meridian;
+- MEN the eastern horizon;
+- P the north pole;
+- EE′ the celestial equator;
+- E the east point;
+- KK′ the ecliptic;
+- ♈ the point of the vernal equinox;
+- S the rising star.
+
+We seek the point K of the ecliptic that rises together with the star, that is, the arc ♈K. It is found from the triangle ♈EK, in which the side ♈E and the two angles adjacent to it are known:
+- Draw the great-circle arcs ♈P, EP and SP. The measure of the arc ♈E is then the angle ♈PE = ♈PS − EPS = α − *m* = ω, for stars whose declination is *northern*.[^bs13]
+- The angle at ♈ = ε = 23° 35′.
+- The angle at E = arc E′PN = 90° + φ = 90° + 36°.
+
+Call the arc sought, ♈K, *B*, and call the arc EK (the rising amplitude of the point K) *c*. Applying the *analogies* that are called *Napier's*, we shall find:
+
+```text
+tan ½(B + c) = tan ½ω · cos ½(90° + φ − ε) / cos ½(90° + φ + ε) = tan ½ω · cos 51° 12′.5 / cos 74° 47′.5
+tan ½(B − c) = tan ½ω · sin ½(90° + φ − ε) / sin ½(90° + φ + ε) = tan ½ω · sin 51° 12′.5 / sin 74° 47′.5
+```
+
+whence x = ½(B + c), y = ½(B − c), B = x + y, c = x − y. Clearly, only the quantity ω varies from star to star.
+
+If C is sought, the point of the ecliptic with which the star *sets*:
+- ω = α + *m* for stars with northern declination;
+- ω = α − *m* for stars with southern declination;
+- in the formulas the fractional factor becomes the divisor of tan ½ω.
+
+[Tr.: The figure on p. 291 is described, not reproduced.
+- It shows the eastern half of the sky as a semicircle.
+- The zenith Z is at the top. The horizon runs along the bottom from M on the left, through E, K and S, to N on the right.
+- The pole P is high on the right; E′ and K′ are on the meridian at the upper left.
+- The equator E′E and the ecliptic K′K cross at ♈.
+- Arcs run from P to ♈, to E and to S.]
+
+Schiaparelli took on the thankless labour of healing the countless errors of the codex, as far as could be done, by many trials. It is a pleasure to report his general observations here.
+
+[Strangely, the codex very often gives numbers of minutes that end in zero (0), above all in the last three columns. Taking stars nos. 15–75, the minutes of those three columns in the codex end in 0 sixty-five times, and in the other nine figures a hundred times. The minutes of the culmination of the stars of the Bears (nos. 17–24) end in 0 six times and in the other figures twice. This seems to have arisen from the copyists' carelessness in writing the units. There is no reason why numbers deduced from others by trigonometrical computation should end in 0 so often.
+
+Many other errors occur, and very gross ones. If this table had no errors in it, the longitudes of the stars derived from its numbers would always differ from those of the Catalogue for 1191 of Dhū l-Qarnayn by one and the same quantity, namely the precession for the given interval of time. A few examples will show how many quite incredible discrepancies occur. When the longitudes of thirty stars are derived from the numbers of columns I (declination) and IV (culmination), as they stand in the *codex*, they differ from the longitudes of the Catalogue of 1191 as follows:
+
+| No. | Star | Difference | No. | Star | Difference |
+|---|---|---|---|---|---|
+| 1 | α Bootis | + 74′.5 | 29 | Head of the Demon | − 23′.5 |
+| 2 | α Lyrae | + 17.2 | 30 | Hilt of the sword | − 60.3 |
+| 3 | α Aurigae | + 9.4 | 32 | α Aquilae | + 16.5 |
+| 4 | α Tauri | + 11.8 | 34 | Wing of Pegasus | + 32.6 |
+| 5 | α Leonis | + 17.2 | 37 | Beginning of the neck of the Serpent | + 34.0 |
+| 7 | α Piscis austrini | + 97.2 | 38 | Head of the leading Twin | + 18.0 |
+| 10 | α Orionis | + 86.8 | 39 | Head of the following Twin | − 58.3 |
+| 11 | β Orionis | + 222.5 | 41 | Nebula of Cancer | + 20.4 |
+| 12 | ϑ Eridani | + 96.7 | 45 | Southern pan of Libra | + 8.7 |
+| 13 | Sirius | + 26.0 | 47 | Heart of the Scorpion | − 143.8 |
+| 14 | Procyon | + 17.0 | 51 | Point of the Arrow | + 46.3 |
+| 22 | Ursa Major, 1st of the tail | + 70.8 | 55 | Left shoulder of Orion | + 17.0 |
+| 23 | Ursa Major, 2nd of the tail | + 217.0 | 56 | Belt of Orion, 1st | + 18.9 |
+| 26 | Tail of Cygnus | − 38.2 | 57 | Belt of Orion, 2nd | + 19.4 |
+| 28 | Side of Perseus | − 30.6 | 58 | Belt of Orion, 3rd | + 21.3 |
+
+Yet ten of these same thirty stars show a discrepancy of about + 18′ from the Catalogue for 1191:
+
+| No. | Star | Difference | No. | Star | Difference |
+|---|---|---|---|---|---|
+| 2 | α Lyrae | + 17′.2 | 55 | Left shoulder of Orion | + 17′.0 |
+| 5 | α Leonis | + 17.2 | 56 | Belt of Orion, 1st | + 18.9 |
+| 14 | Procyon | + 17.0 | 57 | Belt of Orion, 2nd | + 19.4 |
+| 32 | α Aquilae | + 16.5 | 58 | Belt of Orion, 3rd | + 21.3 |
+| 38 | Head of the leading Twin | + 18.0 | | | |
+| 41 | Nebula of Cancer | + 20.4 | | **Mean** | **+ 18′.29** |
+
+With al-Battānī's precession of one degree in 66 solar years, this increment of 18′.29 corresponds to 20.12 years. That is the interval between the epochs of the two Catalogues, 1191 and 1211 of Dhū l-Qarnayn. So we may regard the large discrepancies of the other stars as the result of scribal errors.
+
+Of the six quantities given in this table, two (III and IV) can be taken as fundamental. Combined with the terrestrial latitude 36° and the obliquity of the ecliptic 23° 35′, they yield all the rest:
+- III alone is enough to determine I and II, and III is itself determined by them;
+- V and VI are computed from III and IV.
+
+So I set up, by different methods and on different hypotheses, the computations by which these quantities are deduced from one another. In this way I was usually able to recognise the faulty numbers and heal them. Very few stars are free of error; some are spoiled in three or four places. When the work was done, I had found the following.
+
+a) Once the emendations are made,[^bs14] the quantities III, IV, V and VI usually agree with one another: from the given III and IV the given V and VI always follow, either exactly or nearly. Small disagreements sometimes occur, chiefly where the minutes end in zero (0). As I said above, these are to be put down to the copyists' caprice.
+
+b) The quantities I, II and III usually fit one another, at least nearly. Sometimes, however (about once in every five stars), I and II agree with each other but differ from III by some minutes. The error cannot be laid on the quantity III (the semidiurnal arc): although it differs from I and II, it always fits V and VI very well. In such cases there is a discrepancy within the table itself. I and II agree with each other, and so do III, IV, V and VI, but I and II disagree with III. To bring them all into agreement one would have to change I and II (which nearly always fit each other) quite arbitrarily, not by simply exchanging similar Arabic letters.
+
+c) The fundamental quantities III and IV depend on the star's position in longitude and latitude. I had therefore thought that they could all be computed from the positions of al-Battānī's Catalogue brought forward to one of the epochs 1191, 1211, 1251, etc., of Dhū l-Qarnayn. I spent much labour in vain:
+- Only for about half of the stars does the quantity IV come out, exactly or quite nearly, from the positions of the Catalogue reduced to the year 1211 of Dhū l-Qarnayn. For the other stars there is often a notable discrepancy, and I do not know its cause.
+- The quantity III always disagrees with the value derived from the Catalogue reduced to any one epoch.
+- I and II also always differ from the Catalogue, whether they fit the quantity III or not.
+
+So this table rests on at least two sets of elements of different origin.
+
+d) Perhaps in the year 1211 al-Battānī observed the declinations of these stars with instruments, and computed columns I, II and III of the table from the values so obtained. He did not have the right ascensions,[^bs15] which are needed to compute IV, so he may have chosen to derive column IV from the positions of the Catalogue reduced to the year 1211. If so, part of what is set out above would be explained, and so would the choice of the epoch 1211 rather than 1191.[^bs16] But I do not know why he did this for only half of the stars, or where he took the numbers for the other half from. Nor do I understand the cause of the occasional discrepancies between III and I, II (mentioned under b).
+
+Nor can we wholly rule out that later, unskilled hand whose traces we find elsewhere. It may have tried to correct or supply numbers that were corrupt or missing in the archetype of this table, with the help of the elements in other books. It is certain that the whole table was made with no small carelessness:
+- There are certainly errors of computation, as noted at nos. 30, 34, 36, 40, 43, 47, 59, 67, 68 and 70.
+- All the numbers of star no. 73 fit one another excellently, yet the star exists neither in the Catalogue nor in the sky.
+- Some stars have a false name: nos. 16, 43, 44 and 70.
+- Of the eight stars of the Bears, two (nos. 17, 18) have a declination greater than 90°, which nevertheless fits the meridian altitude.[^bs17]
+- In these eight stars nearly all the culminating degrees are full of gross errors. They cannot be corrected, because columns III, V and VI are necessarily missing for them, so there is nothing to compare with.
+
+Add to this what was said on p. 290 about the inept order and choice of the stars. — SCHIAPARELLI.]
+
+The *Spanish version* of this table (cf. pp. 289 and 290, n. 7) is of no use for restoring the genuine text. It has almost all the errors with which the Escorial codex is full, and adds others that arose from misreading the Arabic script. I shall list a few readings worth noting:
+- **no. 7.** — *P* 63° 50′, as adopted; *B* 307° 45′. Its minutes (45′ ‹مه› for 15′ ‹يه›; Nallino prints the 15′ first in its joined form, then = ‹يه›) confirm the emendation.
+- **no. 10.** — *B* 89° 45′, as adopted.
+- **no. 16.** — Name as in the codex: *el pie de cantoryz* (*sic*) [the foot of the Centaur].
+- **no. 17.** — Minutes of *h* 57′ ‹نز› in place of the codex's 17′ ‹يز› (both numbers uncertain).
+- **no. 18.** — Minutes of *A* 14′ for the codex's 24′ (both uncertain).
+- **no. 21.** — *A* 168° 15′ ‹قصح يه› for 178° 35′ ‹قعح له› (uncertain).
+- **no. 22.** — Degrees of *A* 178° for the codex's 168° (uncertain).
+- **no. 24.** — Minutes of *A* 20′.
+- **no. 25.** — *P* 116° 38′, which confirms Schiaparelli's conjecture excellently.
+- **no. 32.** — False name: *el buytre cayente* ("the falling vulture", that is α Lyrae).
+- **no. 33.** — False name: *la que es en la cabeça de cantoriz* (*sic*), "the one that is in the head of the Centaur".
+- **no. 36.** — Minutes of *A* 18′, as adopted.
+- **no. 37.** — False name: *el oio de la sierpe*, "the eye of the serpent". The translator read ‹عين› "eye" for ‹عنق› "neck", a confusion easier in Maghribi script than in Eastern Arabic (*naskhī*).
+- **nos. 38 and 39.** — On the names see p. 290, n. 7. — In no. 38, minutes of *P* 57′, as adopted.
+- **no. 40.** — Degrees of *B* correctly 39°. (In the note on p. 182, no. 40, for 59′ and 39′ read 59° and 39°.)
+- **no. 43.** — Name as in the codex: *la cabeça del podiente*. [Tr.: the codex's "head of al-Jawzāʾ"; the Spanish word is left untranslated.]
+- **no. 44.** — Name as in the codex: *Alhadip* [Tr.: al-khaḍīb, "the dyed (hand)"].
+- **no. 46.** — Minutes of *h* correctly 17′.
+- **no. 49.** — Degrees of *P* correctly 58°.
+- **no. 50.** — Minutes of *h* 14′, as adopted.
+- **no. 52.** — False name: *la que es en la boca del ballestrero*, "the one that is in the mouth of the Archer".
+- **no. 53.** — Name shortened: *la una de las dos tenebrosas* [one of the two dim ones]. — Minutes of *A* correctly 14′.
+- **no. 54.** — Degrees of *B* correctly 84°.
+- **no. 56.** — Minutes of *P* correctly 11′.
+- **no. 58.** — Minutes of *C* correctly 33′.
+- **no. 64.** — Name as in the codex: *la que es en son su pecho de la naue* [the one that is in its breast of the ship].
+- **no. 65.** — Degrees of *A* correctly 122°.
+- **no. 69.** — Degrees of δ 56°.
+- **no. 71.** — Minutes of *B* correctly 30′; the degrees of *C* cannot be read.
+
+[^bs1]: At that place Plato [of Tivoli], or his editor, wrongly repeats the number 1191, which had been mentioned several times before.
+[^bs2]: That is, for the latitude 36° 0′ of the city of al-Raqqa, as can be seen at once from the table in vol. II, p. 59, and the headings in vol. II, pp. 68 and 71.
+[^bs3]: Nos. 1–15 and 70. No. 9, however, is wrongly called of the first magnitude; it is of the fifth, as I already noted in the other catalogue (p. 163, no. 13).
+[^bs4]: Nos. 16–26, 28, 29, 31, 32, 34–36, 38, 39, 42, 45–47, 55–69, 71.
+[^bs5]: Nos. 27, 33, 37, 43, 44, 48, 50, 51.
+[^bs6]: Nos. 40, 72, 74, 75.
+[^bs7]: Nos. 30, 41, 49, 54.
+[^bs8]: Nos. 52, 53.
+[^bs9]: For these the Spanish version has «la que es en la cabeza de Geminis el delantrero» [the one that is in the head of Gemini, the leading one] (no. 38) and «la que es en la otra cabeça» [the one that is in the other head] (no. 39). In this catalogue the Spanish translator seems to have replaced names of the Arabic text that were obscure to him with others he knew better. So he calls no. 13 *Alabor* (*al-ʿabūr*) and no. 14 *Lagumeyza* (*al-ghumayṣāʾ*). Elsewhere he follows false readings, as I shall say below.
+[^bs10]: «Haec est pes gemini» ["this is the foot of the Twin"] is a *gloss* by the Spanish translator; it is not in the Arabic text or in Plato's version.
+[^bs11]: He read ‹الاخر› "other" for ‹المتاخر› "following, later".
+[^bs12]: A *gloss*, as above.
+[^bs13]: If the declination is *southern*, take ω = α + *m*.
+[^bs14]: That is, to the numbers that could be judged spoiled by an easy corruption of similar letters.
+[^bs15]: Our clocks did not exist at that time, so the right ascensions could not be obtained by direct observation.
+[^bs16]: He may also have preferred a later epoch for this reason: the quantities in this table change unequally as time goes on, so after a few years they are of no use for astronomical computation.
+[^bs17]: But perhaps these are copyists' errors.
