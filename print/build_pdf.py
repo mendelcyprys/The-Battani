@@ -5,10 +5,11 @@ English translation + commentary in two narrow columns at a small size;
 selected Arabic passages inset in a larger Naskh face (Amiri); the diagrams
 from Nallino's Arabic edition (Pars III) placed beside the relevant text.
 
-Usage:  python3 print/build_pdf.py        (needs: pip install markdown; node + playwright)
-Output: print/al-battani-print.pdf
+Usage:  python3 print/build_pdf.py [--no-arabic]   (needs: pip install markdown; node + playwright)
+Output: print/al-battani-print.pdf, or with --no-arabic print/al-battani-print-en.pdf
+        (English translation, commentary and diagrams only)
 """
-import re, os, glob, html, subprocess, json, datetime
+import re, os, glob, html, subprocess, json, datetime, sys
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -159,7 +160,7 @@ def find_after(paras, anchor):
     return None
 
 
-def build_chapter(path):
+def build_chapter(path, arabic=True):
     md = open(path, encoding='utf-8').read()
     m = re.search(r'(ch|app)(\w+)\.md$', path)
     n = int(m.group(2)) if m.group(1) == 'ch' else m.group(2)
@@ -202,7 +203,7 @@ def build_chapter(path):
             en_paras[i] = ''
 
     # extra Arabic insets
-    for start, end, anchor in EXTRA.get(n, []):
+    for start, end, anchor in (EXTRA.get(n, []) if arabic else []):
         k = ar_joined.find(start.replace('❊ ', ''))
         if k < 0:
             k = ar_joined.find(start)
@@ -233,7 +234,7 @@ def build_chapter(path):
         out.append(f'<div class="src">Arabic: {html.escape(src_txt)}</div>')
 
     # opening inset: title + first paragraph
-    if ar_paras and n not in NO_OPENING:
+    if arabic and ar_paras and n not in NO_OPENING:
         first = [p for p in ar_paras[:2]]
         h = ''
         if first and first[0].startswith('**'):
@@ -310,17 +311,25 @@ figcaption { font-size: 6.8pt; font-style: italic; color: #333; margin-top: 1pt;
 def main():
     files = sorted(glob.glob(os.path.join(TEXT, 'ch*.md'))) + sorted(glob.glob(os.path.join(TEXT, 'app*.md')))
     today = datetime.date.today().isoformat()
-    front = f"""<div class="front">
+    arabic = '--no-arabic' not in sys.argv
+    stem = 'al-battani-print' if arabic else 'al-battani-print-en'
+    if arabic:
+        front = f"""<div class="front">
 <h1>Al-Battānī, <i>Kitāb al-Zīj</i> (the <i>Ṣābiʾ Zīj</i>) — English translation with selected Arabic</h1>
 <div class="arT" dir="rtl" lang="ar">كتاب الزيج الصابئ للبتّاني</div>
 <p>Working draft, {today}. English from the Arabic of Nallino's edition (Milan 1899–1907), with commentary. All 57 chapters and the eight appendix chapters A–H. Arabic insets: the title and opening of each chapter, and selected key passages, typeset from Nallino Pars III; the full Arabic of every chapter is in the repository text files. Diagrams are reproduced from Nallino Pars III. Conventions: overlined letters in the Arabic are abjad numerals; [ ] marks editorial supplements; [?] doubtful readings.</p>
 </div>"""
+    else:
+        front = f"""<div class="front">
+<h1>Al-Battānī, <i>Kitāb al-Zīj</i> (the <i>Ṣābiʾ Zīj</i>) — English translation</h1>
+<p>Working draft, {today}. English from the Arabic of Nallino's edition (Milan 1899–1907), with commentary. All 57 chapters and the eight appendix chapters A–H. This edition leaves out the Arabic; a companion PDF sets the opening of each chapter and selected passages in Arabic, and the full Arabic of every chapter is in the repository text files. Diagrams are reproduced from Nallino Pars III. Conventions: [ ] marks editorial supplements; [?] doubtful readings.</p>
+</div>"""
     body = [front]
     for f in files:
-        body.append(build_chapter(f))
+        body.append(build_chapter(f, arabic))
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Al-Battani print</title>
 <style>{CSS}</style></head><body>{''.join(body)}</body></html>"""
-    hp = os.path.join(OUT_DIR, 'al-battani-print.html')
+    hp = os.path.join(OUT_DIR, stem + '.html')
     open(hp, 'w', encoding='utf-8').write(doc)
     js = f"""
 const {{ chromium }} = require('playwright');
@@ -329,7 +338,7 @@ const {{ chromium }} = require('playwright');
   const p = await b.newPage();
   await p.goto('file://{hp}', {{ waitUntil: 'networkidle' }});
   await p.evaluate(() => document.fonts.ready);
-  await p.pdf({{ path: '{os.path.join(OUT_DIR, 'al-battani-print.pdf')}', format: 'A4', printBackground: true,
+  await p.pdf({{ path: '{os.path.join(OUT_DIR, stem + '.pdf')}', format: 'A4', printBackground: true,
     preferCSSPageSize: true, displayHeaderFooter: true,
     headerTemplate: '<span></span>',
     footerTemplate: '<div style="font-size:6.5pt;width:100%;text-align:center;color:#555;">al-Battānī, <i>Zīj</i> — draft — <span class="pageNumber"></span>/<span class="totalPages"></span></div>',
@@ -341,7 +350,7 @@ const {{ chromium }} = require('playwright');
     open(jp, 'w').write(js)
     subprocess.run(['node', jp], check=True)
     os.remove(jp)
-    print('wrote', os.path.join(OUT_DIR, 'al-battani-print.pdf'))
+    print('wrote', os.path.join(OUT_DIR, stem + '.pdf'))
 
 
 if __name__ == '__main__':
