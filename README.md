@@ -92,7 +92,7 @@ These are the eight unnumbered chapters that follow ch. 57 in the Escorial manus
 
 [`text/tables.md`](text/tables.md) is a guide to every table of the *Zīj*, in the order of Nallino's Pars II. For each table it gives what the table contains, what it is entered with, and where the chapters explain or use it.
 
-The tables that Nallino prints in Arabic (Pars III pp. 228–279) are those that carry text. Each is transcribed and translated in full:
+The tables and figures that Nallino prints in Arabic (Pars III pp. 228–279) are those that carry text. Each is transcribed and translated:
 
 | File | Contents | Status |
 |---|---|---|
@@ -100,6 +100,7 @@ The tables that Nallino prints in Arabic (Pars III pp. 228–279) are those that
 | [Geography](text/tables-geography.md) | Longitudes and latitudes of 273 places, by region, with the appendix on al-Andalus and the Maghrib | draft, complete |
 | [Star catalogue](text/tables-star-catalogue.md) | 489 stars for 1191 Dhū l-Qarnayn (AD 880), with the leaf lost from the codex supplied from the Spanish version | draft, complete |
 | [Bright stars](text/tables-bright-stars.md) | 75 bright stars for 1211 Dhū l-Qarnayn (AD 900): declination, meridian altitude, half day-arc, and co-culminating, co-rising and co-setting degrees for al-Raqqa | draft, complete |
+| [Figures](text/tables-figures.md) | The figure of the seven climes (azimuths of the risings and settings of the signs), and the astrological rose of terms, triplicities, faces, houses and exaltations (not al-Battānī's) | draft, complete |
 
 The purely numerical tables (mean motions, equations, parallax and so on) are described in the guide but not reproduced.
 

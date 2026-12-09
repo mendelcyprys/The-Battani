@@ -68,7 +68,7 @@ The Arabic tables of Pars III are translated in separate files, listed at the en
 | 88 | **Unequal hourly motions of the Sun and Moon at syzygy**, with a small table of eclipse limits | Not in Ptolemy. Nallino corrects the solar eclipse limits to 159;44–190;56, 0;0–20;16, 349;4–360. | Ch. 42 |
 | 89 | **The "correction" (*taqwīm*) table; eclipse digits; inclinations** | Ptolemy's *Almagest* VI.8, with all the columns of Theon's *Handy Tables*: the "portions of the Moon's distances" (interpolation between apogee and perigee), the corrections to the parallaxes for epicycle and eccentric, the digits eclipsed, and the inclinations of the eclipsed part to the ecliptic. | Ch. 39, 41, 43, 44 |
 | 90–91 | **Lunar and solar eclipses at greatest and least distance** | Entered with the Moon's true latitude: digits of the diameter eclipsed, the arcs of immersion (*maqādīr al-suqūṭ*) and, for the Moon, half the duration of totality. | Ch. 43, 44 |
-| 92 | **Figure of the seven climes: azimuths of the risings and settings of the signs** | A circular figure, with the wind names in the corners. Pars III p. 243 prints it in Arabic. | Ch. 43 |
+| 92 | **Figure of the seven climes: azimuths of the risings and settings of the signs** | A circular figure, with the wind names in the corners. Pars III p. 243 prints it in Arabic; translated in [`tables-figures.md`](tables-figures.md). | Ch. 43 |
 | 93–94 | **Parallax in altitude of the Sun and Moon** | From *Almagest* V.18, in nine columns. The Moon's parallax is given at four distances; al-Battānī improves Ptolemy's figures for the third and fourth. The solar figures are to be increased by 1/18. | Ch. 39 |
 | 95–101 | **Lunar parallax in longitude and latitude, climes I–VII** | From Theon's *Handy Tables*, with the climes' latitudes recomputed for obliquity 23;35. | Ch. 39, 40, 44 |
 
@@ -102,7 +102,7 @@ Nallino prints these on Pars II pp. 299–307 and gives his reasons on p. 308. A
 
 | Pars II | Pars III | Table |
 |---|---|---|
-| 299 | 244 | **Astrological rose**: the lords of the terms, triplicities, faces, houses and exaltations of the twelve signs. Its title says "it is not from the archetype." |
+| 299 | 244 | **Astrological rose**: the lords of the terms, triplicities, faces, houses and exaltations of the twelve signs. Its caption says "it is not from the archetype." Translated in [`tables-figures.md`](tables-figures.md). |
 | 300 | — | Weekday marks of the Arab years and months (Maslama), in a 210-year cycle |
 | 301 | — | Marks of the Arabs and of the Persians (Yazdagird era) (Maslama) |
 | 302 | — | Marks of the Syrians. The title wrongly places the leap day at the end of December, a blunder that spread to later Spanish and Maghribi writers. |
@@ -120,5 +120,6 @@ The tables that carry text, printed in Arabic in Pars III, are transcribed and t
 - [`tables-bright-stars.md`](tables-bright-stars.md): the bright fixed stars for 1211 Dhū l-Qarnayn (Pars III pp. 275–279).
 - [`tables-geography.md`](tables-geography.md): the 94 regions and the cities (Pars III pp. 234–242).
 - [`tables-star-catalogue.md`](tables-star-catalogue.md): the catalogue of the fixed stars for 1191 Dhū l-Qarnayn (Pars III pp. 245–274).
+- [`tables-figures.md`](tables-figures.md): the figure of the seven climes with the azimuths of the risings of the signs, and the spurious astrological rose (Pars III pp. 243–244).
 
 The purely numerical tables (§§ 2, 4–7, 9) have no text to translate beyond their headings, which are given above. For their numbers, Nallino's corrected edition in Pars II is the text to use.
