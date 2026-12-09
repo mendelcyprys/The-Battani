@@ -26,17 +26,17 @@ EXTRA = {
     3: [("فامّا نحن فانّا أخذنا", "الّا ما خصّصناه منها بأسمه", "We, then, have taken the half-chord")],
     27: [("ثمّ رصدنا نحن بمدينة الرقّة", "بالتقريب.", "Then we observed at al-Raqqa")],
     28: [("فبيّنٌ أنّ نقطة البُعد الأبعد من الفلك الخارج المركز", "وذلك ما اردنا أن نُبيّن.", "at 82°17′ from the beginning of Aries")],
-    30: [("وأمّا أبعاد الشمس", "قليل غير محسوس.", "**5. Al-Battānī's eclipse observations"),
-         ("وقد كان بان لنا بالقياس أنّ قطر القمر في مجازه الأبعد", "بدقيقتين وثُلث", "In solar eclipses, as we said, Ptolemy")],
-    41: [("ولمّا كانت المعرفة برؤية الهلال الموجود بالرصد", "من ازمان معدّل النهار بالتقريب.", "**2. The visibility arc.**"),
-         ("فإن كان الذي حفظتَ ممّا بين الشمس والقمر", "فإنّه لا يُرى في ذلك البلد.", "If the \"degrees of setting\" between the Sun and Moon"),
-         ("وقد يُعين على رؤية الهلال", "وحينئذ يُؤيَس منه.", "**4. Atmosphere and observers.**")],
-    45: [("وكانت أبعاد الكواكب", "عطارد ‹را كح›.", "The apogees of the planets in the year 1191")],
-    47: [("واعلَمْ ❊ أنّ جميع عرض زحل", "ايضًا.", "Ptolemy found the greatest latitudes")],
-    48: [("فاعرِفْ قوس الرؤية من معدّل النهار", "ولعطارد ‹يا ل›", "by computation, take the equatorial **arc of visibility**")],
-    51: [("ورصدنا نحن هذه الكواكب", "درجة واحدة", "We observed these fixed stars, and others too")],
+    30: [("وأمّا أبعاد الشمس", "قليل غير محسوس.", "### 5. Al-Battānī's eclipse observations"),
+         ("وقد كان بان لنا بالقياس أنّ قطر القمر في مجازه الأبعد", "بدقيقتين وثُلث", "But we had found by reasoning that the Moon's diameter")],
+    41: [("ولمّا كانت المعرفة برؤية الهلال الموجود بالرصد", "من ازمان معدّل النهار بالتقريب.", "### 3. The visibility arc"),
+         ("فإن كان الذي حفظتَ ممّا بين الشمس والقمر", "فإنّه لا يُرى في ذلك البلد.", "8. If what you kept of the distance between the Sun and the Moon"),
+         ("وقد يُعين على رؤية الهلال", "وحينئذ يُؤيَس منه.", "### 6. The air and the observer")],
+    45: [("وكانت أبعاد الكواكب", "عطارد ‹را كح›.", "### 6. The apogees of the planets")],
+    47: [("واعلَمْ ❊ أنّ جميع عَرْض زُحَل", "ايضًا.", "as Ptolemy found them")],
+    48: [("فإذا اردتَ ان تعلَم ❊ اوّل طُلوع", "فإنّه لم يختَفِ", "2. Find the times of the ascensions of the degree")],
+    51: [("ورصَدْنا نحن هذه الكواكب", "دَرَجة واحدة", "We ourselves observed these stars that we have named")],
 }
-NO_OPENING = {47}
+NO_OPENING = set()
 
 # Figures: (file, English anchor after whose paragraph it goes, caption)
 FIGS = {
@@ -47,18 +47,18 @@ FIGS = {
     28: [("ch28_fig1.png", "[First demonstration — the eccentric model.]", "The Sun's eccentric (p. 67)."),
          ("ch28_fig2.png", "so arc NB of the ecliptic is 31;1,24", "The epicycle model (p. 70)."),
          ("ch28_fig3.png", "This suffices for this anomaly", "The eccentric model (p. 72).")],
-    30: [("ch30_fig1.png", "[Figure: concentric ABCD about the Earth E", "The four spheres of the Moon (p. 77)."),
-         ("ch30_fig2.png", "prosneusis HG = 12;1°", "Computing the prosneusis HG (p. 81)."),
-         ("ch30_fig3.png", "**6. Distances and sizes.**", "Sun, Moon, Earth and the shadow cone (p. 89)."),
-         ("ch30_fig4.png", "[Figure: ten lunar discs", "The phases of the Moon (p. 94).")],
-    31: [("ch31_fig.png", "[Figure: concentric ABCD about E; inclined circle", "The spheres of a planet (p. 96).")],
-    41: [("ch41_fig1.png", "**7. The shape of the crescent.**", "Drawing the crescent (p. 136)."),
-         ("ch41_fig2.png", "**8. Where to look.**", "Sighting the crescent from a levelled pillar (p. 137).")],
-    43: [("ch43_fig.png", "**8. The eclipse diagram.**", "Diagram of a lunar eclipse (p. 154).")],
-    44: [("ch44_fig.png", "**9. The diagram.**", "Diagram of a solar eclipse (p. 171).")],
-    56: [("ch56_fig.png", "[A figure of the dial follows", "The horizontal sundial (p. 207).")],
-    57: [("ch57_quadrant.png", "**The mural quadrant.**", "The mural quadrant (p. 215)."),
-         ("ch57_triquetrum.png", "**The triquetrum", "The triquetrum (p. 216).")],
+    30: [("ch30_fig1.png", "**First figure (p. 77).**", "The four spheres of the Moon (p. 77)."),
+         ("ch30_fig2.png", "**The third column: the difference of the apogees", "Computing the prosneusis HG (p. 81)."),
+         ("ch30_fig3.png", "**The figure (p. 89).**", "Sun, Moon, Earth and the shadow cone (p. 89)."),
+         ("ch30_fig4.png", "[Figure (p. 94): the Sun", "The phases of the Moon (p. 94).")],
+    31: [("ch31_fig.png", "*[Figure.]*", "The spheres of a planet (p. 96).")],
+    41: [("ch41_fig1.png", "*[Figure, p. 136:", "Drawing the crescent (p. 136)."),
+         ("ch41_fig2.png", "*[Figure, p. 137:", "Sighting the crescent from a levelled pillar (p. 137).")],
+    43: [("ch43_fig.png", "*[Figure, p. 154:", "Diagram of a lunar eclipse (p. 154).")],
+    44: [("ch44_fig.png", "*[Figure, p. 171:", "Diagram of a solar eclipse (p. 171).")],
+    56: [("ch56_fig.png", "*[Figure. The dial as redrawn", "The horizontal sundial (p. 207).")],
+    57: [("ch57_quadrant.png", "*[Figure: a square ABGD", "The mural quadrant (p. 215)."),
+         ("ch57_triquetrum.png", "*[Figure: a vertical line from Z", "The triquetrum (p. 216).")],
 }
 
 LATIN_IN_BRACKETS = re.compile(r'\s*\[[^\]؀-ۿ]*[A-Za-z][^\]]*\]')
@@ -66,8 +66,8 @@ LATIN_IN_BRACKETS = re.compile(r'\s*\[[^\]؀-ۿ]*[A-Za-z][^\]]*\]')
 
 def arabic_html(txt):
     """Arabic plain text -> HTML: ❊…❊ bold, ‹…› overlined numerals."""
+    txt = re.sub(r'\s*\*\[[^\]]*\]\*', '', txt)        # *[p. 77]*, *[Figure…]* notes
     txt = LATIN_IN_BRACKETS.sub('', txt)
-    txt = re.sub(r'\*\[[^\]]*\]\*', '', txt)           # *[Figure…]* notes
     txt = html.escape(txt)
     txt = re.sub(r'❊\s*(.+?)\s*❊', r'<b>\1</b>', txt)
     txt = txt.replace('❊', '')
@@ -91,6 +91,8 @@ def arabic_paragraphs(sec):
     paras = [p.strip() for p in re.split(r'\n\s*\n', sec) if p.strip()]
     keep = []
     for p in paras:
+        # a leading page marker, *[p. 174]*, belongs to the text that follows it
+        p = re.sub(r'^\*\[p\.[^\]]*\]\*\s*', '', p)
         if p.startswith('*Nallino') or p.startswith('---') or p.startswith('*[') or p.startswith('[…') or p.startswith('*Pp.'):
             continue
         if not re.search(r'[؀-ۿ]', p):
@@ -116,8 +118,16 @@ LIST = re.compile(r'^(\s*)([-*]|\d+\.)\s')
 
 def md2html(s):
     # markdown needs a blank line before a list that follows a paragraph line
+    # Python-Markdown nests a list only at four spaces; the text files indent
+    # sub-items by two or three, so map each indentation level to 4n spaces.
+    lines = s.split('\n')
+    indents = sorted({len(m.group(1)) for m in map(LIST.match, lines) if m})
+    if any(0 < i < 4 or i % 4 for i in indents):
+        lvl = {i: k for k, i in enumerate(indents)}
+        lines = [' ' * (4 * lvl[len(m.group(1))]) + l.lstrip() if (m := LIST.match(l)) else l
+                 for l in lines]
     out, prev = [], ''
-    for line in s.split('\n'):
+    for line in lines:
         if LIST.match(line) and prev.strip() and not LIST.match(prev) and not prev.startswith('|'):
             out.append('')
         out.append(line)
@@ -151,7 +161,8 @@ def find_after(paras, anchor):
 
 def build_chapter(path):
     md = open(path, encoding='utf-8').read()
-    n = int(re.search(r'ch(\d+)', path).group(1))
+    m = re.search(r'(ch|app)(\w+)\.md$', path)
+    n = int(m.group(2)) if m.group(1) == 'ch' else m.group(2)
     sec = split_sections(md)
     m = re.search(r'^# (.+)$', sec['head'], re.M)
     title = m.group(1).replace('Chapter ', '').strip()
@@ -203,6 +214,8 @@ def build_chapter(path):
             k = ar_joined.rfind('❊', 0, k)
         if end:
             e = ar_joined.find(end, k)
+            if e < 0:
+                print(f'  ! ch{n}: Arabic end not found: {end}')
             e = e + len(end) if e >= 0 else ar_joined.find('\n', k)
         else:
             e = ar_joined.find('\n', k)
@@ -295,12 +308,12 @@ figcaption { font-size: 6.8pt; font-style: italic; color: #333; margin-top: 1pt;
 
 
 def main():
-    files = sorted(glob.glob(os.path.join(TEXT, 'ch*.md')))
+    files = sorted(glob.glob(os.path.join(TEXT, 'ch*.md'))) + sorted(glob.glob(os.path.join(TEXT, 'app*.md')))
     today = datetime.date.today().isoformat()
     front = f"""<div class="front">
 <h1>Al-Battānī, <i>Kitāb al-Zīj</i> (the <i>Ṣābiʾ Zīj</i>) — English translation with selected Arabic</h1>
 <div class="arT" dir="rtl" lang="ar">كتاب الزيج الصابئ للبتّاني</div>
-<p>Working draft, {today}. English from the Arabic of Nallino's edition (Milan 1899–1907), with commentary. Arabic insets: the title and opening of each chapter whose Arabic has been transcribed, and selected key passages, typeset from Nallino Pars III. Diagrams are reproduced from Nallino Pars III. Conventions: overlined letters in the Arabic are abjad numerals; [ ] marks editorial supplements; [?] doubtful readings. Chapters 32–40, 42–44, 49–50 and 52–57 have no Arabic inset yet.</p>
+<p>Working draft, {today}. English from the Arabic of Nallino's edition (Milan 1899–1907), with commentary. All 57 chapters and the eight appendix chapters A–H. Arabic insets: the title and opening of each chapter, and selected key passages, typeset from Nallino Pars III; the full Arabic of every chapter is in the repository text files. Diagrams are reproduced from Nallino Pars III. Conventions: overlined letters in the Arabic are abjad numerals; [ ] marks editorial supplements; [?] doubtful readings.</p>
 </div>"""
     body = [front]
     for f in files:
