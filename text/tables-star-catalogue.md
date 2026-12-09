@@ -1,12 +1,12 @@
 # Tables — The catalogue of the fixed stars for 1191 Dhū l-Qarnayn
 
-*Codex Escorial ff. 226v–237r. Nallino Pars III pp. 245–274 (Arabic); Pars II pp. 144–177 (Latin, with Nallino's emendations, identifications and notes), pp. 269–277 (his general remarks, and the stars of the lost leaf from the Spanish version) and pp. 278–283 (his supplement: the readings of Heiberg's Almagest and of the Spanish version).*
+*Codex Escorial ff. 226v–237r. Nallino Pars III pp. 245–274 (Arabic); Pars II pp. 144–177 (Latin, with Nallino's emendations, identifications and notes), pp. 269–277 (his general remarks, and the stars of the lost leaf from the Spanish version), pp. 278–283 (his supplement: the readings of Heiberg's Almagest and of the Spanish version) and pp. 283–289 (his excursus on the red colour of some stars).*
 
 Status: first draft, complete.
 - All 489 rows of the codex are transcribed from Nallino's Arabic and checked against the scan, together with the headings and Nallino's footnotes.
 - Every description is translated from the Arabic. Every number is converted and compared with Nallino's corrected value in Pars II. Each difference is either explained in one of his notes or listed in the apparatus (*Readings of this edition*).
 - The stars of the leaf that is lost from the codex (Argo, Hydra and the first three stars of Crater) are given from the Spanish version, after Nallino's Latin.
-- Nallino's notes on the stars, his general remarks and his supplement are translated in full.
+- Nallino's notes on the stars, his general remarks, his supplement and his excursus on the colours of the stars are translated in full. The corrections that he makes to his own notes in the supplement are also entered, in brackets, in the notes.
 
 Al-Battānī describes this catalogue in ch. 51 ([`ch51.md`](ch51.md)). He observed the fixed stars in 1191 of Dhū l-Qarnayn and found that they had moved 11;50° since Ptolemy, one degree in 66 years. For the catalogue he added 11;10° to the longitudes "entered in Ptolemy's book" and kept Ptolemy's latitudes (Commentary below). He lists 533 of Ptolemy's 1025 stars (Commentary). Nallino restores the magnitudes of the bright-star tables for 1211 ([`tables-bright-stars.md`](tables-bright-stars.md)) from this catalogue.
 
@@ -1853,6 +1853,7 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **Piscis Austrinus 15.** Pars II's note says the codex has ‹د› 4 for the magnitude, but Pars III prints ‹ج صغير› 3 small, as Pars II's table has.
 - **Name shifts.** In Lepus the codex passes over the name of no. 3, so that each name from no. 4 of Lepus to no. 5 of Canis Major stands one row too high, beside the numbers of the star before it; in the row of Canis Major no. 5 the scribe inserted a false name to close the gap (Nallino's notes on Lepus 3 and Canis Major 1). In Piscis Austrinus the name of no. 1 stands beside the numbers of no. 2 (note on no. 1). The Arabic tables keep the rows as the codex has them, keyed by their numbers. The English tables give each star the name that belongs to it, as Nallino restores them; ‡ marks these rows. The names the codex leaves out (Lepus 3, Piscis Austrinus 2, Ara 5) are Nallino's, in square brackets.
 - **Aquarius 19bis.** Between nos. 20 and 21 the codex repeats no. 19 with a slightly different description, the same numbers and a different direction and magnitude (Nallino's note on no. 21). Pars II leaves it out; it is given here as 19bis.
+- **Year of the Hijra in the heading of the zodiacal section.** The heading equates 1191 of Dhū l-Qarnayn with ‹رعا›, 271 of the Hijra. The year 1191 ran from 1 October 879 to 30 September 880, that is, from AH 266 into AH 267 (AH 267 began on 11 Āb 1191 = 11 August 880: Nallino, Pars I p. viii n. 5, and Pars II p. 289), and the epoch, 1 Ādhār 1191 = 1 March 880, fell in AH 266. Nallino's footnote here explains only the Maghribi numeral for 1191, and his Latin heading gives no year of the Hijra. The 271 is translated as the codex has it.
 
 ---
 
@@ -1865,7 +1866,7 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **Heading.** Nallino's footnote: "See the general remarks after the end of all the tables" (Pars II pp. 269–73).
 - **1.** The codex has "on the end of the knee" (‹ركبة› for ‹ذنب›).
 - **2.** Longitude: codex 101;20 for 87;10 (as Ptolemy and S.) or 81;40 (as a certain codex of Ptolemy).
-- **3.** The codex has "on the second" ‹الثاني› for "on the following" ‹التالي›; Ptolemy ἐν τῇ ἑπομένῃ πλευρᾷ, as S. — Longitude: codex 153 for 118; the minutes agree with L. and S. (but H. and B. have 30′). — Minutes of latitude: codex 10' for 50'.
+- **3.** The codex has "on the second" ‹الثاني› for "on the following" ‹التالي›; Ptolemy ἐν τῇ ἑπομένῃ πλευρᾷ, as S. — Longitude: codex 153 for 118; the minutes agree with L. and S. (but H. and B. have 30′). [Corrected in the supplement: B., H. and Hg. have 40′, not 30′ as printed here.] — Minutes of latitude: codex 10' for 50'.
 - **4.** The codex has "on the second", as in no. 3. — Longitude: codex 157 for 127.
 
 ### Ursa Major
@@ -2069,7 +2070,7 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **14.** Latitude: codex 50' for 30'.
 - **15.** Latitude of the codex as B., L. and S., for it is the same star as Auriga no. 5; H. 6. — The magnitude of the codex, "3 nebulous", is wrong.
 - **16.** Latitude: codex 5 for 4. — Magnitude: codex 3, nebulous.
-- **17.** Longitude as B.; H., L. and S. 40′. — Magnitude: codex 4, nebulous.
+- **17.** Longitude as B.; H., L. and S. 40′. — Magnitude: codex 4, nebulous. [In the supplement Nallino adds that the magnitude is to be corrected to 5, after B., H., Hg. and S.; Vh. 3.]
 - **18.** Latitude as S. and some Greek codices; L. 5;20; B. and H. 3;40. — Magnitude: codex 3, nebulous.
 - **19.** Magnitude: codex 4, nebulous.
 
@@ -2082,7 +2083,7 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **6.** Longitude: codex 105 for 85; wrongly H. 82.
 - **7.** Longitude: codex 109 for 89; the minutes are uncertain, for B. and H. have 25′, S. 10′, L. 20′.
 - **8.** Longitude of the codex as three Greek codices; B., H., L. and S. 92;30. — Latitude as L. and S.; B. and H. 6;10.
-- **9.** Longitude as S.; but perhaps 50' should be restored to 30', which B., H. and L. give.
+- **9.** Longitude as S.; but perhaps 50' should be restored to 30', which B., H. and L. give. [In the supplement Nallino withdraws this: Vh. has 7′ ‹ز›, a misreading of 50′ ‹ن›, and Hg. 50′, "so nothing is to be changed".]
 - **10.** Longitude: codex 104 for 84. — Latitude: codex 10' for 30'. — Magnitude: L. 3; Pts. and S. 3, small; Arg. 4, large.
 
 ### Cancer
@@ -2163,8 +2164,8 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **10.** Longitude: codex 30' for 50'. — Magnitude: codex ‹ج› 3, perhaps al-Battānī's emendation; L., Pts., S. and Arg. 4, large.
 - **12.** The magnitude 3 seems to come from al-Battānī himself; Ṣūfī, p. 30: "He also found in the al-majisṭī that the star on the knee of the same front leg was among the small ones of the second magnitude, and nevertheless he marked it as of the third. It is the star that lies very close to the 6th star of the Crown, because they have the same longitude; the star of the knee is only 50′ more southern. They are both of the fourth magnitude. Perhaps the translators or the copyists marked the magnitude of these two stars with a ‹د› dāl, which a copyist took for a ‹ب› bāʾ, and so marked them as of the second magnitude." Yet it was not the copyists but Ptolemy himself who had erred and counted the star of the second magnitude; L. 2, small.
 - **13.** Longitude: codex 30' for 50'.
-- **15.** The longitude of the codex is uncertain; B. and H. 274;0; L. 277;50; S. 278;0.
-- **16.** ʿUrqūb ar-rāmī "the hock of the archer" is, among the other Arabs, β Sagittarii, that is, al-Battānī's no. 9. — The longitude of the codex is one which, according to B. and H., would belong to no. 15; the latitude and the magnitude also differ greatly from the Ptolemaic ones. One would have expected: longitude 278;30 (L. 279;50, S. 278;50), latitude 4;50, magnitude 5. But al-Battānī computed the elements of no. 48 of the table of the positions of the fixed stars for the year 1211 from the codex's wrong numbers.
+- **15.** The longitude of the codex is uncertain; B. and H. 274;0 [a misprint for 275;0, which B., H. and Hg. have: supplement]; L. 277;50; S. 278;0.
+- **16.** ʿUrqūb ar-rāmī "the hock of the archer" is, among the other Arabs, β Sagittarii, that is, al-Battānī's no. 9. — The longitude of the codex is one which, according to B. and H., would belong to no. 15; the latitude and the magnitude also differ greatly from the Ptolemaic ones. One would have expected: longitude 278;30 (L. 279;50, S. 278;50), latitude 4;50, magnitude 5. But al-Battānī computed the elements of no. 48 of the table of the positions of the fixed stars for the year 1211 from the codex's wrong numbers. [In the supplement Nallino corrects this note in the light of the Spanish version, which has the same longitude, 274;0. The second sentence is to read: "The longitude of the codex is one which, according to B., Hg. and H., would belong to no. 15, if 275° ‹رعه› were restored for 274° ‹رعد›"; and the last sentence ("But al-Battānī computed …"), the last two lines of the note in print, is to be deleted.]
 - **17.** Longitude: codex 20' for 0'.
 
 ### Capricornus
@@ -2324,10 +2325,10 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 - **17.** Longitude: codex 30' for 50'.
 - **18.** Longitude: codex 20' for 30'. — Baily, in his notes on Ulugh Beg's catalogue: "I cannot identify this star". Schjellerup: ε Centauri, which Baily, on the contrary, thinks corresponds to no. 25 of al-Battānī's catalogue.
 - **19.** Ṣūfī, pp. 244 and 249, says that there is no star in this part of the sky. Baily, in his notes on Ulugh Beg's catalogue: "There is no star of any considerable magnitude near the spot indicated by Ptolemy, and unobserved by him [i.e. Ulugh Beg], except 1088 in Lacaille's catalogue; but neither the longitude nor latitude will agree with Ptolemy's description or position".
-- **22.** [Printed in Pars II as the note to no. 20; it concerns this star.] The other Arabs call it rijl qinṭāwuros "the foot of the Centaur". — The longitude is as in L., but it arises from an error in the zodiacal sign: they read 9;30 of Libra for 9;30 of Scorpio (= 229;30), which B. and S. have. H. 4;10 of Scorpio (= 224;10). [So printed; 229;30 and 224;10 are 19;30 and 14;10 of Scorpio, and al-Battānī's 199;30 is 19;30 of Libra.] Ṣūfī, p. 32, mentions this error of al-Battānī and of many codices of the Almagest, and testifies that the authors of the Tested Tables (az-Zīj al-mumtaḥan) fell into the same error. — Wrongly H. latitude 42;20.
+- **22.** [Printed in Pars II as the note to no. 20; it concerns this star.] The other Arabs call it rijl qinṭāwuros "the foot of the Centaur". — The longitude is as in L., but it arises from an error in the zodiacal sign: they read 9;30 of Libra for 9;30 of Scorpio (= 229;30), which B. and S. have. H. 4;10 of Scorpio (= 224;10). [So printed; Nallino corrects it in the supplement: read 19;30 for 9;30 both times, and 14;10 for 4;10. 229;30 and 224;10 are 19;30 and 14;10 of Scorpio, and al-Battānī's 199;30 is 19;30 of Libra.] Ṣūfī, p. 32, mentions this error of al-Battānī and of many codices of the Almagest, and testifies that the authors of the Tested Tables (az-Zīj al-mumtaḥan) fell into the same error. — Wrongly H. latitude 42;20.
 - **23.** Longitude: codex 216;0 for 215;20.
 - **24.** Longitude: codex 207 for 206.
-- **25.** Pt. ὁ ἐκτὸς ὑπὸ τὸν δεξιὸν ὀπισθιόποδα "the one outside, under the right hind foot"; but the version that al-Battānī used had read ἕκτος, i.e. "sixth", in the Greek (compare on no. 1 of Corona Australis). H. makes the same error, translating "la sixième". — Magnitude: codex ‹و› 6 for ‹د› 4; B., H., Pts. and S. 4; L. 3. — Schjellerup wrongly θ Centauri, which is no. 6.
+- **25.** Pt. ὁ ἐκτὸς ὑπὸ τὸν δεξιὸν ὀπισθιόποδα [so printed; Nallino corrects it to ὀπισθόποδα in the supplement] "the one outside, under the right hind foot"; but the version that al-Battānī used had read ἕκτος, i.e. "sixth", in the Greek (compare on no. 1 of Corona Australis). H. makes the same error, translating "la sixième". — Magnitude: codex ‹و› 6 for ‹د› 4; B., H., Pts. and S. 4; L. 3. — Schjellerup wrongly θ Centauri, which is no. 6.
 - **26.** Magnitude as L. and Pts.; B. and H. 2; S. 3, small; today 3. The Ptolemaic position is affected by a large error. Schjellerup thinks the star is δ Crucis.
 
 ### Lupus
@@ -2359,7 +2360,7 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 
 - **Heading.** Pars II heading: "Piscis australis (al-ḥūt al-janūbī 'the southern fish')".
 - **1.** It is α Piscis austrini, which Pt. and al-Battānī have already described in the constellation of Aquarius, no. 18. So al-Battānī left out its numbers here, as L. also did. The scribe of the codex, not knowing the reason for the gap, gave the numbers of the second star to the first, and most foolishly left out the name of the second, so that no gap should be seen. [Pars II therefore prints no numbers for no. 1, and supplies the name of no. 2 in brackets: "the preceding one of the three in the southern curve of the head".]
-- **4.** Latitude: codex 10' for 30'. [Pars II prints this note under no. 3, but it fits no. 4: Pars III has 22;10 for no. 4 and agrees with Pars II's 22;15 for no. 3.]
+- **4.** Latitude: codex 10' for 30'. [Pars II prints this note under no. 3; Nallino corrects the number to 4 in the supplement. It fits no. 4: Pars III has 22;10 for no. 4 and agrees with Pars II's 22;15 for no. 3.]
 - **5.** Latitude: codex 10' for 15'. — Magnitude: L., Pts., S. and Arg. 4, without "large".
 - **6.** Latitude: codex 9 for ‹يط› = 19.
 - **7.** Wrongly H. longitude 313;20. — Magnitude: codex ‹د› 4 for ‹ه› 5 (S. 6, small).
@@ -2375,4 +2376,568 @@ Places where the Arabic printed in Pars III and the Latin of Pars II disagree wi
 [^sufi2]: But compare what I said in note e to chapter LI (Pars II p. 163, n. 1).
 [^achernar]: That is, α Eridani. So also Schjellerup (Pars II p. 170, n. 1).
 [^ara]: The Bayer letters for this constellation, as Baily attests in the table of errata (and p. 176, to Halley's catalogue of the southern stars), almost all "are probably erroneous and it is very difficult to apply them correctly". Schjellerup gives them thus: σ, α, γ, ζ, θ. The numbers in Lacaille's catalogue (Caelum australe stelliferum, Paris 1763) are, according to Baily: 1443, 1436, 1422, 1386, 1480 Lac. (Pars II p. 175, n. 1).
+
+---
+
+## Commentary: Nallino's general remarks on the catalogue
+
+*Translated in full from Pars II pp. 269–273, where they stand under the heading "On pp. 144–177", the pages of his Latin catalogue. The footnotes are Nallino's; the page and note number of the original is given at the head of each. "Vol. I", "vol. II", "vol. III" are the three parts of his edition. Square brackets are mine.*
+
+**On pp. 144–177. The catalogue of the fixed stars for the year 1191 of Dhū l-Qarnayn.**
+
+It is mentioned in ch. LI (vol. I, pp. 124–26; [`ch51.md`](ch51.md) here); the Arabic is edited in vol. III, pp. 245–74. Its epoch is 1 Ādhār 1191 of Dhū l-Qarnayn, that is, 1 March 888 AD [*sic*, for 880].[^cm1]
+
+Ptolemy, VII.5 and VIII.1 (Halma's edition, vol. II, pp. 32–83), lists 1025 stars,[^cm2] of which 360 belong to the northern constellations, 349 to the zodiac and 316 to the southern constellations. This is not the place to discuss his sources. I think it should be pointed out, however, that the view of nineteenth-century writers is no longer held to be right: namely, that Ptolemy's catalogue is nothing but the catalogue of Hipparchus with the longitudes increased by 2°40′, the precession that Ptolemy assumed for that interval of time. For Fr. Boll, *Die Sternkataloge des Hipparch und des Ptolemaios* (*Bibliotheca Mathematica*, ed. G. Eneström, 3rd series, vol. 2, 1901, pp. 185–95), showed from new Greek sources that Hipparchus described only 850 stars and that Ptolemy added 175 to them. Prompted by this information, A. A. Björnbo examined the matter further in *Hat Menelaos aus Alexandria einen Fixsternkatalog verfasst?* (*Bibl. Mathem.*, 3rd series, vol. 2, 1901, pp. 196–212). On p. 206 he asserts that Ptolemy took the stars he added to Hipparchus's catalogue from writers of different periods without the appropriate reductions, so that in part the longitudes of the Almagest's catalogue cannot be referred to any definite epoch.
+
+Björnbo is gravely mistaken, however, when he tries to conclude from the testimony of the Arabs, and above all of al-Battānī,[^cm3] that the Arabs knew a description of the stars made by Menelaus. He even asserts on p. 207 "that al-Battānī in fact possessed either an astronomical work by Menelaus, or at least reports about one that we do not know" («dass Al-Battānī in der That entweder ein astronomisches Werk von Menelaos, oder wenigstens Nachrichten, die wir nicht kennen, über ein solches besass»). The arguments on which he relies are now easily refuted with the help of my translation and notes in vol. I.
+
+First, al-Battānī by no means says that he added 11°50′ to Ptolemy's longitudes (Björnbo, p. 205). As I pointed out in vol. III, p. 188, n. 3, and vol. I, p. 124, n. 9, Plato's "eleven degrees and a half and a third", that is, ‹والنصف والثلث› of the Escorial codex, is a small copyists' error for ‹ونصف الثلث› "and half a third", i.e. 10′. The false reading arose all the more easily because 11°50′ had been mentioned only a little before. How al-Battānī arrived at the amount of 11°10′ to be added to Ptolemy, I have explained in vol. I, pp. 293–94.
+
+Third [Nallino has no "second"], Björnbo says that al-Battānī knew observations by Menelaus of Regulus (α Leonis) and Sirius (α Canis Maioris) that are not mentioned in the Almagest. But here he was misled by Plato's ambiguous version: "Among those observations by which Ptolemy worked was the observation of Menelaus, which he used in the year 842 from King Nebuchadnezzar; and he said that the northern star that is placed between the two eyes of the scorpion, when he tested it by means of the Moon with the sphere of circles, was in that year at 2 degrees and 22 minutes of Scorpio; and according to what *he himself had written in his book*, the heart of the Lion in that same year at 2 degrees, and a sixth of Leo scehere, but Leumia[^cm4] at the 17th degree of Gemini, *ought to have been*." The Arabic text, vol. III, p. 187, ll. 15–20, is to be translated word for word thus: "One of the observations of the stars that Ptolemy used was the observation that Menelaus reported, from the year 845 of the said king Nabonassar. He reported that the northern one of the stars between the two eyes of the Scorpion was in that year, when he measured it with the armillary sphere by means of the Moon, at 5°55′ of Scorpio. And it was necessary, *according to what he set down*[^cm5] *in his book*, that the Heart of the Lion should be in that year at 2⅙° of Leo, and Sirius at 17° of Gemini." The subject of "he set down in his book" is Ptolemy, as I took it in vol. I, p. 124, l. 23, not Menelaus. By comparing the longitudes of the Almagest's catalogue with what Ptolemy reports "in his book" about the precession between his time and Menelaus's, al-Battānī therefore conjectured that in that year, 845 of Nabonassar, Regulus stood at 2°10′ of Leo and Sirius at 17° of Gemini.[^cm6]
+
+But even leaving all these considerations aside, anyone who examines al-Battānī's tables and my notes will see that the Arab astronomer used no Greek star catalogue other than Ptolemy's. For that reason his catalogue will not be useless when a critical edition of this part of the Almagest is at last made.
+
+With the gap in the Escorial codex filled from the Spanish version, al-Battānī's catalogue contains 533 stars: 149 of the northern constellations, 198 of the zodiacal and 186 of the southern. On what principle they were chosen is not certainly known; but compare vol. I, pp. 297–98.
+
+Emendations of Ptolemy's numbers appear to have been made only in the first star of Pegasus, the sixth of Leo, the first of Scorpius and the eleventh of Capricorn. It is very uncertain whether the discrepancies mentioned in the notes on the ninth, tenth and twelfth of Sagittarius should be counted as emendations by the author. On the discrepancies in the first of Cygnus, the first and third of Libra and the sixteenth of Sagittarius, see what I have noted in their places.
+
+The magnitudes of the 7th of Hercules, the 1st of Cassiopeia and the 4th of Perseus appear to have been changed by the author on purpose. Those of the 3rd of Cassiopeia, the 1st and 8th of Ophiuchus and the 6th and 12th of Sagittarius are very well corrected; but these apparent corrections may be lucky errors of the copyists.
+
+In describing the stars he followed a mediocre Arabic version of the Almagest. From it come the errors pointed out at the second star of Pegasus, the third of Andromeda, the eighth of Taurus and the twenty-fifth of Centaurus.
+
+How I have been able to heal the many errors of the Escorial codex in the numbers is shown well enough by the notes set under each page of the catalogue and by the supplement on p. 278 ff. A few general remarks will suffice here. Wherever the codex agrees with Ptolemy, the reading is to be held good. First, therefore, I used the edition of Ptolemy's catalogue made by Baily, which we may almost call critical.[^cm7] It rests on two Greek codices already collated by Halma; on the Latin version from the Arabic published at Venice in 1515; on the Latin version from the Greek made by George of Trebizond and printed in 1528 under the care of Luca Gaurico; and lastly on the Greek text that appeared at Basel in 1538 through Grynaeus.[^cm8]
+
+Also of the greatest importance was Ptolemy's catalogue as reduced, with admirable care, by al-Ṣūfī to the year 1276 of the Seleucids (beginning 1 October 964 AD). How much its collation has helped to restore the true readings of al-Battānī is clear from my notes.
+
+In editing the Arabic text I chose to keep the codex's errors. In the translation, however, I followed this method in healing corrupt numbers. I kept the numbers that agree with the Greek of the editions of Baily and Halma. Where they differ:
+1. Where Baily, the Latin version published by Liechtenstein and al-Ṣūfī agree with one another, I adopted their readings.
+2. Where Liechtenstein and al-Ṣūfī agree with al-Battānī against Baily or Halma, which happens not rarely, I kept the codex's readings, since they correspond to the Arabic tradition of the Almagest and are sometimes better than the Greek.
+3. I judged that the codex's numbers should not be changed even when Liechtenstein alone or al-Ṣūfī alone agreed with the Escorial codex; this, indeed, happens rarely.
+4. Where all the sources disagree with the Escorial codex and also partly with one another, I adopted the numbers of two that agree (such as Liechtenstein and al-Ṣūfī; much more rarely the Greek and Liechtenstein; very rarely the Greek and al-Ṣūfī). Otherwise I did not dare to change the codex's numbers, which are printed in italic or sloping type. That was extremely rare.
+
+The catalogue had long been printed when the second part of the Almagest edited by Heiberg appeared,[^cm9] with the fixed stars on pp. 38–169. The catalogue of this edition rests on four codices, all of good repute, one of which Halma had already used. It mostly gives the best readings; so much so that, had Heiberg not neglected all the other aids, it could be called a critical edition and could take the place of Baily's text. I give the variant readings of Heiberg's edition in the supplement below (p. 278 ff.).
+
+Likewise, after all the tables had been printed, I received photographs of the *Spanish version* of al-Battānī's catalogue. It teems with even more errors than the Escorial codex, mostly from the confusion of Arabic letters. The Spanish translator often interchanged ق 100 and ف 80, ن 50 and ي 10; and because he had before him a copy written in Maghribi, or western Arabic, letters, he often read ز 7 for ن 50, د 4 or ه 5 for ط 9, and ط 9 for ك 20. Moreover, the negation لا, which he sometimes found in his copy as the sign for zero (0), he took at the numerical value of its letters and wrote 31 in place of 0. In only three or four places does the Spanish translation give better readings, which are no doubt to be adopted. But it most happily fills the gap, caused by a leaf lost from the Escorial codex, that I pointed out in this very vol. II, p. 172.
+
+It was no small difficulty to establish the *magnitudes* correctly. In Arabic manuscripts it is very easy to confuse ب 2 and د 4, ج (or ح) 3 and د 4, د 4 and ه 5. Moreover, the Greek copies are most uncertain in distinguishing large and small stars of the same magnitude. In Grynaeus's Greek edition the words μείζων "greater" and ἐλάσσων "less" are printed in the margin, but placed so carelessly that it is often impossible to tell to which of the two following stars the distinction belongs. Discrepancies between the Latin edition published by Liechtenstein[^cm10] and the Latin of George of Trebizond are, moreover, very frequent. Because the matter is so uncertain, Halma and Baily left those words out. My only help, therefore, came from Liechtenstein and al-Ṣūfī, and above all from al-Ṣūfī, who puts general descriptions of the stars before the catalogues of the single constellations and in them reviews most accurately the magnitudes given in the copies of the Almagest.[^cm11] The Spanish version leaves out "large" and "small". But Heiberg, who prints his codices' signs for them (μ with ε above it, and ἐλ with a sign above it), was of the greatest help to me in compiling the supplement of short notes placed below.
+
+In describing the stars, the Arabic version of the Almagest that al-Battānī used had rendered the Greek ἐν (τῷ) by the Arabic particle في, ἐπί (τοῦ, more rarely ὑπὲρ τόν) by the particle على, and ἐπάνω (τοῦ) by the particle فوق. I translated the first two by *in*, the last by *supra* ("above"). [In the English of this edition في is "in", على "on" and فوق "above".]
+
+In the margin I have put the letters by which astronomers have designated the stars since Johann Bayer's *Uranometria* (1603); in this I had Baily as my best guide. It is worth quoting his words (p. 16 of the preface): "I have also, in the last column, referred to the corresponding observations of the same stars, by Flamsteed and Lacaille, as far as I have been able to identify them. This had been previously done by Bode[^cm12] and Delambre[^cm13]; but, on examining their references, I have had frequent occasion to differ from them in opinion. It may perhaps be sometimes difficult to decide as to the precise star that was intended to have been observated [*sic*]. ….. Bayer's characters are such as I have retained in Flamsteed's catalogue, published in my "Account" of his Life[^cm14], and which in some case differ from those adopted by Flamsteed himself. On a revision of the stars in the southern hemisphere, since the printing of this catalogue, there are a few on which I have seen reason to alter my opinion as to their identity, …..: but wherever this has occurred I have made the requisite correction in the list of Errata." Compare my note 1 on p. 175 [the note on the heading of Ara, below].
+
+Schjellerup, pp. 5–23 of his edition of al-Ṣūfī, also gave the modern names of the stars, without saying anything of the method he followed in doing so. They sometimes differ, especially in the southern constellations, from the letters found in Baily, for two reasons. First, Schjellerup perhaps judged here and there that Bayer's letters should be applied differently from Baily. Second, he necessarily fixed the letters according to the mind of al-Ṣūfī, who, in the general descriptions placed before the catalogues of the single constellations, sought to interpret the Almagest correctly by looking for its stars again in the sky and identifying them with great accuracy.[^cm15]
+
+The numbers of the stars of each constellation, which are read in the left margin of the pages, I added myself for convenience, although they are not in the Escorial codex or in the Spanish version.
+
+In writing the notes I have used these abbreviations:
+- **Arg.** = Argelander, that is, the magnitudes of the stars in our time as Argelander determined them in his *Uranometria nova*; taken from the table that Schjellerup gives on pp. 5–23 of his edition of al-Ṣūfī.
+- **B.** = Baily, that is, the numbers he adopted.
+- **H.** = Halma, that is, the numbers in the *Greek text* of the Almagest that Halma edited. His *French version* has a number of errors, especially from confusing ϛ″ ⅙ with the sign for ½, and γ″ ⅓ with γο″ ⅔. Some variant readings that are plainly wrong and useless for the comparison with al-Battānī I have passed over.
+- **L.** = Liechtenstein, that is, the numbers of the version of the Almagest made from Arabic into Latin by Gerard of Cremona and printed by P. Liechtenstein.[^cm16]
+- **Pt.** = readings on which the Almagests of Baily, Halma and Liechtenstein agree.
+- **Pts.** = the magnitudes of the stars according to the copies of the Almagest used by al-Ṣūfī; compare p. 272 [above].
+- **S.** = al-Ṣūfī.
+
+Two further abbreviations, which I shall use in what follows, are to be added:
+- **Hg.** = Heiberg, that is, the numbers of the Almagest as he edited it.
+- **Vh.** = the Spanish version (*versio Hispanica*).
+
+To make the comparison easier, I have always given in the notes *the longitudes taken from the Almagest and from al-Ṣūfī reduced to al-Battānī's time*, that is, with 11°10′ added to Ptolemy's and 1°32′ subtracted from al-Ṣūfī's.[^cm17]
+
+The gap in the Escorial codex is now to be filled as follows, on the evidence of the Spanish version, ff. 90v–91r. [The stars follow in Pars II pp. 273–277; they are given above, after Canis Minor, with Nallino's notes on them under Argo, Hydra and Crater.]
+
+[^cm1]: Pars II p. 269 n. 1. Apart from al-Ṣūfī's testimony and what I set out in vol. I, pp. 293–94, the catalogue itself shows most certainly that the year 299 AH is miswritten for 267 AH (see vol. I, p. viii, n. 11). Some Arabic witnesses to al-Battānī's life (who draw on a single original source) say that it was for 299 that al-Battānī fixed the fixed stars in his work. But 1191 is the fundamental epoch, to which the author also refers the roots of the mean motions. A reduction of the catalogue to the year 299 AH (beginning 28 Āb 1222 of Dhū l-Qarnayn, i.e. 28 August 911 AD) would not only have been of no use but would at times have produced a very awkward disagreement with the other tables. [The year 1191 of Dhū l-Qarnayn began on 1 October 879, so that 1 Ādhār 1191 is 1 March 880: Nallino himself gives 1 March 900 for 1 Ādhār 1211 (Pars II p. 289), and the beginning of 267 AH as 11 Āb 1191 = 11 August 880 (vol. I, p. viii, n. 5, and Pars II p. 289). The "888" of the print is a misprint.]
+
+[^cm2]: Pars II p. 269 n. 2. The number is usually given as 1022, because he counts three stars of Coma (ὁ πλόκαμος) separately. They become 1028 if the three repeated stars are counted, which Ptolemy rightly left out in making up his totals: Hercules XXIX = Boötes IX, Taurus XXI = Auriga XI, Pisces I = Aquarius XLII.
+
+[^cm3]: Pars II p. 269 n. 3. He deals with him on pp. 203–07. He knew al-Battānī from Plato's version and from my edition of the Arabic text. Boll, l.c., p. 195, accepted his mistaken view.
+
+[^cm4]: Pars II p. 270 n. 1. Read: "and a sixth of Leo; Scehere Leumia …", i.e. *al-shiʿrā al-yamāniyya* (Sirius).
+
+[^cm5]: Pars II p. 270 n. 2. Or "it was set down", if the word رسم is vocalized and read *rusima* instead of *rasama*.
+
+[^cm6]: Pars II p. 270 n. 3. It should therefore have been pointed out in vol. I, p. 294, ll. 1 and 18, that the Menelaic longitude of α Leonis is only al-Battānī's conjecture from the Almagest.
+
+[^cm7]: Pars II p. 270 n. 4. *The catalogues of Ptolemy, Ulugh Beigh, Tycho Brahe, Halley, Hevelius, deduced from the best Authorities. With various notes and corrections and a preface to each catalogue. To which is added the synonym of each Star, in the Catalogues of Flamsteed or Lacaille, as far as the same can be ascertained.* By Francis Baily, Esq. It forms vol. XIII of the *Memoirs of the Royal Astronomical Society*, London 1843, 48 and 248 pp. in quarto. Pp. 1–18 of the preface contain the "Preface to Ptolemy's Catalogue", and pp. 1–77 the text of Ptolemy's catalogue in Greek, but with the numbers printed in our numerals and the fractions converted to minutes.
+
+[^cm8]: Pars II p. 271 n. 1. Baily, p. 6 of the preface, notes that of the 1028 stars of Ptolemy's catalogue the sources show about 780 discrepancies in longitude or latitude.
+
+[^cm9]: Pars II p. 271 n. 2. *Claudii Ptolemaei Opera quae exstant omnia. Volumen I: Syntaxis mathematica*, ed. J. L. Heiberg; part I, containing books I–VI, part II, containing books VII–XIII. Leipzig 1898–1903.
+
+[^cm10]: Pars II p. 272 n. 1. E. B. Knobel, *On Al-Sufi's Star Magnitudes* (*Monthly Notices of the R. Astron. Society*, vol. XLV, 1885), p. 419, notes that these subdivisions of the magnitudes are indicated "in the Liechtenstein Latin Almagest, translated from the Arabic by Gerard of Cremona, by "em" (presumably for μείζων) and "el" (ἐλάσσων). In the British Museum Arabic *Almagest* of A.D. 1218, by the Arabic letters mīm م and lām ل. (These two last examples suggest that the original Arabian scribe, who translated from the Greek, had no idea of the meaning or the application of the words μείζων and ἐλάσσων, and therefore appended the initials of the Greek words in Arabic letters). In the Bodleian Library Arabic *Almagest* and the several mss. of Al-Sūfī and Ulugh Beigh, these subdivisions are expressed by the letters Kāf and Ṣād, being the initials of the words كبير (large) and صغير (small)."
+
+[^cm11]: Pars II p. 272 n. 2. Schjellerup gives a conspectus of them all, pp. 5–23 of his edition of al-Ṣūfī. — Surveying the sky afresh, al-Ṣūfī decided that the magnitudes given by Ptolemy sometimes needed correction; in the catalogues of the single constellations he entered only the corrected values. Knobel collected variant readings of these corrected magnitudes from two other codices, in the paper just cited, which fills pp. 417–25 of that volume; but Schjellerup, *On Al-Sūfi and Ptolemy's Catalogues*, ibid. pp. 465–66, rightly pointed out that they are useless.
+
+[^cm12]: Pars II p. 272 n. 3. *Claudius Ptolemäus, Astronom zu Alexandrien im zweyten Jahrhundert, Beobachtung und Beschreybung der Gestirne, und der Bewegung der himmlischen Sphäre.* Berlin and Stettin, 1795, one vol. in octavo.
+
+[^cm13]: Pars II p. 272 n. 4. Delambre, *Hist. de l'Astron. Ancienne*, vol. II.
+
+[^cm14]: Pars II p. 272 n. 5. *An account of the Rev. John Flamsteed, the first Astronomer Royal; compiled from his own manuscripts, and other authentic documents, never before published: to which is added his British Catalogue of Stars corrected and enlarged.* By Francis Baily, Esq. London 1835, one vol. in quarto. — Supplement, London 1837.
+
+[^cm15]: Pars II p. 273 n. 1. Compare Schjellerup p. 4: "La description des étoiles fixes donnée par Sûfi est fondée, il est vrai, sur celle de Ptolémée, mais n'en est point une simple traduction. Toutes les étoiles en ont été cherchées et recherchées au ciel dans leur propre position, comme l'indique le Catalogue de Ptolémée, et chacune a réellement été soumise à un examen attentif." [The description of the fixed stars given by Ṣūfī is founded, it is true, on Ptolemy's, but it is by no means a mere translation of it. All its stars were sought and sought again in the sky in their proper positions, as Ptolemy's Catalogue indicates them, and each was truly subjected to careful examination.]
+
+[^cm16]: Pars II p. 273 n. 2. *Almagestum Cl. Ptolemei Pheludiensis Alexandrini Astronomorum principis: Opus ingens ac nobile omnes Celorum motus continens. Felicibus Astris eat in lucem: Ductu Petri Liechtenstein Coloniensis Germani. Anno Virginei Partus 1515. Die 10 Ja[nuarii]. Venetiis.*
+
+[^cm17]: Pars II p. 273 n. 3. In their catalogues Ptolemy and al-Ṣūfī count the longitudes not from the beginning of Aries, as al-Battānī does, but from the beginning of each sign; that is, they give the sign, the degree of the sign and the minutes.
+
+---
+
+## Supplement: the readings of Heiberg's Almagest and of the Spanish version
+
+*Translated in full from Pars II pp. 278–283. The numbers are Nallino's star numbers, as in the tables above; for Crater they are the three stars that survive in the codex. Hg. = Heiberg's edition of the Almagest; Vh. = the Spanish version (*versio Hispanica*); the other sigla as in the Conventions. "As adopted" means: as the number Nallino adopted in Pars II, which the English tables give in square brackets where it differs from the codex. A reading given without a source ("Magnitude as Hg.") is the one Nallino adopted. Spanish quotations are followed by a translation in brackets; square brackets inside the quotations are Nallino's. Nallino's corrections of his own notes are also entered, in brackets, in the notes above.*
+
+It remains for me to publish a *supplement to the notes* on pp. 144–77, in which I give those variant readings of the *Spanish version* and of *Heiberg's Almagest* from which some use may be drawn.
+
+**Ursa Minor**
+- **1.** Name: Vh. correctly: «La estrella que es sobrel cabo de la cola de la ossa menor» [The star that is on the end of the tail of the Little Bear].
+- **2.** Longitude: Vh. as the codex.
+- **3.** Name: Vh. as the codex («enel lado segundo» [on the second side]). — In the note on p. 144 the minutes of the longitude in B., H. and Hg. are 40′, not 30′ (as printed).
+- **4.** Name: Vh. as the codex; the degrees of the longitude correctly 127°.
+
+**Ursa Major**
+- **1.** Vh.'s numbers as adopted.
+- **7.** Minutes of the longitude: Vh. as the codex; Hg. 20′.
+- **9.** Latitude: Vh. as adopted.
+- **11.** Vh. «la estrella meridional ….» [the southern star …], as the codex.
+- **12 and 13.** Vh.'s numbers as adopted.
+- **19.** Latitude: Vh. as adopted; the minutes also Hg. 50′.
+- **20.** Latitude: Vh. as the codex; Hg. 23;0. Al-Battānī's error is also in the Greek codex that Hg. calls B.
+
+**Draco**
+- **1.** Minutes of the longitude: Vh. as adopted.
+- **4.** Latitude: Vh. as adopted.
+- **8.** Longitude: Vh. as adopted.
+
+**Cepheus**
+- **4.** Vh. as the codex: «La mediana de las tres estrellas que son sobrel so coron» [The middle one of the three stars that are on his crown].
+
+**Boötes**
+- **4.** Name: Vh. as the codex: «La estrella que es deyus [*sic*] so siniestro ombro» [The star that is under his left shoulder]. — Minutes of the latitude 30′, as the codex, H. and Hg.
+- **5.** Name: Vh. as the codex: «La estrella que es en so diestro muslo. et en la cinta» [The star that is in his right thigh, and on the belt].
+- **8.** Longitude: Vh. as adopted.
+- **10.** Name: Vh. correctly: «La meridional destas tres estrellas sobredichas» [The southern one of these three aforesaid stars].
+
+**Corona Borealis**
+- **1 and 2.** The magnitudes as also Hg.
+
+**Hercules**
+- **5, 6 and 7.** Magnitudes as Hg.
+- **8.** Longitude: Hg. wrongly 225;50. — Latitude: Hg. as adopted. — Magnitude: Hg. 3.
+- **9.** Degrees of the longitude: Vh. as adopted.
+- **10.** Magnitude: Hg. as adopted.
+- **11.** Latitude: Hg. 60;15, but four codices in his apparatus 64;0. — Magnitude as Hg.
+
+**Lyra**
+- **1.** Name: Vh.: «La estrella luziente a quien dizen el buytre cayente» [The bright star that they call the falling vulture].
+- **2 and 3.** Magnitudes as Hg.
+- **4.** Name: Vh. correctly: «La meridional de las dos estrellas las delantreras que son enesta figura» [The southern one of the two preceding stars that are in this figure].
+- **5.** Name: Vh. correctly: «La meridional de las dos estrellas çagueras que son enesta figura» [The southern one of the two following stars that are in this figure]. Magnitude as Hg.
+- **6.** Name: Vh. correctly: «La primera estrella septentrional de las dos estrellas delantreras las sobredichas» [The first, northern star of the two aforesaid preceding stars].
+- **7.** Name: Vh. correctly: «La estrella septentrional de las dos estrellas çagueras las sobredichas» [The northern star of the two aforesaid following stars].
+
+**Cygnus**
+- **1.** Longitude: Vh. 283;20. — Latitude as also two codices in Hg.; Hg. 49;0.
+- **2.** Magnitude: Vh. 3, as the codex; Hg. 4 large.
+- **4.** Name: Vh.: «La estrella luziente que es en la cola de la gallina *a quien dizen arridfi*» [The bright star that is in the hen's tail, *which they call arridfi*], i.e. *al-ridf*.
+- **6.** Magnitude as Hg.
+- **8.** Name: Vh. as the codex («en cabo de la ala» [at the end of the wing]).
+- **9.** Magnitude as Hg.
+- **10.** Longitude: Vh. 335;20. — Magnitude as Hg.
+
+**Cassiopeia**
+- **1.** Magnitude: Hg. 4 large.
+- **2.** Longitude: Vh. as adopted.
+- **3.** Magnitude: Hg. 4.
+- **6.** Magnitude as Hg.
+
+**Perseus**
+- **1.** Magnitude: Vh. 3.
+- **2 and 3.** Magnitudes: Vh. as the codex.
+- **5.** Magnitude: Hg. 4 large.
+- **6.** Name: Vh.: «La estrella que es en su cabeça *a quien dizen la cabeça del gol*» [The star that is in its head, *which they call the head of the ghūl*], i.e. *raʾs al-ghūl*.
+- **8.** Longitude as also Vh. and Hg. — Magnitude: Hg. 3 large.
+
+**Auriga**
+- **2.** Name: Vh.: «La estrella que es en so siniestro ombro. a quien dizen *alayoch*» [The star that is in his left shoulder, which they call *alayoch*], i.e. *al-ʿayyūq*.
+- **5.** Magnitude as Hg.
+
+**Ophiuchus**
+- **1.** Latitude as also Vh. and Hg. — Magnitude: Hg. 3.
+- **2.** Magnitude: Hg. 4 large, Vh. 3.
+- **4.** Magnitude: Hg. 3.
+- **6.** Longitude as Vh. and Hg. — Magnitude: Hg. 3.
+- **7.** Direction: Vh. north, Hg. south.
+- **8.** Magnitude: Hg. 3.
+
+**Serpens**
+- **1.** Longitude as Hg.; Vh. 255;30.
+- **4.** Latitude: Vh. as adopted.
+- **6.** Magnitude: Hg. 3.
+- **7.** Magnitude: Hg. 4.
+
+**Sagitta**
+- **2.** Latitude as Vh. and Hg.
+
+**Aquila**
+- **1.** Longitude: Vh. as adopted.
+
+**Delphinus**
+- **3.** Name: Vh. as the codex: «La estrella meridional la annadida que es en la linna del espinazo» [The southern, added star that is on the line of the spine].
+- **4.** Minutes of the longitude as Vh.; Hg. 20′.
+- **5.** Minutes of the latitude as Hg.; Vh. 5′.
+
+**Equuleus**
+- **4.** Minutes of the longitude: Vh. 30′ ‹ل›. — Latitude: Vh. as adopted.
+
+**Pegasus**
+- **2.** Name: Vh. as the codex: «La estrella que es en su costado en somo dell espalda» [The star that is in its side, at the top of the back].
+- **8.** Degrees of the longitude: Vh. 337° ‹سلز›. — Magnitude as Hg.
+- **9, 10 and 11.** Magnitude as Hg.
+
+**Andromeda**
+- **3.** Name: Vh. as the codex: «La estrella delantrera de las tres que son en su cabeça» [The preceding star of the three that are in her head]. — Degrees of the longitude: Vh. 354° ‹سند›.
+
+**Triangulum**
+- **1 and 2.** Longitude: Vh. as adopted.
+
+**Aries**
+- **6.** Minutes of the longitude: Vh. as the codex; Hg. 50′.
+- **7 and 8.** Latitude: Vh. as adopted.
+- **11.** Minutes of the latitude as Vh.; Hg. 30′.
+- **13.** Magnitude as Hg.
+- **14.** Longitude as Vh.; Hg. 50′. — Latitude as Vh.; Hg. 30′. — Magnitude: Hg. 3 large.
+
+**Taurus**
+- **4.** Longitude: Vh. as adopted.
+- **5.** Minutes of the latitude: Vh. 7′ ‹ز›, which confirms my emendation [‹ز› 7 misread from ‹ن› 50].
+- **8.** Name: Vh. as the codex: «La que es sobre so oio so' so cuerno el meridional a quien dizen aldebaran» [The one that is on its eye, under its southern horn, which they call aldebaran].
+- **9.** Name: Vh. correctly: «La que es entre la estrella sobredicha et entrell oio meridional» [The one that is between the aforesaid star and the southern eye].
+- **10.** Longitude as Vh. and Hg. — Magnitude: Hg. 3 small.
+- **13.** Latitude as Vh.; Hg. 0;15.
+- **15.** Latitude as Vh. and Hg. — Magnitude: Vh. as adopted.
+- **16.** Latitude: Vh. as adopted. — Magnitude: Vh. 3. — According to Baily it is 19 Flamsteed.
+- **17.** Longitude: Vh. as adopted; Hg. 43;40. — Magnitude: Vh. 3; but B., H., Hg. and S. 5, after whom it is to be corrected. — Baily: 23 Fl.
+- **18.** Latitude as Vh. and Hg. — Magnitude: Vh. 3. — Baily: 27 Fl. (?).
+- **19.** Magnitude: Vh. 3.
+
+**Gemini**
+- **1.** Minutes of the latitude: Hg. 30′.
+- **4.** Longitude: Vh. as adopted. — Magnitude as Hg.
+- **5, 6, 7.** Longitude: Vh. as adopted; in 7 the minutes Hg. 25′.
+- **8.** Minutes of the longitude: Vh. 7′ ‹ز› (for 50′ ‹ن›); Hg. 50′. — Latitude as Vh. and Hg.
+- **9.** Minutes of the longitude: Vh. 7′ ‹ز› (for 50′ ‹ن›); Hg. 50′. So nothing is to be changed.
+
+**Cancer**
+- **1.** Minutes of the latitude: Vh. as the codex and L.; Hg. 20′.
+- **2.** Name: Vh. nearly as the codex: «La septentrional de las dos que son entre la estrella nublosa. las que son enel quadrante» [The northern one of the two that are between (*sic*) the nebulous star, those that are in the quadrilateral].
+- **4.** Magnitude: Hg. 4.
+- **6.** Direction: Vh., as the codex, north. — Magnitude: Hg. 4 large; Vh. 4.
+- **7.** Magnitude: Vh. as adopted.
+- **8.** The same error in Vh., which afterwards repeats star no. 7.
+
+**Leo**
+- **2.** Minutes of the longitude: Vh. as adopted.
+- **3 and 4.** In Vh. no. 4 comes before no. 3. Magnitude of no. 4: Vh. as adopted.
+- **6.** Name: Vh.: «Cor de Leo a quien dizen el Real» [The heart of Leo, which they call the Royal], which seems to confirm my emendation. The Arabs call the star *Qalb al-asad* "the Heart of the Lion"; yet in star catalogues derived from Ptolemy's *al-malakī* "the Royal" also occurs: thus al-Ṣūfī pp. 35, 152, 157; the *Libro de la ochaua espera et de sus XLVIII figuras* (*Libros del saber de astronomía del Rey D. Alfonso X*, vol. I), p. 69: «la ochena [estrella] es en el coraçon. et dizenle *el real*» [the eighth (star) is in the heart, and they call it *the royal*], and p. 134: «et dízenle otrossí *al-meliqui*. que quier dezir *real*» [and they also call it *al-meliqui*, which means *royal*]; Barhebraeus, *Astron. Syriaca* p. 116 of the text, p. 101 of the translation: "that bright one which is in its heart, of the first magnitude, is called *royal* (*malkāyā*)". Gerard of Cremona, translating the Almagest from the Arabic, seems to have read ‹الملك› [*al-malik*, "the king"] for ‹الملكي›; for the Venice edition of 1515, f. 83, has: "Quae est super cor et dicitur *rex*" [the one that is on the heart and is called *king*]. — The Arabs had therefore read βασιλικός "royal" instead of βασιλίσκος "regulus". This also appears from the following passage of the *Tetrabiblos* (book I, ch. 9) in the version of Ḥunayn ibn Isḥāq as corrected by Thābit, cod. Laurent. f. 202r: ‹فاما الكوكب النيّر الذي في قلب الاسد الذي يسمى باسلقوس وتفسيره الملكي....› "but the bright star that is in the heart of the Lion, which is called *bāsiliqūs*, whose interpretation is *al-malakī* [= royal] …". Plato of Tivoli translates: "stella vero lucida in corde leonis posita, quam vocant *regiam* …" [the bright star placed in the heart of the lion, which they call *royal*]; the translation from the Spanish (Venice 1519, f. 12v): "et lucens quae est in corde leonis: quae dicta est etiam *regalis* …" [and the bright one in the heart of the lion, which is also called *royal*], to which the commentary of Haly Heben Rodan [ʿAlī ibn Riḍwān] adds: "Hoc est cor leonis cui sapientes antiqui nomen posuerunt regale: eo quod est magis circa çodiacum ceteris stellis magnis fixis et eam propter hoc in prima magnitudine ordinaverunt: quamquam in secunda magnitudine sit pro certo" [This is the heart of the lion, to which the ancient sages gave the name royal, because it is nearer the zodiac than the other great fixed stars; and for this reason they ranked it in the first magnitude, although it is certainly of the second]!
+- **7.** Magnitude: Hg. 6.
+- **8.** Longitude and magnitude: Vh. as adopted.
+- **9.** Latitude: Vh. as adopted.
+- **11.** Latitude: Hg. 3;12.
+- **12.** Minutes of the latitude: Vh. 7′ ‹ز›, which confirms my emendation.
+- **13.** Minutes of the latitude: Vh. as the codex; Hg. 10′.
+- **16.** Magnitude: Vh. 5; Hg. ἀμαυρός "faint", but noting that three codices write λαμπρ[ός] "bright" above it.
+- **17 and 18.** Magnitude: Vh. 5.
+
+**Virgo**
+- **1.** Longitude as Vh. and Hg.
+- **2.** Minutes of the latitude: Vh. as adopted.
+- **4.** Longitude and magnitude: Vh. as adopted.
+- **9.** Name: Vh. as the codex: «La septentrional que es son el cabo del diestro pie» [The northern one that is under the end of the right foot].
+- **10.** Missing in Vh. — Longitude as Hg. — Latitude: Hg. 7;10, on the authority of one codex.
+- **11.** Longitude: Vh. as adopted. — Minutes of the latitude: Hg. 10′. — Magnitude: Hg. 3 large.
+- **12.** Longitude and direction: Vh. as adopted.
+- **13.** Direction missing in Vh. — Longitude: Vh. 188;10.
+
+**Libra**
+- **3.** Longitude: Vh. as adopted. — Latitude: Vh. and Hg. 8;50.
+- **5.** Name: Vh. as the codex: «La que sigue a esta estrella sobredicha» [The one that follows this aforesaid star].
+
+**Scorpius**
+- **1.** Minutes of the longitude: Vh. 30′.
+- **5.** Longitude: Vh. as adopted.
+- **9.** Name: Vh. as the codex: «La estrella doblada septentrional. et es en la tercera sortija» [The double, northern star, and it is in the third ring].
+
+**Sagittarius**
+- **7.** Minutes of the latitude as Vh.; Hg. 30′. — Direction: Vh. north. — Magnitude: Hg. 4.
+- **9.** Minutes of the longitude: Vh. 30′. — Magnitude: Vh. 2; Hg. 3.
+- **10.** Magnitude: Vh. 3; Hg. 4 large.
+- **12.** Magnitude: Vh. 3; Hg. 2 small.
+- **15.** Longitude: Vh. 247;30; Hg. 275;0, as B. and H. (274° in my notes, p. 163, is a misprint).
+- **16.** Name: Vh. as the codex: «La estrella septentrional de las quatro que son en rayz de su cola a quien dizen rouiello del ballestrero» [The northern star of the four that are at the root of its tail, which they call the hock of the crossbowman]. — Longitude: Vh. as the codex (274;0). The second line of my note on p. 163 is to be corrected thus: "The longitude of the codex is one which, according to B., *Hg.* and H., would belong to no. 15, *if 275° ‹رعه› were restored for 274° ‹رعد› in the longitude*." The last two lines of the same note are to be *deleted*.
+
+**Capricornus**
+- **1.** Name: Vh. («la delantrera …» [the preceding …]) as the codex.
+- **4.** Latitude: Vh. as adopted.
+- **11.** Longitude: Vh. as the codex (309°); Hg. 306°.
+- **12–14.** The same confusion of the names in Vh. as in the codex.
+- **18.** Everything in Vh. as in the codex.
+
+**Aquarius**
+- **1.** Latitude: Vh. as adopted.
+- **3.** Name: Vh. as the codex: «La estrella que sigue a las tres ..» [The star that follows the three …].
+- **8.** Name: Vh. as the codex: «La estrella que es en so diestro muslo» [The star that is in his right thigh].
+- **9.** Name: Vh. as the codex: «La estrella septentrional de las tres que son en cabo de su cola» [The northern star of the three that are at the end of its tail].
+- **12.** Direction: Vh. north.
+- **15.** Latitude as Vh. and Hg.
+- **16.** The error in the latitude also in Vh.
+- **18.** Latitude as Vh. and Hg.
+- **21.** Everything I said of the codex is also in Vh. [the repetition of no. 19 and the latitude taken from it]. — Magnitude: Hg., B., H. 4.
+- **22.** Minutes of the longitude: Hg. 20′.
+- **23.** Longitude and latitude: Vh. and Hg. as adopted.
+- **24 and 25.** Left out in Vh.
+- **26.** Direction: Vh. north.
+- **27.** Longitude and magnitude: Vh. as adopted.
+- **28 and 29.** Magnitude as Hg.
+
+**Pisces**
+- **1.** Magnitude: Hg. 4.
+- **2.** Longitude and magnitude: Vh. as adopted.
+- **5.** Latitude: Vh. 7;32.
+- **6.** Longitude: Vh. 317;10 for 337;10 (‹سر› = ‹سيز› for ‹سلز›). — Magnitude: Vh. as adopted.
+- **7.** Left out in Vh.
+- **9.** Name: Vh.: «La delantrera de las que son en su cola do es el filo el que es entre ambos los peçes» [The preceding one of those in its tail, where the cord is that is between the two fishes].
+- **10.** Longitude: Vh. as adopted. — Magnitude: Vh. 4 ‹د› (for 6 ‹و›).
+- **12.** Longitude as Vh. and Hg.
+- **13.** Latitude as Vh.; Hg. 0;10.
+- **14.** Name: Vh. only: «La septentrional de las dos estrellas» [The northern one of the two stars]. — Direction: Vh. as adopted.
+- **15 and 16.** Direction: Vh. as adopted.
+- **18.** Latitude as Vh.; Hg. 1;40. — Direction: Vh. north; Hg. south.
+- **23.** Latitude as Vh.; Hg. 13;15. — Magnitude: Vh. as adopted.
+- **25.** Magnitude: Vh. as adopted.
+- **28.** Vh. rightly puts this heading before the star: «De la estrellas que son fuera de la figura de piscis» [Of the stars that are outside the figure of Pisces] (*Almag.* οἱ περὶ αὐτοὺς ἀμόρφωτοι). — Name: Vh.: «La estrella que es cerca de piscis a quien dizen el quadrado» [The star that is near Pisces, which they call the square]; *Almag.* τοῦ ὑπὸ τὸν ἡγούμενον ἰχθὺν τετραπλεύρου τῶν βορείων β ὁ ἡγούμενος [of the quadrilateral under the preceding fish, the preceding one of the two northern stars].
+
+**Cetus**
+- **1.** Magnitude: Vh. as adopted.
+- **5.** Longitude as Vh.; Hg. 22;20.
+- **9.** Latitude as Vh.; Hg. 15;40.
+- **10.** Longitude: Vh. 357° (‹سنز›) 30′ (‹ل› for ‹ى›).
+- **11 and 12.** Magnitude as Hg.
+- **13.** Magnitude: Hg. 3.
+
+**Orion**
+- **2.** For "supra humerum dexterum" [above the right shoulder] read "in humero dextero" [on the right shoulder]. [A correction of Nallino's Latin in Pars II; the Arabic has ‹على›, "on" in this edition.]
+- **4 and 5.** Left out in Vh.
+- **10.** Name: Vh. only: «La estrella nouena la que es a parte de meridie de las que son enel cuerpo» [The ninth star, the one on the south side, of those that are in the body]. — Magnitude as Vh. and Hg.
+- **12.** Minutes of the latitude: Vh. as adopted.
+- **13.** Magnitude as Vh. and Hg.
+- **15.** Minutes of the longitude: Vh. as adopted. — Latitude: Vh. as adopted; Hg. minutes 20′.
+- **16.** Longitude as Vh. and Hg. — Minutes of the latitude as Vh. and Hg.
+- **18.** Longitude as Vh. and Hg.
+- **19.** Magnitude: Hg. 4 large.
+- **21.** Magnitude as Hg.
+
+**Eridanus**
+- **1.** Latitude: Vh. as adopted. — Magnitude as Hg.
+- **2.** Longitude as Vh. and Hg.
+- **3.** Name: Vh. as the codex: «La estrella que sigue a las quatro que son en la linna» [The star that follows the four that are on the line]. — Latitude as Vh. and Hg.
+- **7.** Latitude as Vh. and Hg.
+- **9.** Name: Vh.: «La estrella septentrional la que es en la partida delantrera de las quatro que uienen en par» [The northern star, the one in the preceding part of the four that come in pairs]; for the codex's ‹في الجوزا› the translator read ‹في الجوز› [*al-jawz*, "the pairs"?].
+- **11.** Name: Vh.: «La çaguera de las dos estrellas que son una cerca de otra» [The following one of the two stars that are close to each other]; *Almag.* τῶν ἐφεξῆς μετὰ τὴν καμπὴν δύο ὁ ἑπόμενος [of the two next after the bend, the following one].
+- **12.** Minutes of the latitude as Vh. and Hg.
+- **13.** Degrees of the latitude: Vh. 43° (‹مج›); Hg. 50;20.
+
+**Lepus**
+- **1.** Wrongly also Vh.: «… en su costado» [… in its side]. — Minutes of the longitude: Vh. 50′, as Hg., L. and S.
+- **3.** The same confusion in Vh. [the omission of this star's name, which shifts the names that follow].
+- **6.** Longitude: Vh. as adopted.
+- **7.** Longitude: Hg. 66;0.
+
+**Canis Major**
+- **1.** Longitude: Vh. as adopted.
+- **3.** Name: Vh.: «La estrella que es en su boca a quien dizen alabor» [The star that is in its mouth, which they call alabor], i.e. *al-shiʿrā al-ʿabūr* (another name of Sirius).
+- **5.** Magnitude as Hg.
+- **7.** Degrees of the longitude: Vh. as adopted.
+- **8.** Magnitude: Vh. 3; Hg. 3 small.
+
+**Canis Minor**
+- **1.** Name: Vh.: «La estrella que es en so pescueço *a quien dizen almarzan*» [The star that is in its neck, *which they call almarzan*], i.e. *al-mirzam*.
+- **2.** Name: Vh.: «La estrella luziente que es en su goliella *a quien dizen algumayza*» [The bright star that is in its throat, *which they call algumayza*], i.e. *al-ghumayṣāʾ* (another name of that star). — Minutes of the longitude as Vh. and Hg.
+
+**Crater**
+- **2.** Longitude: Vh. as adopted. — Magnitude: Hg. 4 small.
+- **3.** Longitude as Vh. and Hg. — Latitude: Vh. 11;30, as the codex and Hg. (on the authority of one codex). — Magnitude: Vh. as adopted.
+
+**Corvus**
+- **1.** Degrees of the longitude: Vh. 174° (‹قعد›).
+- **2.** Degrees of the longitude: Vh. 178°.
+- **4.** Minutes of the longitude: Vh. 7′ ‹ز›, which confirms my emendation.
+
+**Centaurus**
+- **1–4.** Magnitudes as Hg.
+- **4.** Name: Vh. correctly: «… et es la que finco [‹الباقي›] de las quatro sobredichas» [… and it is the one that is left (*al-bāqī*) of the four aforesaid]. [The codex has ‹الثاني› "the second".]
+- **6.** Longitude: Vh. as adopted.
+- **10 and 13.** Magnitude as Hg.
+- **15.** Latitude: Hg. wrongly 33;0.
+- **17.** Longitude: Vh. as adopted.
+- **22** (wrongly 20 in the notes, p. 174). Also Vh.: «… a quien dizen pie del cauallo» [… which they call the horse's foot]. — Longitude: Hg. 229;30. — In the note on p. 174 correct 19;30 for 9;30 twice, and likewise 14;10 for 4;10.
+- **25.** Also Vh.: «la sesena ..» [the sixth …]; on p. 174, in the note, read ὀπισθόποδα. — Magnitude: Hg. 4.
+- **26.** Magnitude: Hg. 2.
+
+**Lupus**
+- **1.** Name as Vh. and Hg.
+- **4.** Latitude: Hg. 11;50. — Magnitude as Hg.
+- **6.** Magnitude as Hg.
+
+**Ara**
+- **2.** Longitude as Hg.
+- **4.** Latitude: Hg. 34;15.
+- **5.** Name: Vh.: «La primera meridional la que es en su fondon» [The first southern one, the one in its bottom]. [The codex gives no name for this star.] — Longitude as Hg. — Degrees of the latitude: Vh. 24° ‹كد› (for 25° ‹كه›).
+
+**Corona Australis**
+- **1.** In the name Hg. follows the false reading ἐκτός.
+- **5.** Longitude: Hg. 268;0.
+- **7 and 8.** Latitude as Hg.
+
+**Piscis Austrinus**
+- **1.** The same error in Vh. [the name of no. 1 beside the numbers of no. 2].
+- **3.** In the notes, p. 176, 3 is an error for 4.
+- **5.** Magnitude as Hg. (4 large).
+- **8.** Magnitude: Vh. as adopted.
+- **9.** Latitude: Vh. as adopted.
+- **14.** Longitude: Vh. as adopted.
+- **15.** Latitude: Hg. 21;10. — Magnitude: Vh. as adopted.
+
+---
+
+## Excursus: the red colour of some stars
+
+*Translated in full from Pars II pp. 283–289, where Nallino adds it after the supplement. Quotations in Greek, Arabic, Persian and Syriac are given as he prints them, with his Latin renderings translated; quotations in French, Spanish and English are left in the original, with a translation in square brackets where needed. "Al-Battānī II, 147" etc. are pages of Nallino's Latin catalogue in Pars II. The footnotes are Nallino's; square brackets are mine, except inside quotations, where they are his.*
+
+In the Greek copies of the *Almagest* six stars are called ὑπόκιρρος. The word is usually translated "reddish" (*subrufa*); it denotes a colour between yellow and red, or else the colour the Germans call *hellgelb*. These stars are:
+
+| | | |
+|---|---|---|
+| Arcturus (α Boötis) | Pollux (β Geminorum) | Betelgeuse (α Orionis) |
+| Aldebaran (α Tauri) | Antares (α Scorpii) | Sirius (α Canis Maioris) |
+
+But in the *Arabic tradition* there are discrepancies, as the following survey will show. It takes in the Latin version of Gerard of Cremona (from the Arabic of al-Ḥajjāj ibn Yūsuf ibn Maṭar) published by P. Liechtenstein; the Arabic recension of the Almagest by Naṣīr al-Dīn al-Ṭūsī; al-Battānī's text; the Arabic catalogue of al-Ṣūfī (who in describing the stars mostly follows al-Ḥajjāj's version); and the Persian catalogue of Ulugh Beg.[^ex1] For α Scorpii and α Orionis I can add, on the evidence of E. B. Knobel, an Arabic version *different* from al-Ḥajjāj's (in the British Museum codex no. 390).[^ex2]
+
+**Arcturus, α Boötis**
+- **Ptolemy:** ὁ μεταξὺ τῶν μηρῶν ὁ καλούμενος ἀρκτοῦρος ὑπόκιρρος [the one between the thighs, called Arcturus, reddish].
+- **Liechtenstein:** "quae est inter duas coxas: et est ea quae dicitur ascimech aremeah: et nominatur audiens" [the one between the two hips; it is the one called *ascimech aremeah*; and it is named "hearing"].[^ex3]
+- **Naṣīr al-Dīn** f. 79r: ‹الذي بين الفخذين ويسمّى السماك الرامح› "the one between the two thighs, called *al-simāk al-rāmiḥ*".
+- **Al-Battānī** II, 147: "*al-simāk al-rāmiḥ*, which is between the two thighs of the demon [*al-ghūl*], outside the figure".
+- **Al-Ṣūfī** p. 69: «l'étoile qui se trouve entre les cuisses, nommée al-simâk al-râmih» [the star between the thighs, called al-simāk al-rāmiḥ].
+- **Ulugh Beg** pp. 22–23: ‹آنك در ميان دو فخذ صورت است — سماك الرامح› "the one between the two thighs of the figure. — [Called] *simāk al-rāmiḥ*".
+
+**Aldebaran, α Tauri**
+- **Ptolemy:** ὁ λαμπρὸς τῶν ὑάδων ἐπὶ τοῦ νοτίου ὀφθαλμοῦ ὑπόκιρρος [the bright one of the Hyades, on the southern eye, reddish].
+- **Liechtenstein:** "lucida quae trahit ad aerem clara valde et ex forma aldebaran quinta: et est ut cerea" [the bright one, which draws towards the air (?), very clear, and the fifth of the figure of aldebaran; and it is like wax].[^ex4]
+- **Naṣīr al-Dīn** f. 83v: ‹النيّر الذي يضرب الى الخوصي وهو العين الجنوبيّة ويسمّى الدبران› "the bright one, which tends to ‹الخوصي›, and is the southern eye, and is called *al-dabarān*".
+- **Al-Battānī** II, 156: "Aldebaran, which is on the eye and under the southern horn".
+- **Al-Ṣūfī** p. 138: «la brillante qui tire sur le rouge ‹يضرب الى الخوصي› (rougeâtre), et qui appartient à la figure du *dâl*, dans l'oeil méridional, nommée *al-dabarân*» [the bright one which tends to red (reddish), and belongs to the figure of the *dāl*, in the southern eye, called al-dabarān].
+- **Ulugh Beg** pp. 62–63: ‹آن روشن وبزرك كه بسرخى ميزند از صورت دال كه بر چشم جنوبيست — عين الثور› "that bright and great one which tends to redness, of the figure [of the letter] *dāl*, and is on the southern eye. — [Called] the Eye of the Bull".
+
+**Pollux, β Geminorum**
+- **Ptolemy:** ὁ ἐπὶ τῆς κεφαλῆς τοῦ ἑπομένου διδύμου ὑπόκιρρος [the one on the head of the following twin, reddish].
+- **Liechtenstein:** "quae trahit ad aerem: et est ea quae est super caput geminorum: et est cerea" [the one that draws towards the air; it is the one on the head of the twins; and it is waxen].[^ex5]
+- **Naṣīr al-Dīn** f. 84r: ‹الذي يضرب الى الخوصى وهو على راس التوأم التالي› "the one which tends to ‹الخوصي›, and is on the head of the following Twin".
+- **Al-Battānī** II, 157: "the one on the head of the following Twin".
+- **Al-Ṣūfī** p. 147: «celle qui tire sur le rouge et qui est dans la tête du jumeau postérieur» [the one which tends to red and is in the head of the following twin].
+- **Ulugh Beg** pp. 68–69: ‹آنك بسرخى ميزند وبر سر توءم تالى است — راس التوءم المؤخّر› "the one which tends to redness, and is on the head of the following Twin. — [Called] the Head of the following Twin".
+
+**Antares, α Scorpii**
+- **Ptolemy:** ὁ μέσος αὐτῶν καὶ ὑπόκιρρος καλούμενος ἀντάρης [the middle one of them, reddish, called Antares].
+- **Liechtenstein:** "media earum, quae tendit ad rapinam: quae dicitur cor scorpionis" [the middle one of them, which tends to plunder (*rapinam*);[^ex6] which is called the heart of the scorpion].
+- **British Museum version:** ‹الكوكب الاوسط منها وهو قلب العقرب وهو شمعي ويسمّى بالرومي انطرس› "the middle star of them; it is the Heart of the Scorpion and waxen [in colour]; in Greek it is called Antares".
+- **Naṣīr al-Dīn** f. 85v: ‹الوسط منها الذي يضرب الى الخوصى وهو قلب العقرب ويقال له انطريس› (cod. ‹انطرنس›) ‹وفي نسخة خِلقة المرّيخ›[^ex7] "the middle one of them, which tends to ‹الخوصي›; it is the Heart of the Scorpion; it is [also] called Antares, and in one copy *khilqat al-mirrīkh* [i.e. the Nature of Mars]".
+- **Al-Battānī** II, 161: "the Heart of the Scorpion, the middle one of them, red".
+- **Al-Ṣūfī** p. 174: «leur mitoyenne qui tire sur le rouge (‹يضرب الى الخوصي›), nommée le coeur du Scorpion» [the middle one of them, which tends to red, called the heart of the Scorpion].
+- **Ulugh Beg** pp. 86–87: ‹اوسط همان سه كه بزرك وسرخ است — قلب العقرب› "the middle one of the three, which is great and red. — [Called] the Heart of the Scorpion".
+
+**Betelgeuse, α Orionis**
+- **Ptolemy:** ὁ ἐπὶ τοῦ δεξιοῦ ὤμου λαμπρὸς ὑπόκιρρος [the bright one on the right shoulder, reddish].
+- **Liechtenstein:** "lucida quae est super humerum dextrum: et ipsa tendit ad rapinam[^ex8] ‹quia appropinquat ad terram in humero Orionis›" [the bright one on the right shoulder; and it tends to plunder ‹because it draws near the earth on Orion's shoulder›].[^ex9]
+
+- **British Museum version:** ‹الكوكب المضيء الشمعي الذي على المنكب الايمن› "the shining star, waxen [in colour], which is on the right shoulder".
+- **Naṣīr al-Dīn** f. 88v: ‹النيّر الذي على المنكب الايمن وهو يضرب الى الخوصي› "the bright one on the right shoulder; it tends to ‹الخوصي›".
+- **Al-Battānī** II, 168: "the bright one on the right shoulder, called *mankib al-jawzāʾ*".
+- **Al-Ṣūfī** p. 209: «la brillante qui est sur l'épaule droite et qui tire sur le rouge (‹يضرب الى الخوصي›)» [the bright one on the right shoulder, which tends to red].
+- **Ulugh Beg** pp. 112–13: ‹كوكب روشن كه بر منكب ايمن است وبا سرخى ميزند — منكب الجوزا — يد الجوزا اليمنى› "a bright star, which is on the right shoulder and tends to redness. — [Called] the Shoulder of Orion, the right Hand of Orion".
+
+**Sirius, α Canis Maioris**
+- **Ptolemy:** ὁ ἐν τῷ στόματι λαμπρότατος καλούμενος κύων καὶ ὑπόκιρρος [the brightest one, in the mouth, called the Dog, and reddish].
+- **Liechtenstein:** "quae est in ore in ultimitate luminis: et dicitur canis et est asehere aliemeni alahabor" [the one in the mouth, at the utmost of light; it is called the dog, and is *asehere aliemeni alahabor*].
+- **Naṣīr al-Dīn** f. 89v: ‹الذي في الفم وهو في غاية الضياء ويقال له الكلب ويضرب الى الخوصي وهو الشعرى اليمانيّة والعبور› "the one in the mouth; it is at the highest [degree] of brightness, is called the Dog, tends to ‹الخوصي›, and is *al-shiʿrā al-yamāniyya* and *al-ʿabūr*".
+- **Al-Battānī** II, 171: "the bright one in the Dog's mouth, called *al-shiʿrā al-yamāniyya*" (Vh. *al-ʿabūr*; see p. 282 [the supplement, Canis Major 3]).
+- **Al-Ṣūfī** p. 221: «l'étoile qui est sur la bouche, très-brillante (‹هو في غاية الضياء›), nommée le Chien ou *al-schira al-jamanija* ou *al-abûr*» [the star on the mouth, very bright, called the Dog, or al-shiʿrā al-yamāniyya, or al-ʿabūr].
+- **Ulugh Beg** pp. 122–23: ‹آنك بر دهن است واو در غايت روشنى است واورا كلب وشعرا عبور خوانند — الشعرى اليمانيّة› "the one on the mouth, at the highest [degree] of brightness, which they call the Dog and *shiʿrā ʿabūr*. — *Al-shiʿrā al-yamāniyya*".
+
+A few words must be said about the word ‹الخوصي›, which denotes the colour towards which the stars tend in the version of the Almagest made by al-Ḥajjāj and in those who chiefly follow that version (al-Ṣūfī, Naṣīr al-Dīn). Ulugh Beg renders it in Persian ‹سُرخى› "redness", and Gerard of Cremona (relying on faulty readings) twice "aerem" [air] and twice "rapinam" [plunder] in Latin. The word is corrupted in many ways in the codices: ‹الخوصى›, ‹الحوصى›, ‹الحوض›, ‹الحرض›; but the reading that Schjellerup and I adopted is the more frequent and the more probable. The Arabic dictionaries do not know it at all, and when Knobel (*Note on an obscure arabic word* etc.) publicly asked scholars about its meaning, no one answered him. Schjellerup translated it "rouge" by mere conjecture, which he afterwards set out in his very short paper *On Al-Sūfi and Ptolemy's Catalogues* (*Monthly Notices of the R. Astron. Society*, vol. XLV, 1885, pp. 465–66); but in a short note added to that paper, p. 466, Knobel showed well enough that it is groundless and to be rejected. If in so perplexing a matter a new conjecture may be put forward, I think it not impossible that ‹الخوصي› (*al-khūṣī*) is to be taken as a relative adjective, or derivative, of ‹خوص› (*khūṣ*) "the fronds of the date palm". It would then denote the colour of those fronds, above all in the lower part near the trunk, when they begin to dry: yellow, that is, verging on red (and often almost red), which agrees very well with the Greek ὑπόκιρρος. Such relative adjectives, derived from plants or other things, are not rare as names of colours, for example ‹أُرْجُوانِيّ›, ‹بَنَفْسَجِيّ›, ‹دُرِّيّ›, ‹زَعْفَرانِيّ›, ‹زَيْتُونِيّ›, ‹سَماوِيّ›, ‹سِنْجابِيّ›, ‹شَمَعِيّ› (found in the other version of the Almagest), ‹فُسْتُقِيّ›, ‹قِرْمِزِيّ›, ‹لازَوَرْدِيّ›, ‹وَرْدِيّ› [purple, violet, pearly, saffron, olive, sky-blue, squirrel-grey, waxen, pistachio, crimson, lapis-blue, rose] etc., some of which are missing from the *dictionaries* but have been collected by Dozy and Fleischer in their Supplements. — The other version of the Almagest, preserved in no. 390 of the British Museum, renders ὑπόκιρρος by ‹شمعي› (*shamaʿī*) "waxen [in colour]", i.e. like unrefined wax, whose colour is yellow.
+
+From what has just been said it is clear that in the *Arabic* tradition of the Almagest *only four stars* are given the epithet ὑπόκιρρος: in al-Ḥajjāj's version (and Gerard of Cremona's Latin), in the other version, British Museum no. 390, in al-Ṣūfī's catalogue and in Ulugh Beg's Persian catalogue. The epithet is rendered *shamaʿī* "waxen" in British Museum no. 390, "verging on redness (*surkhī*)" by Ulugh Beg, and "tending to ‹الخوصي›" by the rest. These four stars are *Aldebaran, Pollux, Antares, Betelgeuse*. — Naṣīr al-Dīn alone adds *Sirius* to them. — *Arcturus* is counted among the red stars by al-Ṣūfī alone; not, however, in the catalogue, p. 69, but in his general description of the constellation Boötes (p. 65), in which he explains and corrects Ptolemy on the evidence of his own observations.[^ex10] In the copies of the Almagest from which the Arabic versions derive, the epithet ὑπόκιρρος does not seem to have been missing for Arcturus, but to have been so corrupted that the Arabs explained it wrongly: compare p. 284, n. 3 [note 3 here], and what I shall say below about Barhebraeus.
+
+Al-Battānī calls only *Antares* "red" (*aḥmar*). For *Aldebaran* (as I pointed out in the notes, p. 156, Taurus no. 8) he found ὑπόκιρρος wrongly read and interpreted in his version of the Almagest. For the other stars he has nothing; or at least the archetype of al-Battānī's work, from which the Escorial codex and the Spanish version[^ex11] derive, had nothing.
+
+The old Arabic tradition is also followed by Sulaymān ibn Aḥmad al-Fishtālī, in a treatise on the mural quadrant completed in the month of Shaʿbān 1188 AH (October 1774) and entitled *Bughyat dhawī l-raghabāt fī sharḥ ʿawīṣ risālat al-Māridīnī fī l-rubʿ al-mujayyab min al-mīqāt*.[^ex12] Near its end, pp. 91–111, it describes briefly the constellations and the stars that are marked on astrolabes.[^ex13] It leaves out *Pollux*, which is neglected on astrolabes. Of the colour of *Algol* (p. 99), *Sirius* (pp. 101–02) and *α Hydrae* (p. 104) it says nothing. It calls "red" (*aḥmar*) *Betelgeuse* (p. 105), *Arcturus* (p. 110), *Aldebaran* (p. 98) and *Antares* (p. 111), of which it writes: "Al-Bīrūnī reports in [the book] *al-Tafhīm* that the Heart of the Scorpion is a star of a troubled red colour, which the astrologers call the Nature of Mars (*ṭabīʿat al-Mirrīkh*)": ‹قال البيروني في التفهيم قلب العقرب كوكب احمر مضطرب يسمّيه المنجمون طبيعة المرّيخ›.
+
+Barhebraeus, writing in 1279, knew very little *Greek* or none at all;[^ex14] but he had at hand books translated into Syriac and Arabic from the Greek that have not come down to us, and in ch. VIII of the first part of his Syriac Astronomy he describes the constellations and their chief stars in summary. He gives no colour to *Aldebaran* (p. 115 of the text, p. 100 of the translation) or to *Pollux* (ibid.); but *Antares* (p. 116 text, 102 transl.) and *Betelgeuse* (p. 118 text, 103 transl.) he calls *sūmāqā* "red".[^ex15] The other two, however, he describes in a strange way: "That bright one which is of the first magnitude and is called *arqṭūrūs ūpīqūrūs*, that is, guardian of the north" (p. 111 text, 96 transl.); — "That bright one which is in its mouth, which is *sīryūn*, of the first magnitude, particularly called the dog (*kalbā*) and *ūpqrūs*,[^ex16] because it rises from the eastern side after Orion and is thought of as barking after him;[^ex17] it is also called *sīryūn arabīqūn* (σείριος ἀραβικός),[^ex18] because it sets in the region of Arabia" (p. 118 text, 103–104 transl.). [Nallino prints the Syriac of both passages; it is not reproduced here.]
+
+In describing the constellations Barhebraeus seems to have used *celestial globes* and the *Almagest*. He probably had the latter in an Arabic or Syriac translation,[^ex19] and, unless I am mistaken, in a copy taken from another in whose margin some reader had noted the Greek names of the stars from Greek or Syriac texts. If so, it is very easy to understand how that reader, misled by Ptolemy's ambiguous description of *Arcturus* (ὁ καλούμενος ἀρκτοῦρος ὑπόκιρρος) and of *Sirius* (καλούμενος κύων καὶ ὑπόκιρρος), could have taken the word ὑπόκιρρος, which is left out in the Arabic Almagests,[^ex20] for a proper name of these two stars.
+
+The question of the ancient colour of *Sirius*, which is now white, is of great importance in the physics of the heavens, and on this point the Arabic tradition of the Almagest is by no means to be despised. In the preface to al-Ṣūfī, p. 25, Schjellerup compared some passages of Greek and Latin writers and, relying above all on al-Ṣūfī's silence, conjectured that the older Arabic translators had found nothing about the colour of Sirius in the catalogue of the Almagest.[^ex21] He concluded: «il faut vraisemblablement lire dans l'Almageste Ὁ ἐν τῷ στόματι λαμπρότατος καλούμενος κύων καὶ σείριος (au lieu καὶ ὑπόκιρρος d'après Halma [et Heiberg]), conformément aux désignations que donne Ptolémée aux autres étoiles brillantes qui portent un nom propre, comme α Bootis (ἀρκτοῦρος), α Leonis (βασιλίσκος), α Scorpii (ἀντάρης), etc.» [one should probably read in the Almagest "the brightest one in the mouth, called the Dog and Sirius" (instead of "and reddish", after Halma [and Heiberg]), in keeping with the names Ptolemy gives to the other bright stars that bear a proper name …].
+
+Schiaparelli treated the matter with admirable learning in *Rubra Canicula: considerazioni sulla mutazione di colore che si dice avvenuta in Sirio* (37 pp., from *Atti dell'I. R. Accademia di Scienze, Lettere ed Arti degli Agiati*, series III, vol. II, fasc. 2, Rovereto 1896), and again in *Rubra Canicula: nuove considerazioni circa la mutazione di colore* etc. (24 pp., from *Atti dell'I. R. Accademia*, series III, vol. III, fasc. 1, Rovereto 1897); in the second paper he vigorously attacks and refutes the contrary conclusions of the astronomer T. J. J. See.[^ex22] He shows very fully that the names of Sirius which at first sight might seem to denote a red colour of the star in some ancient writers are to be interpreted otherwise. As to *Ptolemy's* catalogue, he points out that the authority of the Greek editions is somewhat weakened by the old Arabic tradition of the Almagest preserved in al-Ṣūfī and in Gerard of Cremona's Latin version, so that it becomes certain that several Greek codices of the Almagest known to the Arabs did not give Sirius the name ὑπόκιρρος. Of Schjellerup's conjecture (καὶ σείριος for ὑπόκιρρος) he therefore says, on p. 13 of the first paper: «Simili correzioni ipotetiche sono sempre pericolose: nel presente caso tuttavia, dopo vedute le ragioni sopra addotte, la proposta dello Schjellerup potrà sembrare non solo ingegnosa ma anche abbastanza probabile» [Such hypothetical corrections are always dangerous; in the present case, however, after the reasons given above, Schjellerup's proposal may seem not only ingenious but also fairly probable]. The Oriental texts I have cited above confirm very well what Schjellerup and Schiaparelli said about the older Arabic tradition.
+
+Schiaparelli also cites, on pp. 10–12 of the first paper, two passages of the *Tetrabiblos* which also seem to show that Ptolemy did not ascribe a red colour to Sirius. The first passage is of such a kind that a collation of many codices would be useful to settle every doubt. It is the ninth chapter (the seventh in the Frankfurt Latin edition) of book I, on the powers of the fixed stars, in which the colours of some stars are mentioned. According to both Greek editions, the Nuremberg edition of 1535 and the Basel edition of 1553, and also according to Hephaestion of Thebes, who copied this chapter of the *Tetrabiblos* about AD 380 in his astrology (περὶ καταρχῶν), *Aldebaran, Antares* and *Arcturus* are designated by the word ὑπόκιρρος, but nothing is said of the colour of Sirius. Nor is it otherwise in the *Tetrabiblos* translated into *Arabic* by Ḥunayn ibn Isḥāq and corrected by Thābit ibn Qurra, cod. Laurent. Orient. 352, where only those three are called red: f. 203v: ‹فمزاج النيّر منها الذي يميل لونه الى الحمرة الناصعة وهو الدبران› "and the temperament of the bright one of them [in the head of the Bull], whose colour verges on a clear red, and which is *Aldebaran*";[^ex23] f. 201r: ‹واما الثلثة التي في فمها الذي› (cod. ‹التي›) ‹الاوسط منها نيّر ولونه مائل الى الحمرة الناصعة ويقال له قلب العقرب› "the middle one of the three that are in its mouth, bright, whose colour verges on a clear red, which is called the *Heart of the Scorpion*";[^ex24] f. 199r: ‹واما الكوكب النيّر الذي يميل لونه الى الحمرة ويسمّى السماك الرامح› (cod. ‹الشمال›) "but the bright star whose colour verges on red, which is called *al-simāk al-rāmiḥ*".[^ex25]
+
+[^ex1]: Pars II p. 284 n. 1. Edited and translated into Latin in vol. I, pp. 1–151, of the work *Syntagma dissertationum quas olim auctor doctissimus Thomas Hyde S. T. P. separatim edidit. Accesserunt nonnulla ejusdem opuscula hactenus inedita …… Omnia diligenter recognita a Gregorio Sharpe LL. D.*, Oxford 1767 (2 vols. in quarto). Baily gave the catalogue from this edition on his pp. 79–125, leaving out the Persian text. — The first edition is entitled: *Tabulae longitudinis et latitudinis Stellarum fixarum ex observatione Ulug Beighi; ex tribus invicem collatis Mss. Persicis jamprimum luce ac Latio donavit et commentariis illustravit Th. Hyde. Accesserunt Mohammedis Tizini Tabulae declinationum et rectarum ascensionum.* Oxford 1665. But the later edition is to be preferred, for it was made from a copy of the earlier one corrected by Hyde's own hand.
+
+[^ex2]: Pars II p. 284 n. 2. *Note on the Descriptions of two Stars in Ptolemy's Catalogue* (*Monthly Notices of the R. Astron. Society*, vol. XLV, 1885, pp. 145–51), pp. 147–48. Knobel himself gave the Arabic texts again in *Note on an obscure arabic word in ms. of Ptolemy, Al-Sufi and other derivative arabic mss.* (*Actes du onzième Congrès international des Orientalistes* [Paris 1897], third section, Paris 1899, pp. 35–37). — The *other* Arabic version that Knobel cites from a codex of the Bodleian Library is the recension of the Almagest made by Naṣīr al-Dīn al-Ṭūsī.
+
+[^ex3]: Pars II p. 284 n. 3. "Et nominatur audiens", unless it is a foolish gloss of the copyists, seems to have arisen from the Greek ὑπόκιρρος, written in abbreviation and then wrongly read ὑπακουός or ὑπακούων ["obedient", "hearing"].
+
+[^ex4]: Pars II p. 284 n. 4. All five Hyades are often called *al-dabarān* by the Arabs. — "Et est ut cerea" is no doubt a gloss taken from another Arabic version of the Almagest and found by Gerard in his copy; compare what I shall say about the word ὑπόκιρρος in the British Museum Arabic Almagest. — But from what corruption of the word ‹الخوصي› the rendering "ad aerem" arose, which also occurs at Pollux, I do not understand.
+
+[^ex5]: Pars II p. 285 n. 1. "Et est cerea": a gloss, as at Aldebaran.
+
+[^ex6]: Pars II p. 285 n. 2. "Rapinam" can hardly be thought a corruption of "rubedinem" ["redness"], for it also occurs at Betelgeuse, where, according to Knobel, the reading of the edition is confirmed by three codices. Perhaps Gerard found in his Arabic copy ‹الحرص› *al-ḥirṣ* "greed, desire" for ‹الخوصي›. — I think it hardly likely, as Knobel says on p. 150: "It is not an improbable suggestion that Gerard of Cremona found in his MS. the same untranslatable word which I have found in the MSS. quoted [i.e. ‹الخوصي› with variant readings]; and one case being the principal star of *Scorpio*, 'the accursed constellation and the baleful source of war and discord', and the other, the principal star of *Orion* who was held tho [*sic*] 'portend tempests and misfortune', he translated it by the word 'rapine', having the *astrological* significance of these constellations and of these particular star."
+
+[^ex7]: Pars II p. 285 n. 3. The codex has ‹خلمه المرخ›. Plainly an interpretation of the name Ἀντάρης [that is, ἀντ-Άρης, "rival of Ares"]; see the Glossary under the word.
+
+[^ex8]: Pars II p. 285 n. 4. Compare n. 2 [note 6 here].
+
+[^ex9]: Pars II p. 285 n. 5. Knobel, p. 145, rightly points out that the abbreviation ꝗ in Liechtenstein's edition is to be read *quia*, not *quae* as in Baily [or *quum*, as in Schiaparelli, *Rubra Canicula*, p. 7]. He also points out (p. 146) that the words between the signs ‹ › are a later *addition* by some reader, since they are missing in all three codices of Gerard's version that he collated (one of about 1300, another of about 1387, the third of the fifteenth century). Of this addition he writes on p. 150: "And, as has been suggested to me by Dr. Garnett, Liechtenstein's addition of 'quia appropinquat ad terram in humero Orionis', was a continuation of the astrological idea erroneously started by the mistranslation by Gerard of Cremona of ‹الخوصي›, or one of the words given above" (compare my note 2 above [note 6 here]).
+
+[^ex10]: Pars II p. 287 n. 1. Likewise, not in the catalogue but in the general descriptions, he calls *red* (*aḥmar*) from his own observation Algol, i.e. β Persei (p. 87), and α Hydrae (p. 233).
+
+[^ex11]: Pars II p. 287 n. 2. Which, apparently for lack of space, does not add the adjective "red" even to Antares.
+
+[^ex12]: Pars II p. 287 n. 3. Printed in the margin of Muḥammad ibn ʿAlī al-Aghzāwī, *Itḥāf al-mubāshir li-naẓm Ibn ʿĀshir*, Fez 1317 AH.
+
+[^ex13]: Pars II p. 287 n. 4. It gives the right ascensions and declinations of the stars as [Riḍwān Efendī ibn ʿAbd Allāh, in the book] *al-Jawhara al-lāmiʿa wa-l-natīja al-jāmiʿa* had established them [for the city of Cairo] for the year 1090 AH (beginning 11 February 1679).
+
+[^ex14]: Pars II p. 287 n. 5. Compare p. 288, n. 2 [note 19 here], and J. Horovitz, *Spuren griechischer Mimen im Orient*, Berlin 1905, p. 59.
+
+[^ex15]: Pars II p. 287 n. 6. In Nau's edition and translation the epithet seems to be given not to Betelgeuse but to the star Rigel (α [*sic*] Orionis); but a small transposition is enough to restore the truth.
+
+[^ex16]: Pars II p. 287 n. 7. Nau's translation is to be corrected.
+
+[^ex17]: Pars II p. 287 n. 8. The true Syriac name of Sirius is *kalbā d-gabbārā* "the Dog of Orion".
+
+[^ex18]: Pars II p. 288 n. 1. Apparently a Greek translation of the Arabic name *al-shiʿrā al-yamāniyya*, i.e. the Yemenite Sirius (or Sirius of al-Yaman, Arabia Felix).
+
+[^ex19]: Pars II p. 288 n. 2. Nau, p. vii of the preface to the translation: «notre auteur n'a pas utilisé directement le texte grec, car les mots grecs qu'il cite dans son texte sont, la plupart du temps, trop déformés, pour que nous puissions admettre qu'il les a transcrits lui-même» [our author did not use the Greek text directly, for the Greek words he cites in his text are, most of the time, too distorted for us to suppose that he transcribed them himself]. — He often quotes much of the Almagest word for word.
+
+[^ex20]: Pars II p. 288 n. 3. Certainly left out for Sirius; for Arcturus perhaps misunderstood, as I pointed out above, p. 284, n. 3 [note 3 here].
+
+[^ex21]: Pars II p. 288 n. 4. But he is mistaken when he asserts: «Al-Battani …. ne rapporte, dans son ouvrage: De numero stellarum, que cinq étoiles rougeâtres, tandis que l'Almageste grec nous en présente six» [al-Battānī … reports in his work *De numero stellarum* only five reddish stars, whereas the Greek Almagest gives us six]. He no doubt had in mind the passage vol. I, p. 126, l. 5 [ch. 51], where, as already in the Almagest, five stars are said to be *nebulous* in the sky (Plato: "and five nebulous ones, which are likened to clouds"); he confused the nebulous stars with the reddish ones.
+
+[^ex22]: Pars II p. 288 n. 5. *History of the colour of Sirius* (*Astronomy and Astrophysics*, vol. XI, Northfield 1892, pp. 269–74 and 372–86).
+
+[^ex23]: Pars II p. 289 n. 1. Plato of Tivoli, translating the *Tetrabiblos* from this Arabic text of Ḥunayn ibn Isḥāq, renders it thus: "at stellarum in tauri vertice lucidiorisque clarae rubedinis similitudinem gerit, et dicitur aldebaran" [but of the stars on the bull's head, (the temperament) of the brighter, which bears the likeness of a clear redness and is called aldebaran]. — The *Latin* version made *from the Spanish* of the same Arabic text and joined to the commentary of ʿAlī ibn Riḍwān (Venice edition 1519, f. 12v): "et de his quae sunt in capite tauri complexio lucentis quae in eis est: cuius color tendit versus vermilionum [*sic*] finum, quae est aldebaran" [and of those in the bull's head, the temperament of the bright one among them, whose colour tends towards fine vermilion, which is aldebaran].
+
+[^ex24]: Pars II p. 289 n. 2. Plato: "Trium etiam quae in eius ore sunt media quae lucidissima est: et parum huius rubedinis vocaturque cor scorpionis" [of the three in its mouth, the middle one, which is very bright and somewhat of this redness, and is called the heart of the scorpion]. — The version *from the Spanish* (f. 13r): "…… habens colorem tendentem ad vermilium finum" [… having a colour tending to fine vermilion].
+
+[^ex25]: Pars II p. 289 n. 3. Plato: "Stella quidem lucida colorem rubeum obtinens quae dicitur azimech ariamech" [the bright star of red colour, which is called azimech ariamech]. — The version *from the Spanish* (f. 13v): "Et lucens cuius color tendit ad vermilium quae dicta azimeth colanza" [and the bright one whose colour tends to vermilion, which is called *azimeth colanza*] (the Spanish translator had rightly rendered *al-rāmiḥ* "the lancer" by "con lanza" [with a lance], which the Latin translator took for the Arabic name!).
 
