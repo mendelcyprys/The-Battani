@@ -10,6 +10,7 @@ An English translation, with commentary, of al-Battānī's *Kitāb al-Zīj* (the
 - `sources/` — scans and transcriptions; see `sources/SOURCES.md`.
 - `jabir/` — companion translation of Jābir ibn Aflaḥ's *Iṣlāḥ al-Majisṭī*; see `jabir/README.md`.
 - `haytham/` — companion translation of Ibn al-Haytham's *Doubts concerning Ptolemy* (*al-Shukūk ʿalā Baṭlamyūs*); see `haytham/README.md`.
+- `terminology/` — comparison of Hebrew astronomical terms in Abraham bar Ḥiyya and Maimonides, against al-Battānī's Arabic; see `terminology/pilot.md`.
 
 ## Progress
 
